@@ -9894,7 +9894,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 6,
-    "raw_difficulty": 6859.107176948993,
+    "raw_difficulty": 6855.771128851973,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -9928,7 +9928,7 @@
         "rank": "5",
         "person_name": "Matjaž Belšak",
         "country": "SLO",
-        "power": 346.3,
+        "power": 342.9,
         "percent": 5.0
       }
     ],
@@ -9970,7 +9970,7 @@
         "score": 13
       }
     ],
-    "difficulty_score": 130.7,
+    "difficulty_score": 130.6,
     "competition_rank": 82
   },
   {
@@ -14439,10 +14439,10 @@
     "details": "Székesfehérvár, Hungary, 2025-11-29",
     "tier": "TIER_5",
     "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
+    "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 5137.172391940978,
+    "raw_difficulty": 5136.4541338020845,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -14476,7 +14476,7 @@
         "rank": "5",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 9.7
       }
     ],
@@ -17620,13 +17620,13 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 11,
-    "raw_difficulty": 4739.0978411415335,
+    "raw_difficulty": 4738.37958300264,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Jack Osborn",
         "country": "HUN",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 10.5
       },
       {
@@ -18180,21 +18180,21 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 7,
-    "raw_difficulty": 4673.992687345127,
+    "raw_difficulty": 4670.656639248107,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Matjaž Belšak",
         "country": "SLO",
-        "power": 346.3,
-        "percent": 7.4
+        "power": 342.9,
+        "percent": 7.3
       },
       {
         "rank": "2",
         "person_name": "Evans Nana Aryee",
         "country": "GHA",
         "power": 2520.9,
-        "percent": 53.9
+        "percent": 54.0
       },
       {
         "rank": "3",
@@ -19872,13 +19872,13 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 13,
-    "raw_difficulty": 4403.813464175008,
+    "raw_difficulty": 4403.095206036115,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Jack Osborn",
         "country": "ENG",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 11.3
       },
       {
@@ -24538,7 +24538,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 3925.805184098759,
+    "raw_difficulty": 3925.7498327627445,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -24558,7 +24558,7 @@
         "rank": "3",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 15.1
       },
       {
@@ -25152,7 +25152,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 3840.3655732339107,
+    "raw_difficulty": 3840.310221897896,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -25172,7 +25172,7 @@
         "rank": "3",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 15.5
       },
       {
@@ -26632,13 +26632,13 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 3651.3315683801256,
+    "raw_difficulty": 3650.613310241232,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 13.6
       },
       {
@@ -27434,7 +27434,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 3584.5148563172647,
+    "raw_difficulty": 3584.265507271256,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -27468,7 +27468,7 @@
         "rank": "5",
         "person_name": "Kevin Horváth",
         "country": "HUN",
-        "power": 301.0,
+        "power": 300.8,
         "percent": 8.4
       }
     ],
@@ -29104,7 +29104,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 3459.383044631393,
+    "raw_difficulty": 3458.6647864924994,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -29131,8 +29131,8 @@
         "rank": "4",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
-        "percent": 14.4
+        "power": 496.0,
+        "percent": 14.3
       },
       {
         "rank": "5",
@@ -30890,7 +30890,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 3263.7088655054354,
+    "raw_difficulty": 3263.4595164594266,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -30903,7 +30903,7 @@
         "rank": "2",
         "person_name": "Kevin Horváth",
         "country": "HUN",
-        "power": 301.0,
+        "power": 300.8,
         "percent": 9.2
       },
       {
@@ -32048,14 +32048,14 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 3159.8448718283184,
+    "raw_difficulty": 3159.1266136894246,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Andrew Burton",
         "country": "USA",
         "power": 974.7,
-        "percent": 30.8
+        "percent": 30.9
       },
       {
         "rank": "2",
@@ -32075,7 +32075,7 @@
         "rank": "4",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 15.7
       },
       {
@@ -32148,7 +32148,7 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 6,
-    "raw_difficulty": 3155.772724091081,
+    "raw_difficulty": 3155.717372755066,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -32175,7 +32175,7 @@
         "rank": "4",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 18.8
       },
       {
@@ -34086,118 +34086,6 @@
     "competition_rank": 287
   },
   {
-    "contest_id": 2599,
-    "contest_name": "2025 PSL Water Giants",
-    "details": "Balatonlelle, Hungary, 2025-08-09",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 3040.41126158363,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "power": 1218.2,
-        "percent": 40.1
-      },
-      {
-        "rank": "2",
-        "person_name": "Josef Hojdar",
-        "country": "CZE",
-        "power": 468.8,
-        "percent": 15.4
-      },
-      {
-        "rank": "3",
-        "person_name": "Vladan Živkovič",
-        "country": "SRB",
-        "power": 207.5,
-        "percent": 6.8
-      },
-      {
-        "rank": "4",
-        "person_name": "Giannis Spyrou",
-        "country": "GRE",
-        "power": 644.7,
-        "percent": 21.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Pierre Motal",
-        "country": "FRA",
-        "power": 501.1,
-        "percent": 16.5
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "score": 45
-      },
-      {
-        "rank": "2",
-        "person_name": "Josef Hojdar",
-        "country": "CZE",
-        "score": 44
-      },
-      {
-        "rank": "3",
-        "person_name": "Vladan Živkovič",
-        "country": "SRB",
-        "score": 38
-      },
-      {
-        "rank": "4",
-        "person_name": "Giannis Spyrou",
-        "country": "GRE",
-        "score": 30
-      },
-      {
-        "rank": "5",
-        "person_name": "Pierre Motal",
-        "country": "FRA",
-        "score": 26
-      },
-      {
-        "rank": "6",
-        "person_name": "Thomas Steinacker",
-        "country": "AUT",
-        "score": 24
-      },
-      {
-        "rank": "7",
-        "person_name": "Martin Riss",
-        "country": "AUT",
-        "score": 22
-      },
-      {
-        "rank": "8",
-        "person_name": "Florian Fuchsluger",
-        "country": "AUT",
-        "score": 16
-      },
-      {
-        "rank": "9",
-        "person_name": "Vladimir Bulatović",
-        "country": "SRB",
-        "score": 7
-      },
-      {
-        "rank": "10",
-        "person_name": "Štefan Nagy Cimet",
-        "country": "SVK",
-        "score": 4
-      }
-    ],
-    "difficulty_score": 38.6,
-    "competition_rank": 288
-  },
-  {
     "contest_id": 1522,
     "contest_name": "2024 Strongest Man in Iceland",
     "details": "Iceland, 2024-06-01 to 2024-06-02",
@@ -34206,7 +34094,7 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 3035.2094537260928,
+    "raw_difficulty": 3035.154102390078,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -34219,7 +34107,7 @@
         "rank": "2",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 19.6
       },
       {
@@ -34307,7 +34195,7 @@
       }
     ],
     "difficulty_score": 38.5,
-    "competition_rank": 289
+    "competition_rank": 288
   },
   {
     "contest_id": 2701,
@@ -34395,7 +34283,7 @@
       }
     ],
     "difficulty_score": 38.5,
-    "competition_rank": 290
+    "competition_rank": 289
   },
   {
     "contest_id": 2756,
@@ -34406,7 +34294,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 6,
-    "raw_difficulty": 2997.954864234631,
+    "raw_difficulty": 2997.899512898616,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -34440,7 +34328,7 @@
         "rank": "5",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 19.8
       }
     ],
@@ -34483,7 +34371,7 @@
       }
     ],
     "difficulty_score": 37.8,
-    "competition_rank": 291
+    "competition_rank": 290
   },
   {
     "contest_id": 1953,
@@ -34571,7 +34459,7 @@
       }
     ],
     "difficulty_score": 37.4,
-    "competition_rank": 292
+    "competition_rank": 291
   },
   {
     "contest_id": 1833,
@@ -34683,7 +34571,7 @@
       }
     ],
     "difficulty_score": 37.3,
-    "competition_rank": 293
+    "competition_rank": 292
   },
   {
     "contest_id": 2947,
@@ -34807,7 +34695,7 @@
       }
     ],
     "difficulty_score": 37.1,
-    "competition_rank": 294
+    "competition_rank": 293
   },
   {
     "contest_id": 1724,
@@ -34919,7 +34807,7 @@
       }
     ],
     "difficulty_score": 37.0,
-    "competition_rank": 295
+    "competition_rank": 294
   },
   {
     "contest_id": 2524,
@@ -35007,7 +34895,7 @@
       }
     ],
     "difficulty_score": 37.0,
-    "competition_rank": 296
+    "competition_rank": 295
   },
   {
     "contest_id": 2563,
@@ -35113,7 +35001,7 @@
       }
     ],
     "difficulty_score": 37.0,
-    "competition_rank": 297
+    "competition_rank": 296
   },
   {
     "contest_id": 2710,
@@ -35225,7 +35113,7 @@
       }
     ],
     "difficulty_score": 36.9,
-    "competition_rank": 298
+    "competition_rank": 297
   },
   {
     "contest_id": 2903,
@@ -35349,7 +35237,7 @@
       }
     ],
     "difficulty_score": 36.1,
-    "competition_rank": 299
+    "competition_rank": 298
   },
   {
     "contest_id": 2550,
@@ -35461,7 +35349,7 @@
       }
     ],
     "difficulty_score": 36.0,
-    "competition_rank": 300
+    "competition_rank": 299
   },
   {
     "contest_id": 2827,
@@ -35561,7 +35449,7 @@
       }
     ],
     "difficulty_score": 35.9,
-    "competition_rank": 301
+    "competition_rank": 300
   },
   {
     "contest_id": 2764,
@@ -35685,7 +35573,7 @@
       }
     ],
     "difficulty_score": 35.5,
-    "competition_rank": 302
+    "competition_rank": 301
   },
   {
     "contest_id": 2803,
@@ -35773,7 +35661,7 @@
       }
     ],
     "difficulty_score": 35.5,
-    "competition_rank": 303
+    "competition_rank": 302
   },
   {
     "contest_id": 1308,
@@ -35897,7 +35785,7 @@
       }
     ],
     "difficulty_score": 35.3,
-    "competition_rank": 304
+    "competition_rank": 303
   },
   {
     "contest_id": 2186,
@@ -35997,7 +35885,7 @@
       }
     ],
     "difficulty_score": 35.3,
-    "competition_rank": 305
+    "competition_rank": 304
   },
   {
     "contest_id": 2538,
@@ -36115,7 +36003,7 @@
       }
     ],
     "difficulty_score": 35.2,
-    "competition_rank": 306
+    "competition_rank": 305
   },
   {
     "contest_id": 1839,
@@ -36239,7 +36127,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 307
+    "competition_rank": 306
   },
   {
     "contest_id": 1872,
@@ -36357,7 +36245,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 308
+    "competition_rank": 307
   },
   {
     "contest_id": 2544,
@@ -36469,7 +36357,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 309
+    "competition_rank": 308
   },
   {
     "contest_id": 1869,
@@ -36635,7 +36523,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 310
+    "competition_rank": 309
   },
   {
     "contest_id": 2018,
@@ -36723,7 +36611,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 311
+    "competition_rank": 310
   },
   {
     "contest_id": 3175,
@@ -36734,7 +36622,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 2847.27984388283,
+    "raw_difficulty": 2847.0304948368216,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -36754,7 +36642,7 @@
         "rank": "3",
         "person_name": "Kevin Horváth",
         "country": "HUN",
-        "power": 301.0,
+        "power": 300.8,
         "percent": 10.6
       },
       {
@@ -36835,7 +36723,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 312
+    "competition_rank": 311
   },
   {
     "contest_id": 1702,
@@ -36947,7 +36835,7 @@
       }
     ],
     "difficulty_score": 34.9,
-    "competition_rank": 313
+    "competition_rank": 312
   },
   {
     "contest_id": 1718,
@@ -37071,6 +36959,118 @@
       }
     ],
     "difficulty_score": 34.9,
+    "competition_rank": 313
+  },
+  {
+    "contest_id": 2599,
+    "contest_name": "2025 PSL Water Giants",
+    "details": "Balatonlelle, Hungary, 2025-08-09",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 2840.41126158363,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "power": 1218.2,
+        "percent": 42.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Josef Hojdar",
+        "country": "CZE",
+        "power": 468.8,
+        "percent": 16.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Vladan Živkovič",
+        "country": "SRB",
+        "power": 207.5,
+        "percent": 7.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Giannis Spyrou",
+        "country": "GRE",
+        "power": 444.7,
+        "percent": 15.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Pierre Motal",
+        "country": "FRA",
+        "power": 501.1,
+        "percent": 17.6
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "score": 45
+      },
+      {
+        "rank": "2",
+        "person_name": "Josef Hojdar",
+        "country": "CZE",
+        "score": 44
+      },
+      {
+        "rank": "3",
+        "person_name": "Vladan Živkovič",
+        "country": "SRB",
+        "score": 38
+      },
+      {
+        "rank": "4",
+        "person_name": "Giannis Spyrou",
+        "country": "GRE",
+        "score": 30
+      },
+      {
+        "rank": "5",
+        "person_name": "Pierre Motal",
+        "country": "FRA",
+        "score": 26
+      },
+      {
+        "rank": "6",
+        "person_name": "Thomas Steinacker",
+        "country": "AUT",
+        "score": 24
+      },
+      {
+        "rank": "7",
+        "person_name": "Martin Riss",
+        "country": "AUT",
+        "score": 22
+      },
+      {
+        "rank": "8",
+        "person_name": "Florian Fuchsluger",
+        "country": "AUT",
+        "score": 16
+      },
+      {
+        "rank": "9",
+        "person_name": "Vladimir Bulatović",
+        "country": "SRB",
+        "score": 7
+      },
+      {
+        "rank": "10",
+        "person_name": "Štefan Nagy Cimet",
+        "country": "SVK",
+        "score": 4
+      }
+    ],
+    "difficulty_score": 34.8,
     "competition_rank": 314
   },
   {
@@ -39051,13 +39051,13 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 2682.6207517671783,
+    "raw_difficulty": 2682.565400431163,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 22.1
       },
       {
@@ -39729,7 +39729,7 @@
     "recency_multiplier": 0.25,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 2645.277252416421,
+    "raw_difficulty": 2645.2219010804065,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -39749,7 +39749,7 @@
         "rank": "3",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 22.4
       },
       {
@@ -40677,7 +40677,7 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 2613.6412296805406,
+    "raw_difficulty": 2613.585878344526,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -40690,7 +40690,7 @@
         "rank": "2",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 22.7
       },
       {
@@ -41869,7 +41869,7 @@
     "recency_multiplier": 0.25,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 2557.4211709105175,
+    "raw_difficulty": 2557.365819574503,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -41896,7 +41896,7 @@
         "rank": "4",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 23.2
       },
       {
@@ -45395,7 +45395,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 2336.954329877877,
+    "raw_difficulty": 2335.9867226929746,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -45408,15 +45408,15 @@
         "rank": "2",
         "person_name": "Kevin Horváth",
         "country": "HUN",
-        "power": 301.0,
+        "power": 300.8,
         "percent": 12.9
       },
       {
         "rank": "3",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
-        "percent": 21.3
+        "power": 496.0,
+        "percent": 21.2
       },
       {
         "rank": "4",
@@ -46139,13 +46139,13 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 2278.7586038695763,
+    "raw_difficulty": 2278.0403457306825,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Jack Osborn",
         "country": "GBR",
-        "power": 496.7,
+        "power": 496.0,
         "percent": 21.8
       },
       {
@@ -46167,7 +46167,7 @@
         "person_name": "Chabuka Chigladze",
         "country": "GEO",
         "power": 192.5,
-        "percent": 8.4
+        "percent": 8.5
       },
       {
         "rank": "5",
@@ -48177,13 +48177,13 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 2143.6575693369496,
+    "raw_difficulty": 2143.602218000935,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 27.7
       },
       {
@@ -48739,7 +48739,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 2098.932673917728,
+    "raw_difficulty": 2098.877322581713,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -48766,7 +48766,7 @@
         "rank": "4",
         "person_name": "Kristján Sindri Níelsson",
         "country": "ISL",
-        "power": 593.5,
+        "power": 593.4,
         "percent": 28.3
       },
       {
@@ -49027,21 +49027,21 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 2059.957763638962,
+    "raw_difficulty": 2056.621715541942,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Matjaž Belšak",
         "country": "SLO",
-        "power": 346.3,
-        "percent": 16.8
+        "power": 342.9,
+        "percent": 16.7
       },
       {
         "rank": "2",
         "person_name": "Jan Lacina",
         "country": "CZE",
         "power": 1083.2,
-        "percent": 52.6
+        "percent": 52.7
       },
       {
         "rank": "3",
@@ -49055,7 +49055,7 @@
         "person_name": "Zdeněk Vávra",
         "country": "CZE",
         "power": 289.0,
-        "percent": 14.0
+        "percent": 14.1
       },
       {
         "rank": "5",
@@ -56666,112 +56666,6 @@
     "competition_rank": 491
   },
   {
-    "contest_id": 2799,
-    "contest_name": "2026 Strongman Eurocup",
-    "details": "Novi Kozarci, Serbia, 2026-07-25",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 9,
-    "raw_difficulty": 1484.911902727327,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "power": 346.3,
-        "percent": 23.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Robert Marian Topîrceanu",
-        "country": "ROU",
-        "power": 528.1,
-        "percent": 35.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Vojtěch Kučera",
-        "country": "CZE",
-        "power": 428.6,
-        "percent": 28.9
-      },
-      {
-        "rank": "4",
-        "person_name": "Nemanja Tasić",
-        "country": "AUT",
-        "power": 136.0,
-        "percent": 9.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Lászlo Duri",
-        "country": "HUN",
-        "power": 46.0,
-        "percent": 3.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "score": 41
-      },
-      {
-        "rank": "2",
-        "person_name": "Robert Marian Topîrceanu",
-        "country": "ROU",
-        "score": 34
-      },
-      {
-        "rank": "3",
-        "person_name": "Vojtěch Kučera",
-        "country": "CZE",
-        "score": 34
-      },
-      {
-        "rank": "4",
-        "person_name": "Nemanja Tasić",
-        "country": "AUT",
-        "score": 33.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Lászlo Duri",
-        "country": "HUN",
-        "score": 21
-      },
-      {
-        "rank": "6",
-        "person_name": "Damir Stroil",
-        "country": "BIH",
-        "score": 20
-      },
-      {
-        "rank": "7",
-        "person_name": "Martin Riss",
-        "country": "AUT",
-        "score": 17.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Erik Krajčovič",
-        "country": "SVK",
-        "score": 13
-      },
-      {
-        "rank": "9",
-        "person_name": "Kai Ehrhard",
-        "country": "GER",
-        "score": 11
-      }
-    ],
-    "difficulty_score": 13.2,
-    "competition_rank": 492
-  },
-  {
     "contest_id": 2455,
     "contest_name": "2025 Denmark's Strongest Man",
     "details": "Svendborg, Denmark, 2025-08-16",
@@ -56896,6 +56790,112 @@
         "person_name": "Malte Andersen",
         "country": "DEN",
         "score": 13
+      }
+    ],
+    "difficulty_score": 13.1,
+    "competition_rank": 492
+  },
+  {
+    "contest_id": 2799,
+    "contest_name": "2026 Strongman Eurocup",
+    "details": "Novi Kozarci, Serbia, 2026-07-25",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 9,
+    "raw_difficulty": 1481.575854630307,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "power": 342.9,
+        "percent": 23.1
+      },
+      {
+        "rank": "2",
+        "person_name": "Robert Marian Topîrceanu",
+        "country": "ROU",
+        "power": 528.1,
+        "percent": 35.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Vojtěch Kučera",
+        "country": "CZE",
+        "power": 428.6,
+        "percent": 28.9
+      },
+      {
+        "rank": "4",
+        "person_name": "Nemanja Tasić",
+        "country": "AUT",
+        "power": 136.0,
+        "percent": 9.2
+      },
+      {
+        "rank": "5",
+        "person_name": "Lászlo Duri",
+        "country": "HUN",
+        "power": 46.0,
+        "percent": 3.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "score": 41
+      },
+      {
+        "rank": "2",
+        "person_name": "Robert Marian Topîrceanu",
+        "country": "ROU",
+        "score": 34
+      },
+      {
+        "rank": "3",
+        "person_name": "Vojtěch Kučera",
+        "country": "CZE",
+        "score": 34
+      },
+      {
+        "rank": "4",
+        "person_name": "Nemanja Tasić",
+        "country": "AUT",
+        "score": 33.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Lászlo Duri",
+        "country": "HUN",
+        "score": 21
+      },
+      {
+        "rank": "6",
+        "person_name": "Damir Stroil",
+        "country": "BIH",
+        "score": 20
+      },
+      {
+        "rank": "7",
+        "person_name": "Martin Riss",
+        "country": "AUT",
+        "score": 17.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Erik Krajčovič",
+        "country": "SVK",
+        "score": 13
+      },
+      {
+        "rank": "9",
+        "person_name": "Kai Ehrhard",
+        "country": "GER",
+        "score": 11
       }
     ],
     "difficulty_score": 13.1,
@@ -58804,112 +58804,6 @@
     "competition_rank": 511
   },
   {
-    "contest_id": 2574,
-    "contest_name": "2023 Greece's Strongest Man",
-    "details": "Athens, Greece, 2023-09-30",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 9,
-    "raw_difficulty": 1291.9755997125678,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Giorgos Kakouris",
-        "country": "GRE",
-        "power": 501.8,
-        "percent": 38.8
-      },
-      {
-        "rank": "2",
-        "person_name": "John Andersson",
-        "country": "SWE",
-        "power": 38.9,
-        "percent": 3.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Panagiotis Perentis",
-        "country": "GRE",
-        "power": 30.3,
-        "percent": 2.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Giannis Spyrou",
-        "country": "GRE",
-        "power": 644.7,
-        "percent": 49.9
-      },
-      {
-        "rank": "5",
-        "person_name": "Avi Esdras",
-        "country": "GRE",
-        "power": 76.3,
-        "percent": 5.9
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Giorgos Kakouris",
-        "country": "GRE",
-        "score": 29
-      },
-      {
-        "rank": "2",
-        "person_name": "John Andersson",
-        "country": "SWE",
-        "score": 26.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Panagiotis Perentis",
-        "country": "GRE",
-        "score": 25
-      },
-      {
-        "rank": "4",
-        "person_name": "Giannis Spyrou",
-        "country": "GRE",
-        "score": 22
-      },
-      {
-        "rank": "5",
-        "person_name": "Avi Esdras",
-        "country": "GRE",
-        "score": 16.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Dimitris Fokas",
-        "country": "GRE",
-        "score": 7
-      },
-      {
-        "rank": "7",
-        "person_name": "Nikolaos Mpoulmpasakos",
-        "country": "GRE",
-        "score": 0
-      },
-      {
-        "rank": "8",
-        "person_name": "Giorgos Arkouleas",
-        "country": "GRE",
-        "score": 0
-      },
-      {
-        "rank": "9",
-        "person_name": "Vasilis Stylianopoulos",
-        "country": "GRE",
-        "score": 0
-      }
-    ],
-    "difficulty_score": 10.7,
-    "competition_rank": 512
-  },
-  {
     "contest_id": 3012,
     "contest_name": "2022 Alberta's Strongest Man",
     "details": "Edmonton, Canada, 2022-07-22 to 2022-07-23",
@@ -59007,7 +58901,7 @@
       }
     ],
     "difficulty_score": 10.7,
-    "competition_rank": 513
+    "competition_rank": 512
   },
   {
     "contest_id": 2935,
@@ -59101,7 +58995,7 @@
       }
     ],
     "difficulty_score": 10.4,
-    "competition_rank": 514
+    "competition_rank": 513
   },
   {
     "contest_id": 1698,
@@ -59213,7 +59107,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 515
+    "competition_rank": 514
   },
   {
     "contest_id": 3098,
@@ -59301,7 +59195,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 516
+    "competition_rank": 515
   },
   {
     "contest_id": 1336,
@@ -59389,7 +59283,7 @@
       }
     ],
     "difficulty_score": 10.2,
-    "competition_rank": 517
+    "competition_rank": 516
   },
   {
     "contest_id": 2047,
@@ -59507,7 +59401,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 518
+    "competition_rank": 517
   },
   {
     "contest_id": 2653,
@@ -59601,7 +59495,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 519
+    "competition_rank": 518
   },
   {
     "contest_id": 3087,
@@ -59695,7 +59589,7 @@
       }
     ],
     "difficulty_score": 10.0,
-    "competition_rank": 520
+    "competition_rank": 519
   },
   {
     "contest_id": 1499,
@@ -59777,7 +59671,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 521
+    "competition_rank": 520
   },
   {
     "contest_id": 3099,
@@ -59871,7 +59765,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 522
+    "competition_rank": 521
   },
   {
     "contest_id": 3085,
@@ -59959,7 +59853,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 523
+    "competition_rank": 522
   },
   {
     "contest_id": 3100,
@@ -60047,7 +59941,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 524
+    "competition_rank": 523
   },
   {
     "contest_id": 3101,
@@ -60135,7 +60029,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 525
+    "competition_rank": 524
   },
   {
     "contest_id": 1544,
@@ -60295,7 +60189,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 526
+    "competition_rank": 525
   },
   {
     "contest_id": 1739,
@@ -60401,7 +60295,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 527
+    "competition_rank": 526
   },
   {
     "contest_id": 2945,
@@ -60507,7 +60401,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 528
+    "competition_rank": 527
   },
   {
     "contest_id": 2583,
@@ -60661,7 +60555,7 @@
       }
     ],
     "difficulty_score": 9.3,
-    "competition_rank": 529
+    "competition_rank": 528
   },
   {
     "contest_id": 1672,
@@ -60743,7 +60637,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 530
+    "competition_rank": 529
   },
   {
     "contest_id": 2181,
@@ -60837,7 +60731,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 531
+    "competition_rank": 530
   },
   {
     "contest_id": 1307,
@@ -60967,7 +60861,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 532
+    "competition_rank": 531
   },
   {
     "contest_id": 2657,
@@ -61067,7 +60961,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 533
+    "competition_rank": 532
   },
   {
     "contest_id": 3017,
@@ -61155,7 +61049,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 534
+    "competition_rank": 533
   },
   {
     "contest_id": 3041,
@@ -61249,7 +61143,7 @@
       }
     ],
     "difficulty_score": 8.9,
-    "competition_rank": 535
+    "competition_rank": 534
   },
   {
     "contest_id": 1504,
@@ -61331,7 +61225,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 536
+    "competition_rank": 535
   },
   {
     "contest_id": 2631,
@@ -61461,7 +61355,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 537
+    "competition_rank": 536
   },
   {
     "contest_id": 1947,
@@ -61549,7 +61443,7 @@
       }
     ],
     "difficulty_score": 8.5,
-    "competition_rank": 538
+    "competition_rank": 537
   },
   {
     "contest_id": 2603,
@@ -61661,7 +61555,7 @@
       }
     ],
     "difficulty_score": 8.4,
-    "competition_rank": 539
+    "competition_rank": 538
   },
   {
     "contest_id": 2629,
@@ -61767,7 +61661,7 @@
       }
     ],
     "difficulty_score": 8.3,
-    "competition_rank": 540
+    "competition_rank": 539
   },
   {
     "contest_id": 2511,
@@ -61861,7 +61755,7 @@
       }
     ],
     "difficulty_score": 8.1,
-    "competition_rank": 541
+    "competition_rank": 540
   },
   {
     "contest_id": 1897,
@@ -61973,7 +61867,7 @@
       }
     ],
     "difficulty_score": 8.0,
-    "competition_rank": 542
+    "competition_rank": 541
   },
   {
     "contest_id": 1959,
@@ -62103,119 +61997,7 @@
       }
     ],
     "difficulty_score": 8.0,
-    "competition_rank": 543
-  },
-  {
-    "contest_id": 2419,
-    "contest_name": "2024 Slovenia's Strongest Man",
-    "details": "Logatec, Slovenia, 2024-06-08",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 1061.7115431028196,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "power": 346.3,
-        "percent": 32.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Niko Cartl",
-        "country": "SLO",
-        "power": 103.7,
-        "percent": 9.8
-      },
-      {
-        "rank": "3",
-        "person_name": "Tim Drenovec",
-        "country": "SLO",
-        "power": 89.0,
-        "percent": 8.4
-      },
-      {
-        "rank": "4",
-        "person_name": "Tilen Jeršin",
-        "country": "SLO",
-        "power": 452.6,
-        "percent": 42.6
-      },
-      {
-        "rank": "5",
-        "person_name": "Manuel Comper",
-        "country": "AUT",
-        "power": 70.2,
-        "percent": 6.6
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "score": 59
-      },
-      {
-        "rank": "2",
-        "person_name": "Niko Cartl",
-        "country": "SLO",
-        "score": 55
-      },
-      {
-        "rank": "3",
-        "person_name": "Tim Drenovec",
-        "country": "SLO",
-        "score": 45
-      },
-      {
-        "rank": "4",
-        "person_name": "Tilen Jeršin",
-        "country": "SLO",
-        "score": 35
-      },
-      {
-        "rank": "5",
-        "person_name": "Manuel Comper",
-        "country": "AUT",
-        "score": 30.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Samo Sommeregger",
-        "country": "SLO",
-        "score": 28.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Kristjan Kušević",
-        "country": "CRO",
-        "score": 16
-      },
-      {
-        "rank": "8",
-        "person_name": "Lan Žnidaršič",
-        "country": "SLO",
-        "score": 10
-      },
-      {
-        "rank": "9",
-        "person_name": "Peter Lovric",
-        "country": "AUT",
-        "score": 10
-      },
-      {
-        "rank": "10",
-        "person_name": "Navid Somali",
-        "country": "SLO",
-        "score": 9
-      }
-    ],
-    "difficulty_score": 8.0,
-    "competition_rank": 544
+    "competition_rank": 542
   },
   {
     "contest_id": 1446,
@@ -62315,7 +62097,119 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 545
+    "competition_rank": 543
+  },
+  {
+    "contest_id": 2419,
+    "contest_name": "2024 Slovenia's Strongest Man",
+    "details": "Logatec, Slovenia, 2024-06-08",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 1058.3754950057996,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "power": 342.9,
+        "percent": 32.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Niko Cartl",
+        "country": "SLO",
+        "power": 103.7,
+        "percent": 9.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Drenovec",
+        "country": "SLO",
+        "power": 89.0,
+        "percent": 8.4
+      },
+      {
+        "rank": "4",
+        "person_name": "Tilen Jeršin",
+        "country": "SLO",
+        "power": 452.6,
+        "percent": 42.8
+      },
+      {
+        "rank": "5",
+        "person_name": "Manuel Comper",
+        "country": "AUT",
+        "power": 70.2,
+        "percent": 6.6
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "score": 59
+      },
+      {
+        "rank": "2",
+        "person_name": "Niko Cartl",
+        "country": "SLO",
+        "score": 55
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Drenovec",
+        "country": "SLO",
+        "score": 45
+      },
+      {
+        "rank": "4",
+        "person_name": "Tilen Jeršin",
+        "country": "SLO",
+        "score": 35
+      },
+      {
+        "rank": "5",
+        "person_name": "Manuel Comper",
+        "country": "AUT",
+        "score": 30.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Samo Sommeregger",
+        "country": "SLO",
+        "score": 28.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Kristjan Kušević",
+        "country": "CRO",
+        "score": 16
+      },
+      {
+        "rank": "8",
+        "person_name": "Lan Žnidaršič",
+        "country": "SLO",
+        "score": 10
+      },
+      {
+        "rank": "9",
+        "person_name": "Peter Lovric",
+        "country": "AUT",
+        "score": 10
+      },
+      {
+        "rank": "10",
+        "person_name": "Navid Somali",
+        "country": "SLO",
+        "score": 9
+      }
+    ],
+    "difficulty_score": 7.9,
+    "competition_rank": 544
   },
   {
     "contest_id": 1329,
@@ -62463,89 +62357,7 @@
       }
     ],
     "difficulty_score": 7.8,
-    "competition_rank": 546
-  },
-  {
-    "contest_id": 2432,
-    "contest_name": "2024 Strongman Eurocup",
-    "details": "Novi Kozarci, Serbia, 2024-07-20",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 5,
-    "raw_difficulty": 1045.4936640763224,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "power": 346.3,
-        "percent": 33.1
-      },
-      {
-        "rank": "2",
-        "person_name": "Nemanja Tasić",
-        "country": "AUT",
-        "power": 136.0,
-        "percent": 13.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Mario Bittermann",
-        "country": "AUT",
-        "power": 30.9,
-        "percent": 3.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Martin Riss",
-        "country": "AUT",
-        "power": 233.3,
-        "percent": 22.3
-      },
-      {
-        "rank": "5",
-        "person_name": "Bogdan Vuković",
-        "country": "SRB",
-        "power": 299.0,
-        "percent": 28.6
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Matjaž Belšak",
-        "country": "SLO",
-        "score": 0
-      },
-      {
-        "rank": "2",
-        "person_name": "Nemanja Tasić",
-        "country": "AUT",
-        "score": 0
-      },
-      {
-        "rank": "3",
-        "person_name": "Mario Bittermann",
-        "country": "AUT",
-        "score": 0
-      },
-      {
-        "rank": "4",
-        "person_name": "Martin Riss",
-        "country": "AUT",
-        "score": 0
-      },
-      {
-        "rank": "5",
-        "person_name": "Bogdan Vuković",
-        "country": "SRB",
-        "score": 0
-      }
-    ],
-    "difficulty_score": 7.8,
-    "competition_rank": 547
+    "competition_rank": 545
   },
   {
     "contest_id": 1376,
@@ -62657,7 +62469,89 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 548
+    "competition_rank": 546
+  },
+  {
+    "contest_id": 2432,
+    "contest_name": "2024 Strongman Eurocup",
+    "details": "Novi Kozarci, Serbia, 2024-07-20",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 5,
+    "raw_difficulty": 1042.1576159793024,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "power": 342.9,
+        "percent": 32.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Nemanja Tasić",
+        "country": "AUT",
+        "power": 136.0,
+        "percent": 13.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mario Bittermann",
+        "country": "AUT",
+        "power": 30.9,
+        "percent": 3.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Martin Riss",
+        "country": "AUT",
+        "power": 233.3,
+        "percent": 22.4
+      },
+      {
+        "rank": "5",
+        "person_name": "Bogdan Vuković",
+        "country": "SRB",
+        "power": 299.0,
+        "percent": 28.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matjaž Belšak",
+        "country": "SLO",
+        "score": 0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nemanja Tasić",
+        "country": "AUT",
+        "score": 0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mario Bittermann",
+        "country": "AUT",
+        "score": 0
+      },
+      {
+        "rank": "4",
+        "person_name": "Martin Riss",
+        "country": "AUT",
+        "score": 0
+      },
+      {
+        "rank": "5",
+        "person_name": "Bogdan Vuković",
+        "country": "SRB",
+        "score": 0
+      }
+    ],
+    "difficulty_score": 7.7,
+    "competition_rank": 547
   },
   {
     "contest_id": 2537,
@@ -62745,7 +62639,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 549
+    "competition_rank": 548
   },
   {
     "contest_id": 1393,
@@ -62905,7 +62799,7 @@
       }
     ],
     "difficulty_score": 7.5,
-    "competition_rank": 550
+    "competition_rank": 549
   },
   {
     "contest_id": 2838,
@@ -63017,7 +62911,7 @@
       }
     ],
     "difficulty_score": 7.4,
-    "competition_rank": 551
+    "competition_rank": 550
   },
   {
     "contest_id": 1300,
@@ -63141,7 +63035,7 @@
       }
     ],
     "difficulty_score": 7.3,
-    "competition_rank": 552
+    "competition_rank": 551
   },
   {
     "contest_id": 1728,
@@ -63253,7 +63147,7 @@
       }
     ],
     "difficulty_score": 7.1,
-    "competition_rank": 553
+    "competition_rank": 552
   },
   {
     "contest_id": 1237,
@@ -63377,7 +63271,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 554
+    "competition_rank": 553
   },
   {
     "contest_id": 2633,
@@ -63477,7 +63371,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 555
+    "competition_rank": 554
   },
   {
     "contest_id": 1338,
@@ -63601,7 +63495,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 556
+    "competition_rank": 555
   },
   {
     "contest_id": 1540,
@@ -63713,7 +63607,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 557
+    "competition_rank": 556
   },
   {
     "contest_id": 2596,
@@ -63831,7 +63725,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 558
+    "competition_rank": 557
   },
   {
     "contest_id": 2628,
@@ -63937,7 +63831,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 559
+    "competition_rank": 558
   },
   {
     "contest_id": 1714,
@@ -64037,7 +63931,7 @@
       }
     ],
     "difficulty_score": 6.7,
-    "competition_rank": 560
+    "competition_rank": 559
   },
   {
     "contest_id": 2198,
@@ -64161,7 +64055,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 561
+    "competition_rank": 560
   },
   {
     "contest_id": 2452,
@@ -64276,6 +64170,112 @@
         "person_name": "Mikkel Krogh",
         "country": "DEN",
         "score": 5.5
+      }
+    ],
+    "difficulty_score": 6.6,
+    "competition_rank": 561
+  },
+  {
+    "contest_id": 2574,
+    "contest_name": "2023 Greece's Strongest Man",
+    "details": "Athens, Greece, 2023-09-30",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 9,
+    "raw_difficulty": 936.2154430982868,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Giorgos Kakouris",
+        "country": "GRE",
+        "power": 346.0,
+        "percent": 37.0
+      },
+      {
+        "rank": "2",
+        "person_name": "John Andersson",
+        "country": "SWE",
+        "power": 38.9,
+        "percent": 4.2
+      },
+      {
+        "rank": "3",
+        "person_name": "Panagiotis Perentis",
+        "country": "GRE",
+        "power": 30.3,
+        "percent": 3.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Giannis Spyrou",
+        "country": "GRE",
+        "power": 444.7,
+        "percent": 47.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Avi Esdras",
+        "country": "GRE",
+        "power": 76.3,
+        "percent": 8.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Giorgos Kakouris",
+        "country": "GRE",
+        "score": 29
+      },
+      {
+        "rank": "2",
+        "person_name": "John Andersson",
+        "country": "SWE",
+        "score": 26.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Panagiotis Perentis",
+        "country": "GRE",
+        "score": 25
+      },
+      {
+        "rank": "4",
+        "person_name": "Giannis Spyrou",
+        "country": "GRE",
+        "score": 22
+      },
+      {
+        "rank": "5",
+        "person_name": "Avi Esdras",
+        "country": "GRE",
+        "score": 16.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Dimitris Fokas",
+        "country": "GRE",
+        "score": 7
+      },
+      {
+        "rank": "7",
+        "person_name": "Nikolaos Mpoulmpasakos",
+        "country": "GRE",
+        "score": 0
+      },
+      {
+        "rank": "8",
+        "person_name": "Giorgos Arkouleas",
+        "country": "GRE",
+        "score": 0
+      },
+      {
+        "rank": "9",
+        "person_name": "Vasilis Stylianopoulos",
+        "country": "GRE",
+        "score": 0
       }
     ],
     "difficulty_score": 6.6,
@@ -64768,7 +64768,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 849.1293708160922,
+    "raw_difficulty": 848.8800217700835,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -64782,13 +64782,13 @@
         "person_name": "Patrik Uváček",
         "country": "SVK",
         "power": 252.6,
-        "percent": 29.7
+        "percent": 29.8
       },
       {
         "rank": "3",
         "person_name": "Kevin Horváth",
         "country": "HUN",
-        "power": 301.0,
+        "power": 300.8,
         "percent": 35.4
       },
       {
@@ -65374,14 +65374,14 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 627.5185756921953,
+    "raw_difficulty": 624.1825275951754,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Matjaž Belšak",
         "country": "SLO",
-        "power": 346.3,
-        "percent": 55.2
+        "power": 342.9,
+        "percent": 54.9
       },
       {
         "rank": "2",
@@ -65395,14 +65395,14 @@
         "person_name": "Niko Cartl",
         "country": "SLO",
         "power": 103.7,
-        "percent": 16.5
+        "percent": 16.6
       },
       {
         "rank": "4",
         "person_name": "Tim Drenovec",
         "country": "SLO",
         "power": 89.0,
-        "percent": 14.2
+        "percent": 14.3
       },
       {
         "rank": "5",

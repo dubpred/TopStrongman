@@ -198196,5 +198196,128 @@
         "score": 7.0
       }
     ]
+  },
+  {
+    "contest_id": 3241,
+    "contest_name": "2026 Masters 50+ Scotland's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3241/2026-masters-50-scotlands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Craig Sigerson",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Garry  Burt",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrew Favell",
+        "country": "SCO",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3242,
+    "contest_name": "2026 Masters U105 Scotland's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3242/2026-masters-u105-scotlands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Larry Wood",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Alex  Shepherd",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dhanni Moar",
+        "country": "SCO",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3243,
+    "contest_name": "2026 Masters Scotland's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3243/2026-masters-scotlands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Cox",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Dougie Black",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dhanni Moar",
+        "country": "SCO",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3244,
+    "contest_name": "2026 Masters Scotland's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3244/2026-masters-scotlands-strongest-woman",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Natalie  Partsanaki",
+        "country": "SCO",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3245,
+    "contest_name": "2026 Masters U73 Scotland's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3245/2026-masters-u73-scotlands-strongest-woman",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Wendy Stewart",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Emma Stewart",
+        "country": "SCO",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Suzzi MacMillan",
+        "country": "SCO",
+        "score": 0.0
+      }
+    ]
   }
 ]
