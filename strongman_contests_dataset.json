@@ -198406,5 +198406,230 @@
         "score": 4.5
       }
     ]
+  },
+  {
+    "contest_id": 3247,
+    "contest_name": "2026 Arnold Amateur Strongwoman UK",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3247/2026-arnold-amateur-strongwoman-uk",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chloe Brennan",
+        "country": "GBR",
+        "score": 19.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Alice  Cartmail",
+        "country": "GBR",
+        "score": 18.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrea Seed",
+        "country": "GBR",
+        "score": 15.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Shannon Smith",
+        "country": "GBR",
+        "score": 13.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Sam Taylor",
+        "country": "GBR",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3248,
+    "contest_name": "2026 Masters Arnold Amateur Strongwoman UK",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3248/2026-masters-arnold-amateur-strongwoman-uk",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Lucy Hardwick",
+        "country": "GBR",
+        "score": 24.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ceinwen Chavez",
+        "country": "USA",
+        "score": 24.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Carys Parry",
+        "country": "GBR",
+        "score": 21.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Natalie Alleyne",
+        "country": "GBR",
+        "score": 18.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Abi Durrans",
+        "country": "GBR",
+        "score": 8.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Eve Bennett",
+        "country": "GBR",
+        "score": 2.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3249,
+    "contest_name": "2026 PohÃ¡rovka (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3249/2026-poharovka-men",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "score": 17.0
+      },
+      {
+        "rank": "2",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 15.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 13.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Roberto Cvijetic",
+        "country": "CRO",
+        "score": 13.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3250,
+    "contest_name": "2026 PohÃ¡rovka (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3250/2026-poharovka-women",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Vanessza Dávid",
+        "country": "HUN",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3251,
+    "contest_name": "2026 U105 PohÃ¡rovka",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3251/2026-u105-poharovka",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jan Jírek",
+        "country": "CZE",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3252,
+    "contest_name": "2026 U90 PohÃ¡rovka",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3252/2026-u90-poharovka",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Radovan  Mešina",
+        "country": "SVK",
+        "score": 30.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Vojtěch  Betka",
+        "country": "CZE",
+        "score": 30.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Erik Krajčovič",
+        "country": "SVK",
+        "score": 30.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Radoslav Ferjanc",
+        "country": "SVK",
+        "score": 27.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Adam Zajiček",
+        "country": "CZE",
+        "score": 22.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jaroslav Frantisek",
+        "country": "CZE",
+        "score": 15.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Louka  Konings",
+        "country": "BEL",
+        "score": 14.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3253,
+    "contest_name": "2026 U80 PohÃ¡rovka",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3253/2026-u80-poharovka",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Adam Bandoľa",
+        "country": "SVK",
+        "score": 13.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ladislav Daněček",
+        "country": "CZE",
+        "score": 13.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jan Marek",
+        "country": "CZE",
+        "score": 7.0
+      }
+    ]
   }
 ]

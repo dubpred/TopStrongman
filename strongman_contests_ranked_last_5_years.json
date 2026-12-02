@@ -23604,6 +23604,112 @@
     "competition_rank": 197
   },
   {
+    "contest_id": 2976,
+    "contest_name": "2026 PSL Trophy",
+    "details": "DunajskÃ¡ Streda, Slovakia, 2026-09-25",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 9,
+    "raw_difficulty": 4006.8658179905074,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "power": 1083.2,
+        "percent": 27.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "power": 1044.7,
+        "percent": 26.1
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 10.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Jaroslav Mockovčiak",
+        "country": "SVK",
+        "power": 307.5,
+        "percent": 7.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Oskar Ziółkowski",
+        "country": "POL",
+        "power": 1164.2,
+        "percent": 29.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "score": 150.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "score": 150.0
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 140.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jaroslav Mockovčiak",
+        "country": "SVK",
+        "score": 135.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Oskar Ziółkowski",
+        "country": "POL",
+        "score": 130.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Donatas Maskolaitis",
+        "country": "LTU",
+        "score": 90.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ferenc Kovács",
+        "country": "HUN",
+        "score": 60.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Ákos Labát",
+        "country": "SVK",
+        "score": 60.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jakub Szczechowski",
+        "country": "POL",
+        "score": 10.0
+      }
+    ],
+    "difficulty_score": 58.4,
+    "competition_rank": 198
+  },
+  {
     "contest_id": 1962,
     "contest_name": "2025 Lithuania's Strongest Man",
     "details": "Utena, Lithuania, 2025-08-30",
@@ -23707,7 +23813,7 @@
       }
     ],
     "difficulty_score": 58.3,
-    "competition_rank": 198
+    "competition_rank": 199
   },
   {
     "contest_id": 1605,
@@ -23819,7 +23925,7 @@
       }
     ],
     "difficulty_score": 58.2,
-    "competition_rank": 199
+    "competition_rank": 200
   },
   {
     "contest_id": 2642,
@@ -23955,112 +24061,6 @@
       }
     ],
     "difficulty_score": 58.1,
-    "competition_rank": 200
-  },
-  {
-    "contest_id": 2976,
-    "contest_name": "2026 PSL Trophy",
-    "details": "DunajskÃ¡ Streda, Slovakia, 2026-09-25",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 9,
-    "raw_difficulty": 3979.985933361672,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "power": 1083.2,
-        "percent": 27.2
-      },
-      {
-        "rank": "2",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "power": 1044.7,
-        "percent": 26.2
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 9.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Jaroslav Mockovčiak",
-        "country": "SVK",
-        "power": 307.5,
-        "percent": 7.7
-      },
-      {
-        "rank": "5",
-        "person_name": "Oskar Ziółkowski",
-        "country": "POL",
-        "power": 1164.2,
-        "percent": 29.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "score": 150.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "score": 150.0
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 140.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Jaroslav Mockovčiak",
-        "country": "SVK",
-        "score": 135.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Oskar Ziółkowski",
-        "country": "POL",
-        "score": 130.0
-      },
-      {
-        "rank": "6",
-        "person_name": "Donatas Maskolaitis",
-        "country": "LTU",
-        "score": 90.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Ferenc Kovács",
-        "country": "HUN",
-        "score": 60.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Ákos Labát",
-        "country": "SVK",
-        "score": 60.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Jakub Szczechowski",
-        "country": "POL",
-        "score": 10.0
-      }
-    ],
-    "difficulty_score": 57.8,
     "competition_rank": 201
   },
   {
@@ -29638,300 +29638,6 @@
     "competition_rank": 249
   },
   {
-    "contest_id": 2902,
-    "contest_name": "2026 Moldova's Strongest Man",
-    "details": "ChiÈinÄu, Moldova, 2026-08-30",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 3409.7527184963183,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Sergiu Coadă",
-        "country": "MDA",
-        "power": 997.4,
-        "percent": 29.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Iulian Prijelevschi",
-        "country": "MDA",
-        "power": 1026.1,
-        "percent": 30.1
-      },
-      {
-        "rank": "3",
-        "person_name": "Adrian Borș",
-        "country": "MDA",
-        "power": 553.5,
-        "percent": 16.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Rădvan Nicolae",
-        "country": "MDA",
-        "power": 275.3,
-        "percent": 8.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Tudor Popa",
-        "country": "MDA",
-        "power": 557.5,
-        "percent": 16.4
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Sergiu Coadă",
-        "country": "MDA",
-        "score": 39.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Iulian Prijelevschi",
-        "country": "MDA",
-        "score": 38.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Adrian Borș",
-        "country": "MDA",
-        "score": 35.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Rădvan Nicolae",
-        "country": "MDA",
-        "score": 34.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Tudor Popa",
-        "country": "MDA",
-        "score": 33.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Christian Busuioc",
-        "country": "MDA",
-        "score": 30.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Alexandru Șatalenco",
-        "country": "MDA",
-        "score": 20.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Dmitri Cebotari",
-        "country": "MDA",
-        "score": 19.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Petru Schimbător",
-        "country": "MDA",
-        "score": 13.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Anatoly Malniev",
-        "country": "MDA",
-        "score": 11.5
-      }
-    ],
-    "difficulty_score": 45.8,
-    "competition_rank": 250
-  },
-  {
-    "contest_id": 2946,
-    "contest_name": "2026 Russia's Strongest Man",
-    "details": "Podolsk, Russia, 2026-09-12",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 7,
-    "raw_difficulty": 3371.134647488297,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "David Shamey",
-        "country": "RUS",
-        "power": 988.1,
-        "percent": 29.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Valentin Akimov",
-        "country": "RUS",
-        "power": 806.1,
-        "percent": 23.9
-      },
-      {
-        "rank": "3",
-        "person_name": "Dmitrii Samoilov",
-        "country": "RUS",
-        "power": 642.3,
-        "percent": 19.1
-      },
-      {
-        "rank": "4",
-        "person_name": "Roman Druzhinin",
-        "country": "RUS",
-        "power": 455.1,
-        "percent": 13.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Dmitry Logunov",
-        "country": "RUS",
-        "power": 479.5,
-        "percent": 14.2
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "David Shamey",
-        "country": "RUS",
-        "score": 26.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Valentin Akimov",
-        "country": "RUS",
-        "score": 22.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Dmitrii Samoilov",
-        "country": "RUS",
-        "score": 20.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Roman Druzhinin",
-        "country": "RUS",
-        "score": 14.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Dmitry Logunov",
-        "country": "RUS",
-        "score": 9.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Egor Makarov",
-        "country": "RUS",
-        "score": 9.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Mikhail Rudavin",
-        "country": "RUS",
-        "score": 8.5
-      }
-    ],
-    "difficulty_score": 45.0,
-    "competition_rank": 251
-  },
-  {
-    "contest_id": 2016,
-    "contest_name": "2025 Central European Strongman Cup",
-    "details": "Jordanów, Poland, 2025-08-09",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 6,
-    "raw_difficulty": 3352.460953588684,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "power": 717.4,
-        "percent": 21.4
-      },
-      {
-        "rank": "2",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "power": 1044.7,
-        "percent": 31.2
-      },
-      {
-        "rank": "3",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "power": 1025.6,
-        "percent": 30.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Vojtěch Kučera",
-        "country": "CZE",
-        "power": 428.6,
-        "percent": 12.8
-      },
-      {
-        "rank": "5",
-        "person_name": "Matěj Svoboda",
-        "country": "CZE",
-        "power": 136.1,
-        "percent": 4.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "score": 0
-      },
-      {
-        "rank": "2",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "score": 0
-      },
-      {
-        "rank": "3",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "score": 0
-      },
-      {
-        "rank": "4",
-        "person_name": "Vojtěch Kučera",
-        "country": "CZE",
-        "score": 0
-      },
-      {
-        "rank": "5",
-        "person_name": "Matěj Svoboda",
-        "country": "CZE",
-        "score": 0
-      },
-      {
-        "rank": "6",
-        "person_name": "Patrik Uváček",
-        "country": "SVK",
-        "score": 0
-      }
-    ],
-    "difficulty_score": 44.7,
-    "competition_rank": 252
-  },
-  {
     "contest_id": 2358,
     "contest_name": "2026 Pahlavon Mahmud Strongman Grand Prix",
     "details": "Khiva, Uzbekistan, 2026-06-12 to 2026-06-14",
@@ -29940,42 +29646,42 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 19,
-    "raw_difficulty": 3351.1350513267116,
+    "raw_difficulty": 3408.6811943992143,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Muhammad Ali Tokhtamatov",
         "country": "UZB",
         "power": 781.9,
-        "percent": 23.3
+        "percent": 22.9
       },
       {
         "rank": "2",
         "person_name": "Tiano Fa'apoi",
         "country": "NZL",
         "power": 691.9,
-        "percent": 20.6
+        "percent": 20.3
       },
       {
         "rank": "3",
         "person_name": "Vilius Jokužys",
         "country": "LTU",
         "power": 1294.3,
-        "percent": 38.6
+        "percent": 38.0
       },
       {
         "rank": "4",
         "person_name": "Reza Gheitasi",
         "country": "IRI",
         "power": 468.2,
-        "percent": 14.0
+        "percent": 13.7
       },
       {
         "rank": "5",
         "person_name": "Ivan Myskovets",
         "country": "UKR",
-        "power": 114.9,
-        "percent": 3.4
+        "power": 172.4,
+        "percent": 5.1
       }
     ],
     "results": [
@@ -30094,7 +29800,301 @@
         "score": 11
       }
     ],
-    "difficulty_score": 44.6,
+    "difficulty_score": 45.8,
+    "competition_rank": 250
+  },
+  {
+    "contest_id": 2902,
+    "contest_name": "2026 Moldova's Strongest Man",
+    "details": "ChiÈinÄu, Moldova, 2026-08-30",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 3409.7527184963183,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Sergiu Coadă",
+        "country": "MDA",
+        "power": 997.4,
+        "percent": 29.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Iulian Prijelevschi",
+        "country": "MDA",
+        "power": 1026.1,
+        "percent": 30.1
+      },
+      {
+        "rank": "3",
+        "person_name": "Adrian Borș",
+        "country": "MDA",
+        "power": 553.5,
+        "percent": 16.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Rădvan Nicolae",
+        "country": "MDA",
+        "power": 275.3,
+        "percent": 8.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Tudor Popa",
+        "country": "MDA",
+        "power": 557.5,
+        "percent": 16.4
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sergiu Coadă",
+        "country": "MDA",
+        "score": 39.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Iulian Prijelevschi",
+        "country": "MDA",
+        "score": 38.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Adrian Borș",
+        "country": "MDA",
+        "score": 35.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Rădvan Nicolae",
+        "country": "MDA",
+        "score": 34.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Tudor Popa",
+        "country": "MDA",
+        "score": 33.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Christian Busuioc",
+        "country": "MDA",
+        "score": 30.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Alexandru Șatalenco",
+        "country": "MDA",
+        "score": 20.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Dmitri Cebotari",
+        "country": "MDA",
+        "score": 19.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Petru Schimbător",
+        "country": "MDA",
+        "score": 13.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Anatoly Malniev",
+        "country": "MDA",
+        "score": 11.5
+      }
+    ],
+    "difficulty_score": 45.8,
+    "competition_rank": 251
+  },
+  {
+    "contest_id": 2946,
+    "contest_name": "2026 Russia's Strongest Man",
+    "details": "Podolsk, Russia, 2026-09-12",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 7,
+    "raw_difficulty": 3371.134647488297,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "David Shamey",
+        "country": "RUS",
+        "power": 988.1,
+        "percent": 29.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Valentin Akimov",
+        "country": "RUS",
+        "power": 806.1,
+        "percent": 23.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Dmitrii Samoilov",
+        "country": "RUS",
+        "power": 642.3,
+        "percent": 19.1
+      },
+      {
+        "rank": "4",
+        "person_name": "Roman Druzhinin",
+        "country": "RUS",
+        "power": 455.1,
+        "percent": 13.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Dmitry Logunov",
+        "country": "RUS",
+        "power": 479.5,
+        "percent": 14.2
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "David Shamey",
+        "country": "RUS",
+        "score": 26.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Valentin Akimov",
+        "country": "RUS",
+        "score": 22.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Dmitrii Samoilov",
+        "country": "RUS",
+        "score": 20.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Roman Druzhinin",
+        "country": "RUS",
+        "score": 14.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Dmitry Logunov",
+        "country": "RUS",
+        "score": 9.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Egor Makarov",
+        "country": "RUS",
+        "score": 9.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Mikhail Rudavin",
+        "country": "RUS",
+        "score": 8.5
+      }
+    ],
+    "difficulty_score": 45.0,
+    "competition_rank": 252
+  },
+  {
+    "contest_id": 2016,
+    "contest_name": "2025 Central European Strongman Cup",
+    "details": "Jordanów, Poland, 2025-08-09",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 6,
+    "raw_difficulty": 3352.460953588684,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "power": 717.4,
+        "percent": 21.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "power": 1044.7,
+        "percent": 31.2
+      },
+      {
+        "rank": "3",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "power": 1025.6,
+        "percent": 30.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Vojtěch Kučera",
+        "country": "CZE",
+        "power": 428.6,
+        "percent": 12.8
+      },
+      {
+        "rank": "5",
+        "person_name": "Matěj Svoboda",
+        "country": "CZE",
+        "power": 136.1,
+        "percent": 4.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "score": 0
+      },
+      {
+        "rank": "2",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "score": 0
+      },
+      {
+        "rank": "3",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "score": 0
+      },
+      {
+        "rank": "4",
+        "person_name": "Vojtěch Kučera",
+        "country": "CZE",
+        "score": 0
+      },
+      {
+        "rank": "5",
+        "person_name": "Matěj Svoboda",
+        "country": "CZE",
+        "score": 0
+      },
+      {
+        "rank": "6",
+        "person_name": "Patrik Uváček",
+        "country": "SVK",
+        "score": 0
+      }
+    ],
+    "difficulty_score": 44.7,
     "competition_rank": 253
   },
   {
@@ -32906,6 +32906,118 @@
     "competition_rank": 277
   },
   {
+    "contest_id": 2492,
+    "contest_name": "2025 PSL Truck Pull Championships",
+    "details": "Siófok, Hungary, 2025-07-25",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 3126.181090018799,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Vladan Živkovič",
+        "country": "SRB",
+        "power": 203.3,
+        "percent": 6.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "power": 1218.2,
+        "percent": 39.0
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 13.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Patrik Uváček",
+        "country": "SVK",
+        "power": 252.6,
+        "percent": 8.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "power": 1044.7,
+        "percent": 33.4
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Vladan Živkovič",
+        "country": "SRB",
+        "score": 20
+      },
+      {
+        "rank": "2",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "score": 14
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 13
+      },
+      {
+        "rank": "4",
+        "person_name": "Patrik Uváček",
+        "country": "SVK",
+        "score": 13
+      },
+      {
+        "rank": "5",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "score": 12
+      },
+      {
+        "rank": "6",
+        "person_name": "Ervin Toots",
+        "country": "EST",
+        "score": 9.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Niko Voutilainen",
+        "country": "FIN",
+        "score": 9
+      },
+      {
+        "rank": "8",
+        "person_name": "Ferenc Kovács",
+        "country": "HUN",
+        "score": 8
+      },
+      {
+        "rank": "9",
+        "person_name": "Jesper Hansson",
+        "country": "SWE",
+        "score": 6.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "score": 5
+      }
+    ],
+    "difficulty_score": 40.2,
+    "competition_rank": 278
+  },
+  {
     "contest_id": 1567,
     "contest_name": "2024 Czechia's Strongest Man",
     "details": "Aš, Czech Republic, 2024-05-18",
@@ -33027,118 +33139,6 @@
       }
     ],
     "difficulty_score": 39.8,
-    "competition_rank": 278
-  },
-  {
-    "contest_id": 2492,
-    "contest_name": "2025 PSL Truck Pull Championships",
-    "details": "Siófok, Hungary, 2025-07-25",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 3099.301205389964,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Vladan Živkovič",
-        "country": "SRB",
-        "power": 203.3,
-        "percent": 6.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "power": 1218.2,
-        "percent": 39.3
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 12.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Patrik Uváček",
-        "country": "SVK",
-        "power": 252.6,
-        "percent": 8.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "power": 1044.7,
-        "percent": 33.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Vladan Živkovič",
-        "country": "SRB",
-        "score": 20
-      },
-      {
-        "rank": "2",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "score": 14
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 13
-      },
-      {
-        "rank": "4",
-        "person_name": "Patrik Uváček",
-        "country": "SVK",
-        "score": 13
-      },
-      {
-        "rank": "5",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "score": 12
-      },
-      {
-        "rank": "6",
-        "person_name": "Ervin Toots",
-        "country": "EST",
-        "score": 9.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Niko Voutilainen",
-        "country": "FIN",
-        "score": 9
-      },
-      {
-        "rank": "8",
-        "person_name": "Ferenc Kovács",
-        "country": "HUN",
-        "score": 8
-      },
-      {
-        "rank": "9",
-        "person_name": "Jesper Hansson",
-        "country": "SWE",
-        "score": 6.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "score": 5
-      }
-    ],
-    "difficulty_score": 39.7,
     "competition_rank": 279
   },
   {
@@ -35116,6 +35116,136 @@
     "competition_rank": 297
   },
   {
+    "contest_id": 2580,
+    "contest_name": "2026 Strongman Games Aš",
+    "details": "Aš, Czech Republic, 2026-05-16",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 2932.101942838426,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 13.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Luboš Klinecký",
+        "country": "CZE",
+        "power": 658.7,
+        "percent": 22.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Kryštof Ptáček",
+        "country": "CZE",
+        "power": 167.3,
+        "percent": 5.7
+      },
+      {
+        "rank": "4",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "power": 615.6,
+        "percent": 21.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "power": 1083.2,
+        "percent": 36.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 61.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Luboš Klinecký",
+        "country": "CZE",
+        "score": 58.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Kryštof Ptáček",
+        "country": "CZE",
+        "score": 57
+      },
+      {
+        "rank": "4",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "score": 55.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "score": 52.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Vojtěch Kučera",
+        "country": "CZE",
+        "score": 46.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "score": 46.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "score": 37.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Marcel Šmejkal",
+        "country": "CZE",
+        "score": 36.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Matěj Brabec",
+        "country": "CZE",
+        "score": 34.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Petr Klich",
+        "country": "CZE",
+        "score": 20
+      },
+      {
+        "rank": "12",
+        "person_name": "Jaroslav Svoboda",
+        "country": "CZE",
+        "score": 20
+      },
+      {
+        "rank": "13",
+        "person_name": "Petr Toman",
+        "country": "CZE",
+        "score": 19.5
+      }
+    ],
+    "difficulty_score": 36.5,
+    "competition_rank": 298
+  },
+  {
     "contest_id": 2903,
     "contest_name": "2026 Finland's Strongest Man",
     "details": "Lappeenranta, Finland, 2026-08-29 to 2026-08-30",
@@ -35237,7 +35367,7 @@
       }
     ],
     "difficulty_score": 36.1,
-    "competition_rank": 298
+    "competition_rank": 299
   },
   {
     "contest_id": 2550,
@@ -35349,7 +35479,7 @@
       }
     ],
     "difficulty_score": 36.0,
-    "competition_rank": 299
+    "competition_rank": 300
   },
   {
     "contest_id": 2827,
@@ -35449,7 +35579,7 @@
       }
     ],
     "difficulty_score": 35.9,
-    "competition_rank": 300
+    "competition_rank": 301
   },
   {
     "contest_id": 2764,
@@ -35573,7 +35703,7 @@
       }
     ],
     "difficulty_score": 35.5,
-    "competition_rank": 301
+    "competition_rank": 302
   },
   {
     "contest_id": 2803,
@@ -35661,7 +35791,125 @@
       }
     ],
     "difficulty_score": 35.5,
-    "competition_rank": 302
+    "competition_rank": 303
+  },
+  {
+    "contest_id": 2801,
+    "contest_name": "2026 Black Sea Open Cup",
+    "details": "Batumi, Georgia, 2026-07-25",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 2869.0642171744057,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Muhammad Ali Tokhtamatov",
+        "country": "UZB",
+        "power": 781.9,
+        "percent": 27.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "power": 1216.5,
+        "percent": 42.4
+      },
+      {
+        "rank": "3",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "power": 172.4,
+        "percent": 6.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Avtandil Karmazanashvili",
+        "country": "GEO",
+        "power": 432.9,
+        "percent": 15.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Markus Tank",
+        "country": "EST",
+        "power": 265.4,
+        "percent": 9.3
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Muhammad Ali Tokhtamatov",
+        "country": "UZB",
+        "score": 54.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "score": 46
+      },
+      {
+        "rank": "3",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 43
+      },
+      {
+        "rank": "4",
+        "person_name": "Avtandil Karmazanashvili",
+        "country": "GEO",
+        "score": 37
+      },
+      {
+        "rank": "5",
+        "person_name": "Markus Tank",
+        "country": "EST",
+        "score": 35
+      },
+      {
+        "rank": "6",
+        "person_name": "Vadim Makartsov",
+        "country": "KAZ",
+        "score": 31.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Ali Aliyev",
+        "country": "AZE",
+        "score": 24.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Iskhokzhon Shamuratov",
+        "country": "KYR",
+        "score": 21.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Valiko Pipia",
+        "country": "GEO",
+        "score": 18.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Amiri Surmava",
+        "country": "GEO",
+        "score": 8
+      },
+      {
+        "rank": "11",
+        "person_name": "Akaki Tsintskaladze",
+        "country": "GEO",
+        "score": 2.5
+      }
+    ],
+    "difficulty_score": 35.4,
+    "competition_rank": 304
   },
   {
     "contest_id": 1308,
@@ -35785,7 +36033,7 @@
       }
     ],
     "difficulty_score": 35.3,
-    "competition_rank": 303
+    "competition_rank": 305
   },
   {
     "contest_id": 2186,
@@ -35885,7 +36133,7 @@
       }
     ],
     "difficulty_score": 35.3,
-    "competition_rank": 304
+    "competition_rank": 306
   },
   {
     "contest_id": 2538,
@@ -36003,7 +36251,7 @@
       }
     ],
     "difficulty_score": 35.2,
-    "competition_rank": 305
+    "competition_rank": 307
   },
   {
     "contest_id": 1839,
@@ -36127,7 +36375,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 306
+    "competition_rank": 308
   },
   {
     "contest_id": 1872,
@@ -36245,7 +36493,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 307
+    "competition_rank": 309
   },
   {
     "contest_id": 2544,
@@ -36357,7 +36605,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 308
+    "competition_rank": 310
   },
   {
     "contest_id": 1869,
@@ -36523,7 +36771,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 309
+    "competition_rank": 311
   },
   {
     "contest_id": 2018,
@@ -36611,7 +36859,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 310
+    "competition_rank": 312
   },
   {
     "contest_id": 3175,
@@ -36723,7 +36971,7 @@
       }
     ],
     "difficulty_score": 35.0,
-    "competition_rank": 311
+    "competition_rank": 313
   },
   {
     "contest_id": 1718,
@@ -36847,7 +37095,7 @@
       }
     ],
     "difficulty_score": 34.9,
-    "competition_rank": 312
+    "competition_rank": 314
   },
   {
     "contest_id": 1702,
@@ -36959,7 +37207,7 @@
       }
     ],
     "difficulty_score": 34.8,
-    "competition_rank": 313
+    "competition_rank": 315
   },
   {
     "contest_id": 2599,
@@ -37071,137 +37319,7 @@
       }
     ],
     "difficulty_score": 34.8,
-    "competition_rank": 314
-  },
-  {
-    "contest_id": 2580,
-    "contest_name": "2026 Strongman Games Aš",
-    "details": "Aš, Czech Republic, 2026-05-16",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 2826.578931073485,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 13.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Luboš Klinecký",
-        "country": "CZE",
-        "power": 658.7,
-        "percent": 23.3
-      },
-      {
-        "rank": "3",
-        "person_name": "Kryštof Ptáček",
-        "country": "CZE",
-        "power": 167.3,
-        "percent": 5.9
-      },
-      {
-        "rank": "4",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "power": 537.0,
-        "percent": 19.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "power": 1083.2,
-        "percent": 38.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 61.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Luboš Klinecký",
-        "country": "CZE",
-        "score": 58.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Kryštof Ptáček",
-        "country": "CZE",
-        "score": 57
-      },
-      {
-        "rank": "4",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "score": 55.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "score": 52.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Vojtěch Kučera",
-        "country": "CZE",
-        "score": 46.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "score": 46.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "score": 37.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Marcel Šmejkal",
-        "country": "CZE",
-        "score": 36.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Matěj Brabec",
-        "country": "CZE",
-        "score": 34.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Petr Klich",
-        "country": "CZE",
-        "score": 20
-      },
-      {
-        "rank": "12",
-        "person_name": "Jaroslav Svoboda",
-        "country": "CZE",
-        "score": 20
-      },
-      {
-        "rank": "13",
-        "person_name": "Petr Toman",
-        "country": "CZE",
-        "score": 19.5
-      }
-    ],
-    "difficulty_score": 34.6,
-    "competition_rank": 315
+    "competition_rank": 316
   },
   {
     "contest_id": 2904,
@@ -37283,124 +37401,6 @@
       }
     ],
     "difficulty_score": 34.6,
-    "competition_rank": 316
-  },
-  {
-    "contest_id": 2801,
-    "contest_name": "2026 Black Sea Open Cup",
-    "details": "Batumi, Georgia, 2026-07-25",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 2811.5180741019026,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Muhammad Ali Tokhtamatov",
-        "country": "UZB",
-        "power": 781.9,
-        "percent": 27.8
-      },
-      {
-        "rank": "2",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "power": 1216.5,
-        "percent": 43.3
-      },
-      {
-        "rank": "3",
-        "person_name": "Ivan Myskovets",
-        "country": "UKR",
-        "power": 114.9,
-        "percent": 4.1
-      },
-      {
-        "rank": "4",
-        "person_name": "Avtandil Karmazanashvili",
-        "country": "GEO",
-        "power": 432.9,
-        "percent": 15.4
-      },
-      {
-        "rank": "5",
-        "person_name": "Markus Tank",
-        "country": "EST",
-        "power": 265.4,
-        "percent": 9.4
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Muhammad Ali Tokhtamatov",
-        "country": "UZB",
-        "score": 54.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "score": 46
-      },
-      {
-        "rank": "3",
-        "person_name": "Ivan Myskovets",
-        "country": "UKR",
-        "score": 43
-      },
-      {
-        "rank": "4",
-        "person_name": "Avtandil Karmazanashvili",
-        "country": "GEO",
-        "score": 37
-      },
-      {
-        "rank": "5",
-        "person_name": "Markus Tank",
-        "country": "EST",
-        "score": 35
-      },
-      {
-        "rank": "6",
-        "person_name": "Vadim Makartsov",
-        "country": "KAZ",
-        "score": 31.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Ali Aliyev",
-        "country": "AZE",
-        "score": 24.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Iskhokzhon Shamuratov",
-        "country": "KYR",
-        "score": 21.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Valiko Pipia",
-        "country": "GEO",
-        "score": 18.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Amiri Surmava",
-        "country": "GEO",
-        "score": 8
-      },
-      {
-        "rank": "11",
-        "person_name": "Akaki Tsintskaladze",
-        "country": "GEO",
-        "score": 2.5
-      }
-    ],
-    "difficulty_score": 34.3,
     "competition_rank": 317
   },
   {
@@ -37870,6 +37870,142 @@
     "competition_rank": 321
   },
   {
+    "contest_id": 1734,
+    "contest_name": "2024 Strongman Golčův Jeníkov",
+    "details": "Golčův Jeníkov, Czech Republic, 2024-07-14",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 14,
+    "raw_difficulty": 2776.8303174248795,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "power": 412.6,
+        "percent": 14.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "power": 829.4,
+        "percent": 29.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Luboš Klinecký",
+        "country": "CZE",
+        "power": 658.7,
+        "percent": 23.7
+      },
+      {
+        "rank": "4",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 14.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Josef Hojdar",
+        "country": "CZE",
+        "power": 468.8,
+        "percent": 16.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "score": 58
+      },
+      {
+        "rank": "2",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "score": 53
+      },
+      {
+        "rank": "3",
+        "person_name": "Luboš Klinecký",
+        "country": "CZE",
+        "score": 44
+      },
+      {
+        "rank": "4",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 41
+      },
+      {
+        "rank": "5",
+        "person_name": "Josef Hojdar",
+        "country": "CZE",
+        "score": 39
+      },
+      {
+        "rank": "6",
+        "person_name": "Václav Miláček",
+        "country": "CZE",
+        "score": 38
+      },
+      {
+        "rank": "7",
+        "person_name": "Dominik Ponocný",
+        "country": "CZE",
+        "score": 37
+      },
+      {
+        "rank": "8",
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "score": 34
+      },
+      {
+        "rank": "9",
+        "person_name": "Emil Barták",
+        "country": "CZE",
+        "score": 28
+      },
+      {
+        "rank": "10",
+        "person_name": "Matěj Svoboda",
+        "country": "CZE",
+        "score": 23
+      },
+      {
+        "rank": "11",
+        "person_name": "Ivan Hryhorovskyy",
+        "country": "UKR",
+        "score": 22
+      },
+      {
+        "rank": "12",
+        "person_name": "Tomasz Bator",
+        "country": "POL",
+        "score": 20
+      },
+      {
+        "rank": "13",
+        "person_name": "Janusz Kułaga",
+        "country": "POL",
+        "score": 16
+      },
+      {
+        "rank": "14",
+        "person_name": "Petr Pastýřík",
+        "country": "CZE",
+        "score": 4
+      }
+    ],
+    "difficulty_score": 33.7,
+    "competition_rank": 322
+  },
+  {
     "contest_id": 2585,
     "contest_name": "2026 Classique Hivernale",
     "details": "Sherbrooke, Canada, 2026-02-21",
@@ -37997,7 +38133,7 @@
       }
     ],
     "difficulty_score": 33.7,
-    "competition_rank": 322
+    "competition_rank": 323
   },
   {
     "contest_id": 2802,
@@ -38085,143 +38221,125 @@
       }
     ],
     "difficulty_score": 33.5,
-    "competition_rank": 323
+    "competition_rank": 324
   },
   {
-    "contest_id": 1734,
-    "contest_name": "2024 Strongman Golčův Jeníkov",
-    "details": "Golčův Jeníkov, Czech Republic, 2024-07-14",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 1.0,
+    "contest_id": 2770,
+    "contest_name": "2026 Czechia's Strongest Man",
+    "details": "Golčův Jeníkov, Czech Republic, 2026-07-12",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
     "division": "men",
-    "total_competitors": 14,
-    "raw_difficulty": 2749.9504327960444,
+    "total_competitors": 11,
+    "raw_difficulty": 2756.49819380221,
     "top_5_finishers": [
       {
         "rank": "1",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "power": 412.6,
-        "percent": 15.0
-      },
-      {
-        "rank": "2",
         "person_name": "Štěpán Bystřinec",
         "country": "CZE",
         "power": 829.4,
-        "percent": 30.2
+        "percent": 30.1
+      },
+      {
+        "rank": "2",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "power": 615.6,
+        "percent": 22.3
       },
       {
         "rank": "3",
         "person_name": "Luboš Klinecký",
         "country": "CZE",
         "power": 658.7,
-        "percent": 24.0
+        "percent": 23.9
       },
       {
         "rank": "4",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 13.8
-      },
-      {
-        "rank": "5",
         "person_name": "Josef Hojdar",
         "country": "CZE",
         "power": 468.8,
         "percent": 17.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jaroslav Tomášek",
+        "country": "CZE",
+        "power": 183.9,
+        "percent": 6.7
       }
     ],
     "results": [
       {
         "rank": "1",
-        "person_name": "Pavel Zadražil",
+        "person_name": "Štěpán Bystřinec",
         "country": "CZE",
-        "score": 58
+        "score": 50.5
       },
       {
         "rank": "2",
-        "person_name": "Štěpán Bystřinec",
+        "person_name": "Viktor Čajka",
         "country": "CZE",
-        "score": 53
+        "score": 45
       },
       {
         "rank": "3",
         "person_name": "Luboš Klinecký",
         "country": "CZE",
-        "score": 44
+        "score": 44.5
       },
       {
         "rank": "4",
-        "person_name": "František Nový",
+        "person_name": "Josef Hojdar",
         "country": "CZE",
-        "score": 41
+        "score": 39.5
       },
       {
         "rank": "5",
-        "person_name": "Josef Hojdar",
+        "person_name": "Jaroslav Tomášek",
         "country": "CZE",
-        "score": 39
+        "score": 35.5
       },
       {
         "rank": "6",
-        "person_name": "Václav Miláček",
+        "person_name": "Pavel Zadražil",
         "country": "CZE",
-        "score": 38
+        "score": 33.5
       },
       {
         "rank": "7",
-        "person_name": "Dominik Ponocný",
+        "person_name": "František Nový",
         "country": "CZE",
-        "score": 37
+        "score": 30.5
       },
       {
         "rank": "8",
-        "person_name": "Matyáš Funiok",
+        "person_name": "Matěj Brabec",
         "country": "CZE",
-        "score": 34
+        "score": 12.5
       },
       {
         "rank": "9",
-        "person_name": "Emil Barták",
+        "person_name": "Petr Toman",
         "country": "CZE",
-        "score": 28
+        "score": 5.5
       },
       {
         "rank": "10",
-        "person_name": "Matěj Svoboda",
+        "person_name": "Lukáš Tesař",
         "country": "CZE",
-        "score": 23
+        "score": 3
       },
       {
         "rank": "11",
-        "person_name": "Ivan Hryhorovskyy",
-        "country": "UKR",
-        "score": 22
-      },
-      {
-        "rank": "12",
-        "person_name": "Tomasz Bator",
-        "country": "POL",
-        "score": 20
-      },
-      {
-        "rank": "13",
-        "person_name": "Janusz Kułaga",
-        "country": "POL",
-        "score": 16
-      },
-      {
-        "rank": "14",
-        "person_name": "Petr Pastýřík",
+        "person_name": "Jaroslav Svoboda",
         "country": "CZE",
-        "score": 4
+        "score": 0
       }
     ],
-    "difficulty_score": 33.2,
-    "competition_rank": 324
+    "difficulty_score": 33.3,
+    "competition_rank": 325
   },
   {
     "contest_id": 2833,
@@ -38309,7 +38427,7 @@
       }
     ],
     "difficulty_score": 33.2,
-    "competition_rank": 325
+    "competition_rank": 326
   },
   {
     "contest_id": 2938,
@@ -38397,7 +38515,7 @@
       }
     ],
     "difficulty_score": 33.1,
-    "competition_rank": 326
+    "competition_rank": 327
   },
   {
     "contest_id": 1912,
@@ -38491,7 +38609,7 @@
       }
     ],
     "difficulty_score": 33.0,
-    "competition_rank": 327
+    "competition_rank": 328
   },
   {
     "contest_id": 2008,
@@ -38621,7 +38739,7 @@
       }
     ],
     "difficulty_score": 32.9,
-    "competition_rank": 328
+    "competition_rank": 329
   },
   {
     "contest_id": 1400,
@@ -38745,7 +38863,7 @@
       }
     ],
     "difficulty_score": 32.5,
-    "competition_rank": 329
+    "competition_rank": 330
   },
   {
     "contest_id": 3220,
@@ -38840,7 +38958,7 @@
       }
     ],
     "difficulty_score": 32.5,
-    "competition_rank": 330
+    "competition_rank": 331
   },
   {
     "contest_id": 2906,
@@ -38952,7 +39070,7 @@
       }
     ],
     "difficulty_score": 32.4,
-    "competition_rank": 331
+    "competition_rank": 332
   },
   {
     "contest_id": 2806,
@@ -39040,7 +39158,7 @@
       }
     ],
     "difficulty_score": 32.1,
-    "competition_rank": 332
+    "competition_rank": 333
   },
   {
     "contest_id": 1725,
@@ -39140,7 +39258,7 @@
       }
     ],
     "difficulty_score": 32.0,
-    "competition_rank": 333
+    "competition_rank": 334
   },
   {
     "contest_id": 1824,
@@ -39264,124 +39382,6 @@
       }
     ],
     "difficulty_score": 32.0,
-    "competition_rank": 334
-  },
-  {
-    "contest_id": 2770,
-    "contest_name": "2026 Czechia's Strongest Man",
-    "details": "Golčův Jeníkov, Czech Republic, 2026-07-12",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 2677.8550666661044,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "power": 829.4,
-        "percent": 31.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "power": 537.0,
-        "percent": 20.1
-      },
-      {
-        "rank": "3",
-        "person_name": "Luboš Klinecký",
-        "country": "CZE",
-        "power": 658.7,
-        "percent": 24.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Josef Hojdar",
-        "country": "CZE",
-        "power": 468.8,
-        "percent": 17.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jaroslav Tomášek",
-        "country": "CZE",
-        "power": 183.9,
-        "percent": 6.9
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "score": 50.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "score": 45
-      },
-      {
-        "rank": "3",
-        "person_name": "Luboš Klinecký",
-        "country": "CZE",
-        "score": 44.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Josef Hojdar",
-        "country": "CZE",
-        "score": 39.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jaroslav Tomášek",
-        "country": "CZE",
-        "score": 35.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "score": 33.5
-      },
-      {
-        "rank": "7",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 30.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Matěj Brabec",
-        "country": "CZE",
-        "score": 12.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Petr Toman",
-        "country": "CZE",
-        "score": 5.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Lukáš Tesař",
-        "country": "CZE",
-        "score": 3
-      },
-      {
-        "rank": "11",
-        "person_name": "Jaroslav Svoboda",
-        "country": "CZE",
-        "score": 0
-      }
-    ],
-    "difficulty_score": 31.9,
     "competition_rank": 335
   },
   {
@@ -48057,6 +48057,94 @@
     "competition_rank": 412
   },
   {
+    "contest_id": 1942,
+    "contest_name": "2025 Strongman Cup",
+    "details": "Gniewino, Poland, 2025-05-04",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 6,
+    "raw_difficulty": 2143.253846091253,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "power": 717.4,
+        "percent": 33.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "power": 1083.2,
+        "percent": 50.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Sławomir Toczek",
+        "country": "POL",
+        "power": 45.5,
+        "percent": 2.1
+      },
+      {
+        "rank": "4",
+        "person_name": "Tomasz Lademann",
+        "country": "POL",
+        "power": 199.6,
+        "percent": 9.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Roberto Cvijetic",
+        "country": "CRO",
+        "power": 97.5,
+        "percent": 4.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "score": 27.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "score": 21.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Sławomir Toczek",
+        "country": "POL",
+        "score": 15
+      },
+      {
+        "rank": "4",
+        "person_name": "Tomasz Lademann",
+        "country": "POL",
+        "score": 15
+      },
+      {
+        "rank": "5",
+        "person_name": "Roberto Cvijetic",
+        "country": "CRO",
+        "score": 14
+      },
+      {
+        "rank": "6",
+        "person_name": "Tobias Schönfelder",
+        "country": "GER",
+        "score": 6
+      }
+    ],
+    "difficulty_score": 22.8,
+    "competition_rank": 413
+  },
+  {
     "contest_id": 2449,
     "contest_name": "2026 Magnús Classic Gimli",
     "details": "Gimli, Canada, 2026-08-01",
@@ -48166,7 +48254,7 @@
       }
     ],
     "difficulty_score": 22.8,
-    "competition_rank": 413
+    "competition_rank": 414
   },
   {
     "contest_id": 2487,
@@ -48290,7 +48378,7 @@
       }
     ],
     "difficulty_score": 22.8,
-    "competition_rank": 414
+    "competition_rank": 415
   },
   {
     "contest_id": 2948,
@@ -48498,7 +48586,7 @@
       }
     ],
     "difficulty_score": 22.4,
-    "competition_rank": 415
+    "competition_rank": 416
   },
   {
     "contest_id": 1397,
@@ -48622,7 +48710,7 @@
       }
     ],
     "difficulty_score": 22.3,
-    "competition_rank": 416
+    "competition_rank": 417
   },
   {
     "contest_id": 1568,
@@ -48728,7 +48816,7 @@
       }
     ],
     "difficulty_score": 22.1,
-    "competition_rank": 417
+    "competition_rank": 418
   },
   {
     "contest_id": 2584,
@@ -48840,94 +48928,6 @@
       }
     ],
     "difficulty_score": 22.1,
-    "competition_rank": 418
-  },
-  {
-    "contest_id": 1942,
-    "contest_name": "2025 Strongman Cup",
-    "details": "Gniewino, Poland, 2025-05-04",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 6,
-    "raw_difficulty": 2091.5698496764817,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "power": 717.4,
-        "percent": 34.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "power": 1083.2,
-        "percent": 51.8
-      },
-      {
-        "rank": "3",
-        "person_name": "Sławomir Toczek",
-        "country": "POL",
-        "power": 45.5,
-        "percent": 2.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Tomasz Lademann",
-        "country": "POL",
-        "power": 199.6,
-        "percent": 9.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Roberto Cvijetic",
-        "country": "CRO",
-        "power": 45.9,
-        "percent": 2.2
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "score": 27.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "score": 21.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Sławomir Toczek",
-        "country": "POL",
-        "score": 15
-      },
-      {
-        "rank": "4",
-        "person_name": "Tomasz Lademann",
-        "country": "POL",
-        "score": 15
-      },
-      {
-        "rank": "5",
-        "person_name": "Roberto Cvijetic",
-        "country": "CRO",
-        "score": 14
-      },
-      {
-        "rank": "6",
-        "person_name": "Tobias Schönfelder",
-        "country": "GER",
-        "score": 6
-      }
-    ],
-    "difficulty_score": 22.0,
     "competition_rank": 419
   },
   {
@@ -49531,6 +49531,130 @@
     "competition_rank": 425
   },
   {
+    "contest_id": 2001,
+    "contest_name": "2025 Strongman Ethanol Vrdy",
+    "details": "Vrdy, Czech Republic, 2025-06-28",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 12,
+    "raw_difficulty": 1975.9241963642203,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "power": 829.4,
+        "percent": 42.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Zdeněk Vávra",
+        "country": "CZE",
+        "power": 289.0,
+        "percent": 14.6
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 20.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "power": 412.6,
+        "percent": 20.9
+      },
+      {
+        "rank": "5",
+        "person_name": "Vit Rozlivka",
+        "country": "CZE",
+        "power": 37.7,
+        "percent": 1.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "score": 48
+      },
+      {
+        "rank": "2",
+        "person_name": "Zdeněk Vávra",
+        "country": "CZE",
+        "score": 47
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 43.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "score": 37.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Vit Rozlivka",
+        "country": "CZE",
+        "score": 32.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Benjamín Machala",
+        "country": "SVK",
+        "score": 30
+      },
+      {
+        "rank": "7",
+        "person_name": "Petr Klich",
+        "country": "CZE",
+        "score": 29.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Petr Toman",
+        "country": "CZE",
+        "score": 28.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Ivan Hryhorovskyy",
+        "country": "UKR",
+        "score": 27
+      },
+      {
+        "rank": "10",
+        "person_name": "Jaroslav Svoboda",
+        "country": "CZE",
+        "score": 26
+      },
+      {
+        "rank": "11",
+        "person_name": "Lukáš Svoboda",
+        "country": "CZE",
+        "score": 25.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Matěj Brabec",
+        "country": "CZE",
+        "score": 12
+      }
+    ],
+    "difficulty_score": 20.2,
+    "competition_rank": 426
+  },
+  {
     "contest_id": 2755,
     "contest_name": "2026 Belgium's Strongest Man",
     "details": "Herentals, Belgium, 2026-09-20",
@@ -49610,7 +49734,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 426
+    "competition_rank": 427
   },
   {
     "contest_id": 3182,
@@ -49704,7 +49828,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 427
+    "competition_rank": 428
   },
   {
     "contest_id": 1919,
@@ -49876,7 +50000,7 @@
       }
     ],
     "difficulty_score": 20.1,
-    "competition_rank": 428
+    "competition_rank": 429
   },
   {
     "contest_id": 1346,
@@ -50000,7 +50124,7 @@
       }
     ],
     "difficulty_score": 20.0,
-    "competition_rank": 429
+    "competition_rank": 430
   },
   {
     "contest_id": 2744,
@@ -50118,7 +50242,7 @@
       }
     ],
     "difficulty_score": 20.0,
-    "competition_rank": 430
+    "competition_rank": 431
   },
   {
     "contest_id": 1309,
@@ -50221,130 +50345,6 @@
         "person_name": "Andrea Invernizzi",
         "country": "ITA",
         "score": 15.5
-      }
-    ],
-    "difficulty_score": 19.8,
-    "competition_rank": 431
-  },
-  {
-    "contest_id": 2001,
-    "contest_name": "2025 Strongman Ethanol Vrdy",
-    "details": "Vrdy, Czech Republic, 2025-06-28",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 12,
-    "raw_difficulty": 1949.044311735385,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "power": 829.4,
-        "percent": 42.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Zdeněk Vávra",
-        "country": "CZE",
-        "power": 289.0,
-        "percent": 14.8
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 19.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "power": 412.6,
-        "percent": 21.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Vit Rozlivka",
-        "country": "CZE",
-        "power": 37.7,
-        "percent": 1.9
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "score": 48
-      },
-      {
-        "rank": "2",
-        "person_name": "Zdeněk Vávra",
-        "country": "CZE",
-        "score": 47
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 43.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "score": 37.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Vit Rozlivka",
-        "country": "CZE",
-        "score": 32.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Benjamín Machala",
-        "country": "SVK",
-        "score": 30
-      },
-      {
-        "rank": "7",
-        "person_name": "Petr Klich",
-        "country": "CZE",
-        "score": 29.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Petr Toman",
-        "country": "CZE",
-        "score": 28.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Ivan Hryhorovskyy",
-        "country": "UKR",
-        "score": 27
-      },
-      {
-        "rank": "10",
-        "person_name": "Jaroslav Svoboda",
-        "country": "CZE",
-        "score": 26
-      },
-      {
-        "rank": "11",
-        "person_name": "Lukáš Svoboda",
-        "country": "CZE",
-        "score": 25.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Matěj Brabec",
-        "country": "CZE",
-        "score": 12
       }
     ],
     "difficulty_score": 19.8,
@@ -57974,6 +57974,112 @@
     "competition_rank": 503
   },
   {
+    "contest_id": 2609,
+    "contest_name": "2026 Strongman Energy Vrdy",
+    "details": "Vrdy, Czech Republic, 2026-06-06",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 9,
+    "raw_difficulty": 1390.2844575442443,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Zdeněk Vávra",
+        "country": "CZE",
+        "power": 289.0,
+        "percent": 20.8
+      },
+      {
+        "rank": "2",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "power": 412.6,
+        "percent": 29.7
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "power": 407.3,
+        "percent": 29.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthias Winnerl",
+        "country": "GER",
+        "power": 140.3,
+        "percent": 10.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Matěj Brabec",
+        "country": "CZE",
+        "power": 141.1,
+        "percent": 10.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Zdeněk Vávra",
+        "country": "CZE",
+        "score": 45
+      },
+      {
+        "rank": "2",
+        "person_name": "Pavel Zadražil",
+        "country": "CZE",
+        "score": 32.5
+      },
+      {
+        "rank": "3",
+        "person_name": "František Nový",
+        "country": "CZE",
+        "score": 29.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthias Winnerl",
+        "country": "GER",
+        "score": 28
+      },
+      {
+        "rank": "5",
+        "person_name": "Matěj Brabec",
+        "country": "CZE",
+        "score": 24.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Matěj Svoboda",
+        "country": "CZE",
+        "score": 24
+      },
+      {
+        "rank": "7",
+        "person_name": "Lukáš Tesař",
+        "country": "CZE",
+        "score": 18
+      },
+      {
+        "rank": "8",
+        "person_name": "Petr Klich",
+        "country": "CZE",
+        "score": 12.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Ivan Hryhorovskyy",
+        "country": "UKR",
+        "score": 9
+      }
+    ],
+    "difficulty_score": 11.9,
+    "competition_rank": 504
+  },
+  {
     "contest_id": 2453,
     "contest_name": "2023 Denmark's Strongest Man",
     "details": "Silkeborg, Denmark, 2023-08-26",
@@ -58083,7 +58189,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 504
+    "competition_rank": 505
   },
   {
     "contest_id": 2595,
@@ -58201,7 +58307,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 505
+    "competition_rank": 506
   },
   {
     "contest_id": 2930,
@@ -58289,112 +58395,6 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 506
-  },
-  {
-    "contest_id": 2609,
-    "contest_name": "2026 Strongman Energy Vrdy",
-    "details": "Vrdy, Czech Republic, 2026-06-06",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 9,
-    "raw_difficulty": 1363.404572915409,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Zdeněk Vávra",
-        "country": "CZE",
-        "power": 289.0,
-        "percent": 21.2
-      },
-      {
-        "rank": "2",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "power": 412.6,
-        "percent": 30.3
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "power": 380.4,
-        "percent": 27.9
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthias Winnerl",
-        "country": "GER",
-        "power": 140.3,
-        "percent": 10.3
-      },
-      {
-        "rank": "5",
-        "person_name": "Matěj Brabec",
-        "country": "CZE",
-        "power": 141.1,
-        "percent": 10.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Zdeněk Vávra",
-        "country": "CZE",
-        "score": 45
-      },
-      {
-        "rank": "2",
-        "person_name": "Pavel Zadražil",
-        "country": "CZE",
-        "score": 32.5
-      },
-      {
-        "rank": "3",
-        "person_name": "František Nový",
-        "country": "CZE",
-        "score": 29.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthias Winnerl",
-        "country": "GER",
-        "score": 28
-      },
-      {
-        "rank": "5",
-        "person_name": "Matěj Brabec",
-        "country": "CZE",
-        "score": 24.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Matěj Svoboda",
-        "country": "CZE",
-        "score": 24
-      },
-      {
-        "rank": "7",
-        "person_name": "Lukáš Tesař",
-        "country": "CZE",
-        "score": 18
-      },
-      {
-        "rank": "8",
-        "person_name": "Petr Klich",
-        "country": "CZE",
-        "score": 12.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Ivan Hryhorovskyy",
-        "country": "UKR",
-        "score": 9
-      }
-    ],
-    "difficulty_score": 11.6,
     "competition_rank": 507
   },
   {
@@ -59898,6 +59898,100 @@
     "competition_rank": 522
   },
   {
+    "contest_id": 3041,
+    "contest_name": "2026 BÃ¡novskÃ½ SilÃ¡k",
+    "details": "BÃ¡novce nad Bebravou, Slovakia, 2026-09-20",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 7,
+    "raw_difficulty": 1220.9234623750654,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "power": 615.6,
+        "percent": 50.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Benjamín Machala",
+        "country": "SVK",
+        "power": 174.9,
+        "percent": 14.3
+      },
+      {
+        "rank": "3",
+        "person_name": "Lukáš Heglas",
+        "country": "CZE",
+        "power": 75.8,
+        "percent": 6.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Jaroslav Mockovčiak",
+        "country": "SVK",
+        "power": 307.5,
+        "percent": 25.2
+      },
+      {
+        "rank": "5",
+        "person_name": "Radoslav Ferjanc",
+        "country": "SVK",
+        "power": 47.1,
+        "percent": 3.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Viktor Čajka",
+        "country": "CZE",
+        "score": 31.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Benjamín Machala",
+        "country": "SVK",
+        "score": 27.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Lukáš Heglas",
+        "country": "CZE",
+        "score": 22.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jaroslav Mockovčiak",
+        "country": "SVK",
+        "score": 18.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Radoslav Ferjanc",
+        "country": "SVK",
+        "score": 13.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Lukáš Tesař",
+        "country": "CZE",
+        "score": 13.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Bartłomiej Górecki",
+        "country": "POL",
+        "score": 12.0
+      }
+    ],
+    "difficulty_score": 9.8,
+    "competition_rank": 523
+  },
+  {
     "contest_id": 3085,
     "contest_name": "2023 STP International Polish Cup",
     "details": "Gubinek, Poland, 2023",
@@ -59983,7 +60077,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 523
+    "competition_rank": 524
   },
   {
     "contest_id": 3100,
@@ -60071,7 +60165,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 524
+    "competition_rank": 525
   },
   {
     "contest_id": 3101,
@@ -60159,7 +60253,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 525
+    "competition_rank": 526
   },
   {
     "contest_id": 1544,
@@ -60319,7 +60413,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 526
+    "competition_rank": 527
   },
   {
     "contest_id": 1739,
@@ -60425,7 +60519,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 527
+    "competition_rank": 528
   },
   {
     "contest_id": 2945,
@@ -60531,7 +60625,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 528
+    "competition_rank": 529
   },
   {
     "contest_id": 2583,
@@ -60685,7 +60779,7 @@
       }
     ],
     "difficulty_score": 9.3,
-    "competition_rank": 529
+    "competition_rank": 530
   },
   {
     "contest_id": 1672,
@@ -60767,7 +60861,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 530
+    "competition_rank": 531
   },
   {
     "contest_id": 2181,
@@ -60861,7 +60955,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 531
+    "competition_rank": 532
   },
   {
     "contest_id": 1307,
@@ -60991,7 +61085,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 532
+    "competition_rank": 533
   },
   {
     "contest_id": 2657,
@@ -61091,7 +61185,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 533
+    "competition_rank": 534
   },
   {
     "contest_id": 3017,
@@ -61179,100 +61273,6 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 534
-  },
-  {
-    "contest_id": 3041,
-    "contest_name": "2026 BÃ¡novskÃ½ SilÃ¡k",
-    "details": "BÃ¡novce nad Bebravou, Slovakia, 2026-09-20",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 7,
-    "raw_difficulty": 1142.2803352389594,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "power": 537.0,
-        "percent": 47.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Benjamín Machala",
-        "country": "SVK",
-        "power": 174.9,
-        "percent": 15.3
-      },
-      {
-        "rank": "3",
-        "person_name": "Lukáš Heglas",
-        "country": "CZE",
-        "power": 75.8,
-        "percent": 6.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Jaroslav Mockovčiak",
-        "country": "SVK",
-        "power": 307.5,
-        "percent": 26.9
-      },
-      {
-        "rank": "5",
-        "person_name": "Radoslav Ferjanc",
-        "country": "SVK",
-        "power": 47.1,
-        "percent": 4.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Viktor Čajka",
-        "country": "CZE",
-        "score": 31.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Benjamín Machala",
-        "country": "SVK",
-        "score": 27.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Lukáš Heglas",
-        "country": "CZE",
-        "score": 22.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Jaroslav Mockovčiak",
-        "country": "SVK",
-        "score": 18.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Radoslav Ferjanc",
-        "country": "SVK",
-        "score": 13.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Lukáš Tesař",
-        "country": "CZE",
-        "score": 13.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Bartłomiej Górecki",
-        "country": "POL",
-        "score": 12.0
-      }
-    ],
-    "difficulty_score": 8.9,
     "competition_rank": 535
   },
   {
