@@ -198631,5 +198631,650 @@
         "score": 7.0
       }
     ]
+  },
+  {
+    "contest_id": 3254,
+    "contest_name": "2026 Arnold Amateur Strongman UK",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3254/2026-arnold-amateur-strongman-uk",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matt Dimond",
+        "country": "GBR",
+        "score": 52.5
+      },
+      {
+        "rank": "2",
+        "person_name": "George Smith",
+        "country": "GBR",
+        "score": 42.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dan Cartwright",
+        "country": "GBR",
+        "score": 41.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Harrison McGrath",
+        "country": "GBR",
+        "score": 41.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Kerry",
+        "country": "GBR",
+        "score": 38.5
+      },
+      {
+        "rank": "6",
+        "person_name": "David Dempsey",
+        "country": "GBR",
+        "score": 36.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Richard Molnar",
+        "country": "GBR",
+        "score": 36.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Peter Ellis",
+        "country": "GBR",
+        "score": 31.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Mark Pearson",
+        "country": "GBR",
+        "score": 24.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Garreth Rice",
+        "country": "GBR",
+        "score": 15.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Jason Blakemore",
+        "country": "GBR",
+        "score": 8.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Danny  Nicholls",
+        "country": "GBR",
+        "score": 2.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3255,
+    "contest_name": "2026 Masters Arnold Amateur Strongman UK",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3255/2026-masters-arnold-amateur-strongman-uk",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Stuart",
+        "country": "GBR",
+        "score": 53.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Mariusz Arendacz",
+        "country": "POL",
+        "score": 51.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Daniel Chapman",
+        "country": "GBR",
+        "score": 44.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jonathan Hines",
+        "country": "GBR",
+        "score": 37.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Marc  Barton",
+        "country": "GBR",
+        "score": 35.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Sam Hope",
+        "country": "GBR",
+        "score": 32.5
+      },
+      {
+        "rank": "7",
+        "person_name": "James Clayton",
+        "country": "GBR",
+        "score": 30.0
+      },
+      {
+        "rank": "8",
+        "person_name": "John Pollock",
+        "country": "GBR",
+        "score": 28.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Brendan Shepherd",
+        "country": "GBR",
+        "score": 24.5
+      },
+      {
+        "rank": "10",
+        "person_name": "David Broomhead",
+        "country": "GBR",
+        "score": 22.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Calum Brodie",
+        "country": "GBR",
+        "score": 17.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Tom  Miles",
+        "country": "GBR",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3256,
+    "contest_name": "2025 Ultimate Strongman Masters European Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3256/2025-ultimate-strongman-masters-european-championship",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Vitaly Gerasimov",
+        "country": "UKR",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3257,
+    "contest_name": "2025 Ultimate Strongman U120 European Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3257/2025-ultimate-strongman-u120-european-championship",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matěj Svoboda",
+        "country": "CZE",
+        "score": 9.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Luke Ogbourn",
+        "country": "GBR",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3258,
+    "contest_name": "2025 Ultimate Strongman U105 European Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3258/2025-ultimate-strongman-u105-european-championship",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Benjamín Machala",
+        "country": "SVK",
+        "score": 44.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Yevhenii Nastenko",
+        "country": "UKR",
+        "score": 43.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 38.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Robert Pirkkiö",
+        "country": "FIN",
+        "score": 37.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Ladislav Valkár",
+        "country": "SVK",
+        "score": 28.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Raivis Gintauts",
+        "country": "LAT",
+        "score": 26.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Kasper Bekken",
+        "country": "NOR",
+        "score": 22.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Erwin Spoiala",
+        "country": "AUT",
+        "score": 21.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Daniel Havlin",
+        "country": "CZE",
+        "score": 6.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3259,
+    "contest_name": "2025 Ultimate Strongman U90 European Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3259/2025-ultimate-strongman-u90-european-championship",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Radovan  Mešina",
+        "country": "SVK",
+        "score": 24.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Erik Krajčovič",
+        "country": "SVK",
+        "score": 24.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Yuri Maranta",
+        "country": "ITA",
+        "score": 16.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Darren McGirr",
+        "country": "IRL",
+        "score": 15.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jaroslav Frantisek",
+        "country": "CZE",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3260,
+    "contest_name": "2025 Ultimate Strongman U80 European Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3260/2025-ultimate-strongman-u80-european-championship",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Andrew Nicolson",
+        "country": "GBR",
+        "score": 50.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ernst Thurnes",
+        "country": "AUT",
+        "score": 42.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Petr Kalivoda",
+        "country": "CZE",
+        "score": 42.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Ladislav Daněček",
+        "country": "CZE",
+        "score": 37.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Bertrand Martelli",
+        "country": "FRA",
+        "score": 36.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Simo Mäkitalo",
+        "country": "FIN",
+        "score": 36.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jan Marek",
+        "country": "CZE",
+        "score": 27.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Kilian Mercier",
+        "country": "GER",
+        "score": 19.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Enzo Rubino",
+        "country": "SUI",
+        "score": 17.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Christian Fitzek",
+        "country": "GER",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3261,
+    "contest_name": "2026 U105 World's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3261/2026-u105-worlds-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Brandon Burley",
+        "country": "USA",
+        "score": 53.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Steven Bradley",
+        "country": "USA",
+        "score": 33.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Viktor Lingman",
+        "country": "SWE",
+        "score": 32.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Casey Regan",
+        "country": "USA",
+        "score": 32.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Yevhenii Nastenko",
+        "country": "UKR",
+        "score": 30.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jordan Boyce",
+        "country": "AUS",
+        "score": 27.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tyson Morrissy",
+        "country": "AUS",
+        "score": 27.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Kevin Candito",
+        "country": "USA",
+        "score": 25.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Konnor Pennington",
+        "country": "USA",
+        "score": 22.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3262,
+    "contest_name": "2026 OSG Men's U105 Qualifiers",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3262/2026-osg-mens-u105-qualifiers",
+    "total_competitors": 33,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Brandon Burley",
+        "country": "USA",
+        "score": 129.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 117.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Steven Bradley",
+        "country": "USA",
+        "score": 106.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyson Morrissy",
+        "country": "AUS",
+        "score": 106.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Yevhenii Nastenko",
+        "country": "UKR",
+        "score": 103.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Viktor Lingman",
+        "country": "SWE",
+        "score": 100.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Kevin Candito",
+        "country": "USA",
+        "score": 97.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jordan Boyce",
+        "country": "AUS",
+        "score": 96.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Konnor Pennington",
+        "country": "USA",
+        "score": 91.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Casey Regan",
+        "country": "USA",
+        "score": 91.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Josh King",
+        "country": "USA",
+        "score": 90.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Gabe Deal",
+        "country": "USA",
+        "score": 86.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Justin Loy",
+        "country": "USA",
+        "score": 86.0
+      },
+      {
+        "rank": "14",
+        "person_name": "John Doyle",
+        "country": "USA",
+        "score": 84.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Jordan Wychulis",
+        "country": "USA",
+        "score": 83.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Ty Iverson",
+        "country": "USA",
+        "score": 77.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Andrew Perkins",
+        "country": "USA",
+        "score": 68.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Ben Watson",
+        "country": "GBR",
+        "score": 64.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Akoto Koffi",
+        "country": "FRA",
+        "score": 58.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Conor O'Neill",
+        "country": "NZL",
+        "score": 55.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Matthew Williams",
+        "country": "GBR",
+        "score": 52.0
+      },
+      {
+        "rank": "22",
+        "person_name": "Bodie Giron",
+        "country": "USA",
+        "score": 47.0
+      },
+      {
+        "rank": "22",
+        "person_name": "William Prevost",
+        "country": "CAN",
+        "score": 47.0
+      },
+      {
+        "rank": "24",
+        "person_name": "Scott Dinter",
+        "country": "CAN",
+        "score": 43.0
+      },
+      {
+        "rank": "24",
+        "person_name": "Tse-Ming Hsu",
+        "country": "TWN",
+        "score": 43.0
+      },
+      {
+        "rank": "26",
+        "person_name": "Ruben Olvera Flores",
+        "country": "MEX",
+        "score": 39.0
+      },
+      {
+        "rank": "26",
+        "person_name": "Harry Walker",
+        "country": "USA",
+        "score": 39.0
+      },
+      {
+        "rank": "28",
+        "person_name": "Graeme Lamont",
+        "country": "GBR",
+        "score": 33.0
+      },
+      {
+        "rank": "29",
+        "person_name": "Edward Diegoli",
+        "country": "USA",
+        "score": 27.0
+      },
+      {
+        "rank": "29",
+        "person_name": "Owen Ward",
+        "country": "USA",
+        "score": 27.0
+      },
+      {
+        "rank": "31",
+        "person_name": "Alfonso Persico",
+        "country": "ITA",
+        "score": 22.0
+      },
+      {
+        "rank": "32",
+        "person_name": "Luca Scheidegger",
+        "country": "SUI",
+        "score": 16.0
+      },
+      {
+        "rank": "33",
+        "person_name": "Alex Angusti",
+        "country": "ITA",
+        "score": 15.0
+      }
+    ]
   }
 ]
