@@ -78235,7 +78235,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78247,7 +78247,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78259,7 +78259,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Koski-Moffat",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78271,7 +78271,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Joscelyne",
     "Compititor_LName": "O'Brien",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78283,7 +78283,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Deschene",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78295,7 +78295,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Taylor",
     "Compititor_LName": "Woods",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78307,7 +78307,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Josée",
     "Compititor_LName": "De Lachevrotière",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78319,7 +78319,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Sarah-Jeanne",
     "Compititor_LName": "Voyer",
-    "difficulty": 205.1,
+    "difficulty": 205.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78536,126 +78536,6 @@
     "Competitor_fName": "Jo-Annie",
     "Compititor_LName": "Paquet",
     "difficulty": 185.4,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 1,
-    "Competitor_fName": "Samantha",
-    "Compititor_LName": "Belliveau",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 2,
-    "Competitor_fName": "Jackie",
-    "Compititor_LName": "Osczevski",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 3,
-    "Competitor_fName": "Jessica",
-    "Compititor_LName": "Theaker",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 4,
-    "Competitor_fName": "Samantha",
-    "Compititor_LName": "Koski-Moffat",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 5,
-    "Competitor_fName": "Bailey",
-    "Compititor_LName": "Deschene",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 6,
-    "Competitor_fName": "Josée",
-    "Compititor_LName": "De Lachevrotière",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 7,
-    "Competitor_fName": "Holly",
-    "Compititor_LName": "McRae",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 8,
-    "Competitor_fName": "Alisha",
-    "Compititor_LName": "Thompson",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 9,
-    "Competitor_fName": "Stephanie",
-    "Compititor_LName": "Bisignano",
-    "difficulty": 178.0,
-    "country_code": "CAN",
-    "division": "women"
-  },
-  {
-    "Show_Name": "2021 Canada's Strongest Woman",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-04",
-    "Year": 2021,
-    "PlacementRank": 10,
-    "Competitor_fName": "Stephanie",
-    "Compititor_LName": "Fimognari",
-    "difficulty": 178.0,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78895,7 +78775,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78907,7 +78787,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78919,7 +78799,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Koski-Moffat",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78931,7 +78811,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Josée",
     "Compititor_LName": "De Lachevrotière",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78943,7 +78823,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Joscelyne",
     "Compititor_LName": "O'Brien",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78955,7 +78835,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Stephanie",
     "Compititor_LName": "Bisignano",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78967,7 +78847,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Sarah-Jeanne",
     "Compititor_LName": "Voyer",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78979,7 +78859,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Lisa",
     "Compititor_LName": "Wills",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78991,7 +78871,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Taylor",
     "Compititor_LName": "Woods",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -79003,7 +78883,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Christine",
     "Compititor_LName": "Fox",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -79015,7 +78895,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Nicole",
     "Compititor_LName": "Kenny",
-    "difficulty": 166.4,
+    "difficulty": 166.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80203,7 +80083,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 99.0,
+    "difficulty": 98.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80215,7 +80095,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Deschene",
-    "difficulty": 99.0,
+    "difficulty": 98.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80227,7 +80107,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Alisha",
     "Compititor_LName": "Thompson",
-    "difficulty": 99.0,
+    "difficulty": 98.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80239,7 +80119,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Angela",
     "Compititor_LName": "Houle",
-    "difficulty": 99.0,
+    "difficulty": 98.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80251,7 +80131,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Sam",
     "Compititor_LName": "Husak",
-    "difficulty": 99.0,
+    "difficulty": 98.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80575,7 +80455,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80587,7 +80467,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Chelsea",
     "Compititor_LName": "Held",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "USA",
     "division": "women"
   },
@@ -80599,7 +80479,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Koski-Moffat",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80611,7 +80491,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Stevie",
     "Compititor_LName": "Aligbe",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "USA",
     "division": "women"
   },
@@ -80623,7 +80503,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Josée",
     "Compititor_LName": "De Lachevrotière",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80635,7 +80515,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Deschene",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80647,7 +80527,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Joscelyne",
     "Compititor_LName": "O'Brien",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80659,7 +80539,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Sarah-Jeanne",
     "Compititor_LName": "Voyer",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80671,7 +80551,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Tara",
     "Compititor_LName": "Simonson",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "USA",
     "division": "women"
   },
@@ -80683,7 +80563,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Jules",
     "Compititor_LName": "Mansfield",
-    "difficulty": 64.8,
+    "difficulty": 64.7,
     "country_code": "USA",
     "division": "women"
   },
@@ -80875,7 +80755,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80887,7 +80767,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Koski-Moffat",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80899,7 +80779,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Josée",
     "Compititor_LName": "De Lachevrotière",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80911,7 +80791,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Stephanie",
     "Compititor_LName": "Bisignano",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80923,7 +80803,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Sarah-Jeanne",
     "Compititor_LName": "Voyer",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80935,7 +80815,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Tamara",
     "Compititor_LName": "Nolan",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80947,7 +80827,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Laura",
     "Compititor_LName": "de Berdt Romilly",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80959,7 +80839,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Taylor",
     "Compititor_LName": "Woods",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80971,7 +80851,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Mara",
     "Compititor_LName": "Rozitis",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80983,7 +80863,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Kelsey",
     "Compititor_LName": "Guieb",
-    "difficulty": 56.8,
+    "difficulty": 56.7,
     "country_code": "CAN",
     "division": "women"
   },

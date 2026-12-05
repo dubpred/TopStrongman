@@ -199276,5 +199276,263 @@
         "score": 15.0
       }
     ]
+  },
+  {
+    "contest_id": 3263,
+    "contest_name": "2026 U90 World's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3263/2026-u90-worlds-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Filip Zajíček",
+        "country": "CZE",
+        "score": 48.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Derek Owens",
+        "country": "USA",
+        "score": 47.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Harry Rogers",
+        "country": "GBR",
+        "score": 39.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Tyler Davis",
+        "country": "USA",
+        "score": 37.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Wessel Davel",
+        "country": "RSA",
+        "score": 33.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Josh Lancaster",
+        "country": "GBR",
+        "score": 31.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Leigh Shaw",
+        "country": "AUS",
+        "score": 27.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Issa Rashdan",
+        "country": "BRN",
+        "score": 26.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Daniel Guirey",
+        "country": "AUS",
+        "score": 21.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Lukáš Váňa",
+        "country": "CZE",
+        "score": 21.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3264,
+    "contest_name": "2026 OSG Men's U90 Qualifiers",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3264/2026-osg-mens-u90-qualifiers",
+    "total_competitors": 30,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Filip Zajíček",
+        "country": "CZE",
+        "score": 113.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Harry Rogers",
+        "country": "GBR",
+        "score": 107.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Lancaster",
+        "country": "GBR",
+        "score": 102.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Derek Owens",
+        "country": "USA",
+        "score": 100.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Leigh Shaw",
+        "country": "AUS",
+        "score": 91.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Lukáš Váňa",
+        "country": "CZE",
+        "score": 88.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Wessel Davel",
+        "country": "RSA",
+        "score": 86.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tyler Davis",
+        "country": "USA",
+        "score": 83.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Daniel Guirey",
+        "country": "AUS",
+        "score": 83.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Issa Rashdan",
+        "country": "BRN",
+        "score": 80.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Nicolai Myers",
+        "country": "USA",
+        "score": 74.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Ethan Yaworski",
+        "country": "CAN",
+        "score": 74.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Matthew  Bylsma",
+        "country": "AUS",
+        "score": 70.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Jayden Smith",
+        "country": "NZL",
+        "score": 69.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Avi Esdras",
+        "country": "ISR",
+        "score": 67.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Daniel Bedford",
+        "country": "GBR",
+        "score": 61.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Connor Smith",
+        "country": "GBR",
+        "score": 61.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Anthony Martin",
+        "country": "AUS",
+        "score": 60.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Eita Yoshihara",
+        "country": "JPN",
+        "score": 60.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Kyle Clossick",
+        "country": "USA",
+        "score": 52.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Kale Clinkenbeard",
+        "country": "USA",
+        "score": 36.0
+      },
+      {
+        "rank": "22",
+        "person_name": "Valerio Massimo Ciaralli",
+        "country": "ITA",
+        "score": 35.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Thomas Hebner",
+        "country": "USA",
+        "score": 32.5
+      },
+      {
+        "rank": "24",
+        "person_name": "Heitor Alves",
+        "country": "BRA",
+        "score": 32.0
+      },
+      {
+        "rank": "24",
+        "person_name": "Dillon Wingard",
+        "country": "USA",
+        "score": 32.0
+      },
+      {
+        "rank": "26",
+        "person_name": "Joachim Pietronigro",
+        "country": "NOR",
+        "score": 25.0
+      },
+      {
+        "rank": "27",
+        "person_name": "Mike Musick",
+        "country": "USA",
+        "score": 23.0
+      },
+      {
+        "rank": "28",
+        "person_name": "Josh Brown",
+        "country": "USA",
+        "score": 21.5
+      },
+      {
+        "rank": "29",
+        "person_name": "Wade Blackburn",
+        "country": "NZL",
+        "score": 16.0
+      },
+      {
+        "rank": "30",
+        "person_name": "Tomomichi Shiozaki",
+        "country": "JPN",
+        "score": 9.0
+      }
+    ]
   }
 ]
