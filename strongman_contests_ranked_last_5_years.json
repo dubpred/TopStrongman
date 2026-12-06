@@ -51307,6 +51307,172 @@
     "competition_rank": 440
   },
   {
+    "contest_id": 3224,
+    "contest_name": "2026 OSG Men's U120 Qualifiers",
+    "details": "",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 19,
+    "raw_difficulty": 1889.4459262456344,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Adam Fullgrabe",
+        "country": "AUS",
+        "power": 551.7,
+        "percent": 29.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Tom Owens",
+        "country": "GBR",
+        "power": 410.3,
+        "percent": 21.7
+      },
+      {
+        "rank": "3",
+        "person_name": "Quinten Holley",
+        "country": "USA",
+        "power": 360.2,
+        "percent": 19.1
+      },
+      {
+        "rank": "4",
+        "person_name": "Mark Rosenberg",
+        "country": "USA",
+        "power": 236.2,
+        "percent": 12.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Luke Ogbourn",
+        "country": "GBR",
+        "power": 331.1,
+        "percent": 17.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Adam Fullgrabe",
+        "country": "AUS",
+        "score": 68.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tom Owens",
+        "country": "GBR",
+        "score": 67.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Quinten Holley",
+        "country": "USA",
+        "score": 55.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Mark Rosenberg",
+        "country": "USA",
+        "score": 53.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Luke Ogbourn",
+        "country": "GBR",
+        "score": 52.0
+      },
+      {
+        "rank": "6",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 49.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Zach Lopez",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Francis Marchesseault",
+        "country": "CAN",
+        "score": 46.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jim Morris",
+        "country": "USA",
+        "score": 41.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Michael Smith",
+        "country": "USA",
+        "score": 41.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Corey Smith",
+        "country": "GBR",
+        "score": 35.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Connor Monaghan",
+        "country": "SCO",
+        "score": 34.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Jimmy Harris",
+        "country": "USA",
+        "score": 31.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Jack Richardson",
+        "country": "GBR",
+        "score": 31.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Liam Bourke",
+        "country": "NZL",
+        "score": 28.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Sam Grover",
+        "country": "GBR",
+        "score": 23.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Andrew Wilson",
+        "country": "CAN",
+        "score": 23.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Joe Page",
+        "country": "ENG",
+        "score": 16.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Seth Martin",
+        "country": "USA",
+        "score": 11.0
+      }
+    ],
+    "difficulty_score": 18.9,
+    "competition_rank": 441
+  },
+  {
     "contest_id": 1439,
     "contest_name": "2023 SCL World's Strongest Viking",
     "details": "Hämeenlinna, Finland, 2023-08-18",
@@ -51428,7 +51594,7 @@
       }
     ],
     "difficulty_score": 18.5,
-    "competition_rank": 441
+    "competition_rank": 442
   },
   {
     "contest_id": 2634,
@@ -51636,7 +51802,7 @@
       }
     ],
     "difficulty_score": 18.5,
-    "competition_rank": 442
+    "competition_rank": 443
   },
   {
     "contest_id": 2804,
@@ -51754,7 +51920,7 @@
       }
     ],
     "difficulty_score": 18.3,
-    "competition_rank": 443
+    "competition_rank": 444
   },
   {
     "contest_id": 1847,
@@ -51866,7 +52032,7 @@
       }
     ],
     "difficulty_score": 18.2,
-    "competition_rank": 444
+    "competition_rank": 445
   },
   {
     "contest_id": 1671,
@@ -51948,7 +52114,7 @@
       }
     ],
     "difficulty_score": 18.1,
-    "competition_rank": 445
+    "competition_rank": 446
   },
   {
     "contest_id": 1305,
@@ -52072,7 +52238,7 @@
       }
     ],
     "difficulty_score": 18.0,
-    "competition_rank": 446
+    "competition_rank": 447
   },
   {
     "contest_id": 2811,
@@ -52160,7 +52326,7 @@
       }
     ],
     "difficulty_score": 18.0,
-    "competition_rank": 447
+    "competition_rank": 448
   },
   {
     "contest_id": 2874,
@@ -52248,7 +52414,7 @@
       }
     ],
     "difficulty_score": 17.8,
-    "competition_rank": 448
+    "competition_rank": 449
   },
   {
     "contest_id": 2975,
@@ -52330,7 +52496,7 @@
       }
     ],
     "difficulty_score": 17.7,
-    "competition_rank": 449
+    "competition_rank": 450
   },
   {
     "contest_id": 1607,
@@ -52448,7 +52614,7 @@
       }
     ],
     "difficulty_score": 17.6,
-    "competition_rank": 450
+    "competition_rank": 451
   },
   {
     "contest_id": 1880,
@@ -52536,172 +52702,6 @@
       }
     ],
     "difficulty_score": 17.6,
-    "competition_rank": 451
-  },
-  {
-    "contest_id": 3224,
-    "contest_name": "2026 OSG Men's U120 Qualifiers",
-    "details": "",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 19,
-    "raw_difficulty": 1791.9574350551875,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Adam Fullgrabe",
-        "country": "AUS",
-        "power": 551.7,
-        "percent": 30.8
-      },
-      {
-        "rank": "2",
-        "person_name": "Tom Owens",
-        "country": "GBR",
-        "power": 410.3,
-        "percent": 22.9
-      },
-      {
-        "rank": "3",
-        "person_name": "Quinten Holley",
-        "country": "USA",
-        "power": 360.2,
-        "percent": 20.1
-      },
-      {
-        "rank": "4",
-        "person_name": "Mark Rosenberg",
-        "country": "USA",
-        "power": 236.2,
-        "percent": 13.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Luke Ogbourn",
-        "country": "GBR",
-        "power": 233.6,
-        "percent": 13.0
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Adam Fullgrabe",
-        "country": "AUS",
-        "score": 68.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Tom Owens",
-        "country": "GBR",
-        "score": 67.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Quinten Holley",
-        "country": "USA",
-        "score": 55.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Mark Rosenberg",
-        "country": "USA",
-        "score": 53.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Luke Ogbourn",
-        "country": "GBR",
-        "score": 52.0
-      },
-      {
-        "rank": "6",
-        "person_name": "CJ Allen",
-        "country": "USA",
-        "score": 49.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Zach Lopez",
-        "country": "USA",
-        "score": 46.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Francis Marchesseault",
-        "country": "CAN",
-        "score": 46.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Jim Morris",
-        "country": "USA",
-        "score": 41.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Michael Smith",
-        "country": "USA",
-        "score": 41.0
-      },
-      {
-        "rank": "11",
-        "person_name": "Corey Smith",
-        "country": "GBR",
-        "score": 35.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Connor Monaghan",
-        "country": "SCO",
-        "score": 34.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Jimmy Harris",
-        "country": "USA",
-        "score": 31.5
-      },
-      {
-        "rank": "14",
-        "person_name": "Jack Richardson",
-        "country": "GBR",
-        "score": 31.0
-      },
-      {
-        "rank": "15",
-        "person_name": "Liam Bourke",
-        "country": "NZL",
-        "score": 28.0
-      },
-      {
-        "rank": "16",
-        "person_name": "Sam Grover",
-        "country": "GBR",
-        "score": 23.0
-      },
-      {
-        "rank": "16",
-        "person_name": "Andrew Wilson",
-        "country": "CAN",
-        "score": 23.0
-      },
-      {
-        "rank": "18",
-        "person_name": "Joe Page",
-        "country": "ENG",
-        "score": 16.0
-      },
-      {
-        "rank": "19",
-        "person_name": "Seth Martin",
-        "country": "USA",
-        "score": 11.0
-      }
-    ],
-    "difficulty_score": 17.5,
     "competition_rank": 452
   },
   {

@@ -199534,5 +199534,464 @@
         "score": 9.0
       }
     ]
+  },
+  {
+    "contest_id": 3265,
+    "contest_name": "2026 Ultimate Strongman U63 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3265/2026-ultimate-strongman-u63-world-championship",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Michelle Nunes",
+        "country": "BRA",
+        "score": 14.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Roberta Oliveira",
+        "country": "BRA",
+        "score": 10.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Tamara  Virginio",
+        "country": "BRA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3266,
+    "contest_name": "2026 Ultimate Strongman U82 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3266/2026-ultimate-strongman-u82-world-championship",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sky Valentim",
+        "country": "BRA",
+        "score": 19.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Bárbara Mattos",
+        "country": "BRA",
+        "score": 16.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Naomi Zimba",
+        "country": "ZAM",
+        "score": 8.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Larissa  Küng",
+        "country": "SUI",
+        "score": 6.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3267,
+    "contest_name": "2026 Ultimate Strongman U80 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3267/2026-ultimate-strongman-u80-world-championship",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Andrew Nicolson",
+        "country": "GBR",
+        "score": 27.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Dillan Davel",
+        "country": "RSA",
+        "score": 26.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Vladyslav Pavliuk",
+        "country": "UKR",
+        "score": 20.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Shazzar Abana Chisompola",
+        "country": "ZAM",
+        "score": 15.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Pedro Silva",
+        "country": "BRA",
+        "score": 11.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Kilian Mercier",
+        "country": "GER",
+        "score": 4.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3268,
+    "contest_name": "2026 Ultimate Strongman U90 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3268/2026-ultimate-strongman-u90-world-championship",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Josh Lancaster",
+        "country": "GBR",
+        "score": 34.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sam Mumba",
+        "country": "ZAM",
+        "score": 29.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Erik Krajčovič",
+        "country": "SVK",
+        "score": 28.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Wessel Davel",
+        "country": "RSA",
+        "score": 26.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jean-Arthur Pretorius",
+        "country": "RSA",
+        "score": 21.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jonah O'Brien",
+        "country": "AUS",
+        "score": 18.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Pavlo Kovtun",
+        "country": "UKR",
+        "score": 10.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Lucas Martin De Lucca",
+        "country": "BRA",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3269,
+    "contest_name": "2026 Ultimate Strongman U105 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3269/2026-ultimate-strongman-u105-world-championship",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Volker Bauer",
+        "country": "GER",
+        "score": 50.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ivan Myskovets",
+        "country": "UKR",
+        "score": 49.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Jacque de Jager",
+        "country": "RSA",
+        "score": 43.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Yevhenii Nastenko",
+        "country": "UKR",
+        "score": 41.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Raivis Gintauts",
+        "country": "LAT",
+        "score": 30.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Gift Habeenzu",
+        "country": "ZAM",
+        "score": 28.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jamin Kavula Mutombo",
+        "country": "COD",
+        "score": 25.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Robert Pirkkiö",
+        "country": "FIN",
+        "score": 25.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Kasper Bekken",
+        "country": "NOR",
+        "score": 16.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Phillip Kademaunga",
+        "country": "ZAM",
+        "score": 10.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Szilveszter Zsilák",
+        "country": "HUN",
+        "score": 1.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3270,
+    "contest_name": "2026 Ultimate Strongman U120 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3270/2026-ultimate-strongman-u120-world-championship",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Luke Ogbourn",
+        "country": "GBR",
+        "score": 10.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tyrone Seaton-Smith",
+        "country": "RSA",
+        "score": 9.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Juvan Bornman",
+        "country": "RSA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3271,
+    "contest_name": "2026 Ultimate Strongman Masters U105 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3271/2026-ultimate-strongman-masters-u105-world-championship",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paul Mwanza",
+        "country": "ZAM",
+        "score": 28.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Marc  Barton",
+        "country": "GBR",
+        "score": 24.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Māris Rozentāls",
+        "country": "LAT",
+        "score": 17.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Glauco Benigno",
+        "country": "BRA",
+        "score": 13.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Terrence Viviers",
+        "country": "RSA",
+        "score": 9.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ederson Tabaczinski",
+        "country": "BRA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3272,
+    "contest_name": "2026 OSG Adaptive World Championship-Standing 1 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3272/2026-osg-adaptive-world-championship-standing-1-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cody George",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3273,
+    "contest_name": "2026 OSG Adaptive World Championship-Standing 1-Vision",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3273/2026-osg-adaptive-world-championship-standing-1-vision",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Evan Schwerbrock",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3274,
+    "contest_name": "2026 OSG Adaptive World Championship-Seated 1 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3274/2026-osg-adaptive-world-championship-seated-1-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Justin Young",
+        "country": "USA",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3275,
+    "contest_name": "2026 OSG Adaptive World Championship-Seated 2 (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3275/2026-osg-adaptive-world-championship-seated-2-women",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Kari Thibeault",
+        "country": "CAN",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3276,
+    "contest_name": "2026 OSG Adaptive World Championship-Standing 1 (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3276/2026-osg-adaptive-world-championship-standing-1-women",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Anne  Eaddy",
+        "country": "USA",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3277,
+    "contest_name": "2026 OSG Adaptive World Championship-Standing 2 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3277/2026-osg-adaptive-world-championship-standing-2-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Spurgin",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3278,
+    "contest_name": "2024 OSG Adaptive World Championship-Seated 2 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3278/2024-osg-adaptive-world-championship-seated-2-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Rollin Abbott",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3279,
+    "contest_name": "2024 OSG Adaptive World Championship-Standing 1 Vision",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3279/2024-osg-adaptive-world-championship-standing-1-vision",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Evan Schwerbrock",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3280,
+    "contest_name": "2024 OSG Adaptive World Championship-Standing 2 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3280/2024-osg-adaptive-world-championship-standing-2-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Spurgin",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3281,
+    "contest_name": "2024 OSG Adaptive World Championship-Standing 1 (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3281/2024-osg-adaptive-world-championship-standing-1-men",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Stephen Moore",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
   }
 ]

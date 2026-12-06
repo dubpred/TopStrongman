@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-05T07:18:19.328Z",
-  "totalRankedMen": 4112,
-  "totalRankedWomen": 497,
+  "lastUpdated": "2026-12-06T07:05:05.065Z",
+  "totalRankedMen": 4123,
+  "totalRankedWomen": 499,
   "men": [
     {
       "name": "Žydrūnas Savickas",
@@ -40342,7 +40342,7 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 4,
-          "difficulty": 63.5,
+          "difficulty": 63.6,
           "points": 30,
           "basePlacementPts": 30,
           "bonus": 0
@@ -59309,7 +59309,7 @@
       "firstName": "Luboš",
       "lastName": "Klinecký",
       "country": "CZE",
-      "goatScore": 284.2,
+      "goatScore": 284.3,
       "totalShows": 22,
       "evaluatedCount": 10,
       "totalWins": 0,
@@ -59341,9 +59341,9 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 3,
-          "difficulty": 63.5,
-          "points": 38.5,
-          "basePlacementPts": 38.5,
+          "difficulty": 63.6,
+          "points": 38.6,
+          "basePlacementPts": 38.6,
           "bonus": 0
         },
         {
@@ -78344,7 +78344,7 @@
       "firstName": "Bartłomiej",
       "lastName": "Tarapata",
       "country": "POL",
-      "goatScore": 160.7,
+      "goatScore": 160.8,
       "totalShows": 23,
       "evaluatedCount": 10,
       "totalWins": 10,
@@ -78367,9 +78367,9 @@
           "contest": "2024 STP International Polish Championship",
           "year": 2024,
           "rank": 1,
-          "difficulty": 24.8,
-          "points": 24.8,
-          "basePlacementPts": 24.8,
+          "difficulty": 24.9,
+          "points": 24.9,
+          "basePlacementPts": 24.9,
           "bonus": 0
         },
         {
@@ -80689,7 +80689,7 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 7,
-          "difficulty": 63.5,
+          "difficulty": 63.6,
           "points": 14.2,
           "basePlacementPts": 14.2,
           "bonus": 0
@@ -84059,7 +84059,7 @@
       "firstName": "Szymon",
       "lastName": "Wójtowicz",
       "country": "POL",
-      "goatScore": 142.1,
+      "goatScore": 142.2,
       "totalShows": 11,
       "evaluatedCount": 10,
       "totalWins": 6,
@@ -84100,9 +84100,9 @@
           "contest": "2024 STP International Polish Championship",
           "year": 2024,
           "rank": 2,
-          "difficulty": 24.8,
-          "points": 19.3,
-          "basePlacementPts": 19.3,
+          "difficulty": 24.9,
+          "points": 19.4,
+          "basePlacementPts": 19.4,
           "bonus": 0
         },
         {
@@ -95296,6 +95296,60 @@
       "rank": 992
     },
     {
+      "name": "Lukáš Pepř",
+      "firstName": "Lukáš",
+      "lastName": "Pepř",
+      "country": "CZE",
+      "goatScore": 103.4,
+      "totalShows": 3,
+      "evaluatedCount": 3,
+      "totalWins": 2,
+      "totalPodiums": 2,
+      "winRate": 66.7,
+      "podiumRate": 66.7,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2022–2026",
+      "startYear": 2022,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2023 Czechia's Strongest Man",
+          "year": 2023,
+          "rank": 1,
+          "difficulty": 63.6,
+          "points": 63.6,
+          "basePlacementPts": 63.6,
+          "bonus": 0
+        },
+        {
+          "contest": "2022 Czechia's Strongest Man",
+          "year": 2022,
+          "rank": 1,
+          "difficulty": 38.3,
+          "points": 38.3,
+          "basePlacementPts": 38.3,
+          "bonus": 0
+        },
+        {
+          "contest": "2026 OSG Men's Open Qualifiers",
+          "year": 2026,
+          "rank": 12,
+          "difficulty": 23,
+          "points": 1.5,
+          "basePlacementPts": 1.5,
+          "bonus": 0
+        }
+      ],
+      "rank": 993
+    },
+    {
       "name": "Lars Norén",
       "firstName": "Lars",
       "lastName": "Norén",
@@ -95326,60 +95380,6 @@
           "difficulty": 360.8,
           "points": 103.4,
           "basePlacementPts": 103.4,
-          "bonus": 0
-        }
-      ],
-      "rank": 993
-    },
-    {
-      "name": "Lukáš Pepř",
-      "firstName": "Lukáš",
-      "lastName": "Pepř",
-      "country": "CZE",
-      "goatScore": 103.3,
-      "totalShows": 3,
-      "evaluatedCount": 3,
-      "totalWins": 2,
-      "totalPodiums": 2,
-      "winRate": 66.7,
-      "podiumRate": 66.7,
-      "wsmWins": 0,
-      "wsmPodiums": 0,
-      "ascWins": 0,
-      "smoeWins": 0,
-      "rogueWins": 0,
-      "esmWins": 0,
-      "majorTitles": 0,
-      "activeYears": "2022–2026",
-      "startYear": 2022,
-      "endYear": 2026,
-      "era": "New Era (2020–Present)",
-      "topShows": [
-        {
-          "contest": "2023 Czechia's Strongest Man",
-          "year": 2023,
-          "rank": 1,
-          "difficulty": 63.5,
-          "points": 63.5,
-          "basePlacementPts": 63.5,
-          "bonus": 0
-        },
-        {
-          "contest": "2022 Czechia's Strongest Man",
-          "year": 2022,
-          "rank": 1,
-          "difficulty": 38.3,
-          "points": 38.3,
-          "basePlacementPts": 38.3,
-          "bonus": 0
-        },
-        {
-          "contest": "2026 OSG Men's Open Qualifiers",
-          "year": 2026,
-          "rank": 12,
-          "difficulty": 23,
-          "points": 1.5,
-          "basePlacementPts": 1.5,
           "bonus": 0
         }
       ],
@@ -103909,7 +103909,7 @@
           "contest": "2024 STP International Polish Championship",
           "year": 2024,
           "rank": 6,
-          "difficulty": 24.8,
+          "difficulty": 24.9,
           "points": 7.1,
           "basePlacementPts": 7.1,
           "bonus": 0
@@ -109151,7 +109151,7 @@
       "firstName": "Tomáš",
       "lastName": "Sikora",
       "country": "CZE",
-      "goatScore": 72.5,
+      "goatScore": 72.6,
       "totalShows": 9,
       "evaluatedCount": 9,
       "totalWins": 0,
@@ -109192,9 +109192,9 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 8,
-          "difficulty": 63.5,
-          "points": 11,
-          "basePlacementPts": 11,
+          "difficulty": 63.6,
+          "points": 11.1,
+          "basePlacementPts": 11.1,
           "bonus": 0
         },
         {
@@ -109493,7 +109493,7 @@
       "firstName": "Michał",
       "lastName": "Lipiński",
       "country": "POL",
-      "goatScore": 72,
+      "goatScore": 72.1,
       "totalShows": 9,
       "evaluatedCount": 9,
       "totalWins": 0,
@@ -109525,9 +109525,9 @@
           "contest": "2024 STP International Polish Championship",
           "year": 2024,
           "rank": 5,
-          "difficulty": 24.8,
-          "points": 9.1,
-          "basePlacementPts": 9.1,
+          "difficulty": 24.9,
+          "points": 9.2,
+          "basePlacementPts": 9.2,
           "bonus": 0
         },
         {
@@ -138397,7 +138397,7 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 11,
-          "difficulty": 63.5,
+          "difficulty": 63.6,
           "points": 5.2,
           "basePlacementPts": 5.2,
           "bonus": 0
@@ -144580,7 +144580,7 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 10,
-          "difficulty": 63.5,
+          "difficulty": 63.6,
           "points": 6.7,
           "basePlacementPts": 6.7,
           "bonus": 0
@@ -167872,7 +167872,7 @@
           "contest": "2023 Czechia's Strongest Man",
           "year": 2023,
           "rank": 9,
-          "difficulty": 63.5,
+          "difficulty": 63.6,
           "points": 8.6,
           "basePlacementPts": 8.6,
           "bonus": 0
@@ -219244,6 +219244,60 @@
       "rank": 3536
     },
     {
+      "name": "Luke Ogbourn",
+      "firstName": "Luke",
+      "lastName": "Ogbourn",
+      "country": "GBR",
+      "goatScore": 0.8,
+      "totalShows": 3,
+      "evaluatedCount": 3,
+      "totalWins": 1,
+      "totalPodiums": 2,
+      "winRate": 33.3,
+      "podiumRate": 66.7,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025–2026",
+      "startYear": 2025,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 Ultimate Strongman U120 European Championship",
+          "year": 2025,
+          "rank": 2,
+          "difficulty": 0.9,
+          "points": 0.7,
+          "basePlacementPts": 0.7,
+          "bonus": 0
+        },
+        {
+          "contest": "2026 OSG Men's U120 Qualifiers",
+          "year": 2026,
+          "rank": 5,
+          "difficulty": 0.2,
+          "points": 0.1,
+          "basePlacementPts": 0.1,
+          "bonus": 0
+        },
+        {
+          "contest": "2026 Ultimate Strongman U120 World Championship",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3537
+    },
+    {
       "name": "Audrius Vosylius",
       "firstName": "Audrius",
       "lastName": "Vosylius",
@@ -219286,7 +219340,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3537
+      "rank": 3538
     },
     {
       "name": "Doug Madewell",
@@ -219322,7 +219376,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3538
+      "rank": 3539
     },
     {
       "name": "Ville Närhi",
@@ -219358,7 +219412,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3539
+      "rank": 3540
     },
     {
       "name": "Jonathan Cavanagh",
@@ -219403,7 +219457,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3540
+      "rank": 3541
     },
     {
       "name": "Peter Ejinkeonye",
@@ -219439,7 +219493,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3541
+      "rank": 3542
     },
     {
       "name": "Wayne Kennedy",
@@ -219475,7 +219529,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3542
+      "rank": 3543
     },
     {
       "name": "Nicholas Tokarski",
@@ -219511,7 +219565,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3543
+      "rank": 3544
     },
     {
       "name": "Justin Roy Harmon",
@@ -219547,7 +219601,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3544
+      "rank": 3545
     },
     {
       "name": "Mark Secker",
@@ -219592,7 +219646,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3545
+      "rank": 3546
     },
     {
       "name": "Lars Schmidt",
@@ -219628,7 +219682,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3546
+      "rank": 3547
     },
     {
       "name": "Stijn van Bogaert",
@@ -219700,7 +219754,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3547
+      "rank": 3548
     },
     {
       "name": "Lászlo Kormány",
@@ -219736,7 +219790,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3548
+      "rank": 3549
     },
     {
       "name": "Oliver Ekman",
@@ -219781,7 +219835,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3549
+      "rank": 3550
     },
     {
       "name": "Anton Tucek",
@@ -219817,7 +219871,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3550
+      "rank": 3551
     },
     {
       "name": "Calvin Sexton",
@@ -219862,7 +219916,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3551
+      "rank": 3552
     },
     {
       "name": "Jouni Mörsky",
@@ -219898,7 +219952,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3552
+      "rank": 3553
     },
     {
       "name": "Nathaniel Heazlewood",
@@ -219934,7 +219988,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3553
+      "rank": 3554
     },
     {
       "name": "Siebe Nijenhuis",
@@ -219979,7 +220033,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3554
+      "rank": 3555
     },
     {
       "name": "Wayne Bainton",
@@ -220015,7 +220069,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3555
+      "rank": 3556
     },
     {
       "name": "Čeněk Říha",
@@ -220060,7 +220114,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3556
+      "rank": 3557
     },
     {
       "name": "Mihailo Madžarević",
@@ -220105,7 +220159,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3557
+      "rank": 3558
     },
     {
       "name": "Evgeni Breichev",
@@ -220141,7 +220195,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3558
+      "rank": 3559
     },
     {
       "name": "Wouter Burgmeijer",
@@ -220177,7 +220231,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3559
+      "rank": 3560
     },
     {
       "name": "Claude Fabre",
@@ -220240,7 +220294,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3560
+      "rank": 3561
     },
     {
       "name": "Cracium Calin",
@@ -220294,7 +220348,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3561
+      "rank": 3562
     },
     {
       "name": "José Luís Aranda",
@@ -220327,51 +220381,6 @@
           "difficulty": 4.6,
           "points": 0.8,
           "basePlacementPts": 0.8,
-          "bonus": 0
-        }
-      ],
-      "rank": 3562
-    },
-    {
-      "name": "Luke Ogbourn",
-      "firstName": "Luke",
-      "lastName": "Ogbourn",
-      "country": "GBR",
-      "goatScore": 0.8,
-      "totalShows": 2,
-      "evaluatedCount": 2,
-      "totalWins": 0,
-      "totalPodiums": 1,
-      "winRate": 0,
-      "podiumRate": 50,
-      "wsmWins": 0,
-      "wsmPodiums": 0,
-      "ascWins": 0,
-      "smoeWins": 0,
-      "rogueWins": 0,
-      "esmWins": 0,
-      "majorTitles": 0,
-      "activeYears": "2025–2026",
-      "startYear": 2025,
-      "endYear": 2026,
-      "era": "New Era (2020–Present)",
-      "topShows": [
-        {
-          "contest": "2025 Ultimate Strongman U120 European Championship",
-          "year": 2025,
-          "rank": 2,
-          "difficulty": 0.9,
-          "points": 0.7,
-          "basePlacementPts": 0.7,
-          "bonus": 0
-        },
-        {
-          "contest": "2026 OSG Men's U120 Qualifiers",
-          "year": 2026,
-          "rank": 5,
-          "difficulty": 0.2,
-          "points": 0.1,
-          "basePlacementPts": 0.1,
           "bonus": 0
         }
       ],
@@ -234868,6 +234877,96 @@
       "rank": 3951
     },
     {
+      "name": "Evan Schwerbrock",
+      "firstName": "Evan",
+      "lastName": "Schwerbrock",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 2,
+      "evaluatedCount": 2,
+      "totalWins": 2,
+      "totalPodiums": 2,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024–2026",
+      "startYear": 2024,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Standing 1-Vision",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2024 OSG Adaptive World Championship-Standing 1 Vision",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3952
+    },
+    {
+      "name": "James Spurgin",
+      "firstName": "James",
+      "lastName": "Spurgin",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 2,
+      "evaluatedCount": 2,
+      "totalWins": 2,
+      "totalPodiums": 2,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024–2026",
+      "startYear": 2024,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Standing 2 (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2024 OSG Adaptive World Championship-Standing 2 (Men)",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3953
+    },
+    {
       "name": "Annina Saine",
       "firstName": "Annina",
       "lastName": "Saine",
@@ -234901,7 +235000,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3952
+      "rank": 3954
     },
     {
       "name": "Melissa Peacock",
@@ -234937,7 +235036,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3953
+      "rank": 3955
     },
     {
       "name": "Inez Carrasquillo",
@@ -234973,7 +235072,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3954
+      "rank": 3956
     },
     {
       "name": "Svetlana Bostelman",
@@ -235009,7 +235108,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3955
+      "rank": 3957
     },
     {
       "name": "Elijah Yoder",
@@ -235045,7 +235144,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3956
+      "rank": 3958
     },
     {
       "name": "Sasha Nijs",
@@ -235081,7 +235180,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3957
+      "rank": 3959
     },
     {
       "name": "Mike De Clerck",
@@ -235117,7 +235216,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3958
+      "rank": 3960
     },
     {
       "name": "Tyler Pruitt",
@@ -235153,7 +235252,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3959
+      "rank": 3961
     },
     {
       "name": "Shaun Boshoff",
@@ -235198,7 +235297,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3960
+      "rank": 3962
     },
     {
       "name": "Kazunori  Hikida",
@@ -235234,7 +235333,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3961
+      "rank": 3963
     },
     {
       "name": "Seymour Cox",
@@ -235279,7 +235378,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3962
+      "rank": 3964
     },
     {
       "name": "Dick Zucker",
@@ -235324,7 +235423,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3963
+      "rank": 3965
     },
     {
       "name": "Liam Bourke",
@@ -235369,7 +235468,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3964
+      "rank": 3966
     },
     {
       "name": "Angela Houle",
@@ -235405,7 +235504,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3965
+      "rank": 3967
     },
     {
       "name": "Bailey Deschene",
@@ -235441,7 +235540,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3966
+      "rank": 3968
     },
     {
       "name": "Youssef Al Fardan",
@@ -235477,7 +235576,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3967
+      "rank": 3969
     },
     {
       "name": "Sonny Nash",
@@ -235513,7 +235612,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3968
+      "rank": 3970
     },
     {
       "name": "Gift Habeenzu",
@@ -235549,7 +235648,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3969
+      "rank": 3971
     },
     {
       "name": "Amo Boateng",
@@ -235585,7 +235684,187 @@
           "bonus": 0
         }
       ],
-      "rank": 3970
+      "rank": 3972
+    },
+    {
+      "name": "Michelle Nunes",
+      "firstName": "Michelle",
+      "lastName": "Nunes",
+      "country": "BRA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 Ultimate Strongman U63 World Championship",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3973
+    },
+    {
+      "name": "Cody George",
+      "firstName": "Cody",
+      "lastName": "George",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3974
+    },
+    {
+      "name": "Justin Young",
+      "firstName": "Justin",
+      "lastName": "Young",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Seated 1 (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3975
+    },
+    {
+      "name": "Rollin Abbott",
+      "firstName": "Rollin",
+      "lastName": "Abbott",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024",
+      "startYear": 2024,
+      "endYear": 2024,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2024 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3976
+    },
+    {
+      "name": "Stephen Moore",
+      "firstName": "Stephen",
+      "lastName": "Moore",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024",
+      "startYear": 2024,
+      "endYear": 2024,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2024 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3977
     },
     {
       "name": "Rob Kennedy",
@@ -235621,7 +235900,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3971
+      "rank": 3978
     },
     {
       "name": "Craig Bongelli",
@@ -235657,7 +235936,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3972
+      "rank": 3979
     },
     {
       "name": "Johnny Wasiczko",
@@ -235693,7 +235972,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3973
+      "rank": 3980
     },
     {
       "name": "Jacob Miskimens",
@@ -235729,7 +236008,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3974
+      "rank": 3981
     },
     {
       "name": "Joe Stanton",
@@ -235765,7 +236044,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3975
+      "rank": 3982
     },
     {
       "name": "Wayne Tunstall",
@@ -235801,7 +236080,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3976
+      "rank": 3983
     },
     {
       "name": "Zach Gallman",
@@ -235837,7 +236116,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3977
+      "rank": 3984
     },
     {
       "name": "Pat Wilson",
@@ -235873,7 +236152,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3978
+      "rank": 3985
     },
     {
       "name": "Paul Amor",
@@ -235909,7 +236188,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3979
+      "rank": 3986
     },
     {
       "name": "Jordan Foley",
@@ -235945,7 +236224,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3980
+      "rank": 3987
     },
     {
       "name": "Zach Rupp",
@@ -235981,7 +236260,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3981
+      "rank": 3988
     },
     {
       "name": "Tamás Bartalos",
@@ -236017,7 +236296,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3982
+      "rank": 3989
     },
     {
       "name": "Brady Jones",
@@ -236053,7 +236332,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3983
+      "rank": 3990
     },
     {
       "name": "Anki Öberg",
@@ -236089,7 +236368,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3984
+      "rank": 3991
     },
     {
       "name": "Jaana Tanner",
@@ -236125,7 +236404,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3985
+      "rank": 3992
     },
     {
       "name": "Niina Jumppanen",
@@ -236161,7 +236440,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3986
+      "rank": 3993
     },
     {
       "name": "Bryndís Ólafsdóttir",
@@ -236197,7 +236476,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3987
+      "rank": 3994
     },
     {
       "name": "Alina Leisiö",
@@ -236233,7 +236512,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3988
+      "rank": 3995
     },
     {
       "name": "Leena Nurminen",
@@ -236269,7 +236548,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3989
+      "rank": 3996
     },
     {
       "name": "Samantha Belliveau",
@@ -236305,7 +236584,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3990
+      "rank": 3997
     },
     {
       "name": "Nadia Stowers",
@@ -236341,7 +236620,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3991
+      "rank": 3998
     },
     {
       "name": "Jodi Kennedy",
@@ -236377,7 +236656,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3992
+      "rank": 3999
     },
     {
       "name": "Erin Walklet",
@@ -236413,7 +236692,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3993
+      "rank": 4000
     },
     {
       "name": "Rebecca Lorch",
@@ -236449,7 +236728,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3994
+      "rank": 4001
     },
     {
       "name": "Jessica Mitchell",
@@ -236485,7 +236764,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3995
+      "rank": 4002
     },
     {
       "name": "Laura de Berdt Romilly",
@@ -236521,7 +236800,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3996
+      "rank": 4003
     },
     {
       "name": "Gabi Dixson",
@@ -236557,7 +236836,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3997
+      "rank": 4004
     },
     {
       "name": "Julia Hamilton",
@@ -236593,7 +236872,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3998
+      "rank": 4005
     },
     {
       "name": "Stefanie Herod",
@@ -236629,7 +236908,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3999
+      "rank": 4006
     },
     {
       "name": "Cassandra Moore",
@@ -236665,7 +236944,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4000
+      "rank": 4007
     },
     {
       "name": "Julia Tomascheski",
@@ -236701,7 +236980,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4001
+      "rank": 4008
     },
     {
       "name": "Lauren Ryder",
@@ -236737,7 +237016,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4002
+      "rank": 4009
     },
     {
       "name": "Daphne Zhang",
@@ -236773,7 +237052,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4003
+      "rank": 4010
     },
     {
       "name": "Josefine Adele Liverød",
@@ -236809,7 +237088,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4004
+      "rank": 4011
     },
     {
       "name": "Cynthia Martinez",
@@ -236845,7 +237124,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4005
+      "rank": 4012
     },
     {
       "name": "Gina Cravedi",
@@ -236881,7 +237160,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4006
+      "rank": 4013
     },
     {
       "name": "Erin Anderson",
@@ -236917,7 +237196,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4007
+      "rank": 4014
     },
     {
       "name": "Teresa Waterfield",
@@ -236953,7 +237232,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4008
+      "rank": 4015
     },
     {
       "name": "Nicole Recchia",
@@ -236989,7 +237268,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4009
+      "rank": 4016
     },
     {
       "name": "Tatiana Viera",
@@ -237025,7 +237304,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4010
+      "rank": 4017
     },
     {
       "name": "Véronique Cormier",
@@ -237061,7 +237340,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4011
+      "rank": 4018
     },
     {
       "name": "Adam Conti",
@@ -237106,7 +237385,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4012
+      "rank": 4019
     },
     {
       "name": "Josh Reed",
@@ -237142,7 +237421,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4013
+      "rank": 4020
     },
     {
       "name": "Troy Stininger",
@@ -237178,7 +237457,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4014
+      "rank": 4021
     },
     {
       "name": "Matt Garee",
@@ -237214,7 +237493,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4015
+      "rank": 4022
     },
     {
       "name": "Thomas Benjamin",
@@ -237250,7 +237529,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4016
+      "rank": 4023
     },
     {
       "name": "Victor Casado",
@@ -237286,7 +237565,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4017
+      "rank": 4024
     },
     {
       "name": "Jakeb Barnett",
@@ -237322,7 +237601,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4018
+      "rank": 4025
     },
     {
       "name": "Josh Harrelson",
@@ -237358,7 +237637,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4019
+      "rank": 4026
     },
     {
       "name": "Nick Strauss",
@@ -237394,7 +237673,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4020
+      "rank": 4027
     },
     {
       "name": "Harry Walker",
@@ -237430,7 +237709,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4021
+      "rank": 4028
     },
     {
       "name": "Blake Hoffman",
@@ -237466,7 +237745,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4022
+      "rank": 4029
     },
     {
       "name": "Michael Simons",
@@ -237502,7 +237781,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4023
+      "rank": 4030
     },
     {
       "name": "Laurens Prontera",
@@ -237538,7 +237817,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4024
+      "rank": 4031
     },
     {
       "name": "Kevin Tancré",
@@ -237583,7 +237862,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4025
+      "rank": 4032
     },
     {
       "name": "Emilio Mesolaras",
@@ -237619,7 +237898,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4026
+      "rank": 4033
     },
     {
       "name": "Pekka Tompuri",
@@ -237655,7 +237934,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4027
+      "rank": 4034
     },
     {
       "name": "Christian Lindholm",
@@ -237691,7 +237970,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4028
+      "rank": 4035
     },
     {
       "name": "Ville Ruuskanen",
@@ -237727,7 +238006,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4029
+      "rank": 4036
     },
     {
       "name": "Kaveh Vefai",
@@ -237763,7 +238042,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4030
+      "rank": 4037
     },
     {
       "name": "Lauri Härkä",
@@ -237799,7 +238078,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4031
+      "rank": 4038
     },
     {
       "name": "Zach Veeneman",
@@ -237835,7 +238114,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4032
+      "rank": 4039
     },
     {
       "name": "Ross Mackintosh",
@@ -237880,7 +238159,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4033
+      "rank": 4040
     },
     {
       "name": "Dean Patch",
@@ -237916,7 +238195,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4034
+      "rank": 4041
     },
     {
       "name": "Ben Rant",
@@ -237952,7 +238231,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4035
+      "rank": 4042
     },
     {
       "name": "Jiří Bánovský",
@@ -237988,7 +238267,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4036
+      "rank": 4043
     },
     {
       "name": "Adam Csupori",
@@ -238024,7 +238303,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4037
+      "rank": 4044
     },
     {
       "name": "Imrich Švec",
@@ -238060,7 +238339,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4038
+      "rank": 4045
     },
     {
       "name": "Ondrej Magna",
@@ -238096,7 +238375,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4039
+      "rank": 4046
     },
     {
       "name": "Milan Erd",
@@ -238132,7 +238411,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4040
+      "rank": 4047
     },
     {
       "name": "Branislav Kopec",
@@ -238168,7 +238447,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4041
+      "rank": 4048
     },
     {
       "name": "Alexandre Lima",
@@ -238204,7 +238483,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4042
+      "rank": 4049
     },
     {
       "name": "Glenn Van Dierendonck",
@@ -238240,7 +238519,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4043
+      "rank": 4050
     },
     {
       "name": "Sergiu Golban",
@@ -238276,7 +238555,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4044
+      "rank": 4051
     },
     {
       "name": "Jordan Wychulis",
@@ -238312,7 +238591,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4045
+      "rank": 4052
     },
     {
       "name": "Sean Mullican",
@@ -238348,7 +238627,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4046
+      "rank": 4053
     },
     {
       "name": "Kevin Candito",
@@ -238384,7 +238663,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4047
+      "rank": 4054
     },
     {
       "name": "Christopher Otero",
@@ -238429,7 +238708,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4048
+      "rank": 4055
     },
     {
       "name": "Derek Brooks",
@@ -238465,7 +238744,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4049
+      "rank": 4056
     },
     {
       "name": "Joe Korasick",
@@ -238501,7 +238780,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4050
+      "rank": 4057
     },
     {
       "name": "Gabe Deal",
@@ -238537,7 +238816,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4051
+      "rank": 4058
     },
     {
       "name": "Bodie Giron",
@@ -238573,7 +238852,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4052
+      "rank": 4059
     },
     {
       "name": "Skye Olsen",
@@ -238609,7 +238888,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4053
+      "rank": 4060
     },
     {
       "name": "Jaendre van der Berg",
@@ -238645,7 +238924,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4054
+      "rank": 4061
     },
     {
       "name": "Kyle Rosslee",
@@ -238690,7 +238969,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4055
+      "rank": 4062
     },
     {
       "name": "Thuto Ramaele",
@@ -238726,7 +239005,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4056
+      "rank": 4063
     },
     {
       "name": "Ken Uedoi",
@@ -238762,7 +239041,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4057
+      "rank": 4064
     },
     {
       "name": "Keegan Macaulay",
@@ -238798,7 +239077,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4058
+      "rank": 4065
     },
     {
       "name": "Braedan Rupert",
@@ -238834,7 +239113,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4059
+      "rank": 4066
     },
     {
       "name": "Mike Hunt",
@@ -238879,7 +239158,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4060
+      "rank": 4067
     },
     {
       "name": "Sum Ting Wong",
@@ -238924,7 +239203,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4061
+      "rank": 4068
     },
     {
       "name": "Suuk Ma Deek",
@@ -238969,7 +239248,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4062
+      "rank": 4069
     },
     {
       "name": "Ben Dover",
@@ -239014,7 +239293,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4063
+      "rank": 4070
     },
     {
       "name": "Wayne Kerr",
@@ -239059,7 +239338,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4064
+      "rank": 4071
     },
     {
       "name": "Will Drysdale",
@@ -239095,7 +239374,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4065
+      "rank": 4072
     },
     {
       "name": "Nick Cox",
@@ -239131,7 +239410,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4066
+      "rank": 4073
     },
     {
       "name": "Daniel Maslen",
@@ -239167,7 +239446,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4067
+      "rank": 4074
     },
     {
       "name": "Leon Paterson",
@@ -239203,7 +239482,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4068
+      "rank": 4075
     },
     {
       "name": "Dougie Black",
@@ -239239,7 +239518,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4069
+      "rank": 4076
     },
     {
       "name": "Shane Buchan",
@@ -239275,7 +239554,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4070
+      "rank": 4077
     },
     {
       "name": "Bret Gillies",
@@ -239311,7 +239590,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4071
+      "rank": 4078
     },
     {
       "name": "Henrik Prutz",
@@ -239347,7 +239626,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4072
+      "rank": 4079
     },
     {
       "name": "Josh Graham",
@@ -239383,7 +239662,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4073
+      "rank": 4080
     },
     {
       "name": "Nathan Brown",
@@ -239419,7 +239698,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4074
+      "rank": 4081
     },
     {
       "name": "Therese Zoltan",
@@ -239464,7 +239743,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4075
+      "rank": 4082
     },
     {
       "name": "Kerri Gantly",
@@ -239500,7 +239779,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4076
+      "rank": 4083
     },
     {
       "name": "Jessica Pietrzyk",
@@ -239545,7 +239824,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4077
+      "rank": 4084
     },
     {
       "name": "Maria Barwig",
@@ -239581,7 +239860,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4078
+      "rank": 4085
     },
     {
       "name": "Astra Richards",
@@ -239617,7 +239896,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4079
+      "rank": 4086
     },
     {
       "name": "Danielle Elias",
@@ -239653,7 +239932,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4080
+      "rank": 4087
     },
     {
       "name": "Helen Lin",
@@ -239689,7 +239968,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4081
+      "rank": 4088
     },
     {
       "name": "Courtney Hollihan",
@@ -239725,7 +240004,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4082
+      "rank": 4089
     },
     {
       "name": "István Mester",
@@ -239761,7 +240040,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4083
+      "rank": 4090
     },
     {
       "name": "Nicholas Rowe",
@@ -239797,7 +240076,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4084
+      "rank": 4091
     },
     {
       "name": "Matt Smallacombe",
@@ -239833,7 +240112,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4085
+      "rank": 4092
     },
     {
       "name": "Jamin Kavula Mutombo",
@@ -239869,7 +240148,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4086
+      "rank": 4093
     },
     {
       "name": "Abed Milambo Zomb",
@@ -239905,7 +240184,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4087
+      "rank": 4094
     },
     {
       "name": "Thato Tlhomelang",
@@ -239941,7 +240220,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4088
+      "rank": 4095
     },
     {
       "name": "Gavin Bell",
@@ -239977,7 +240256,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4089
+      "rank": 4096
     },
     {
       "name": "Luke Meredith",
@@ -240013,7 +240292,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4090
+      "rank": 4097
     },
     {
       "name": "Jim Morris",
@@ -240058,7 +240337,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4091
+      "rank": 4098
     },
     {
       "name": "Joseph  Mcbride",
@@ -240094,7 +240373,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4092
+      "rank": 4099
     },
     {
       "name": "John Bishop",
@@ -240130,7 +240409,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4093
+      "rank": 4100
     },
     {
       "name": "Joshua  Fisher",
@@ -240166,7 +240445,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4094
+      "rank": 4101
     },
     {
       "name": "Jimmy Harris",
@@ -240211,7 +240490,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4095
+      "rank": 4102
     },
     {
       "name": "Travis Luke Dismore",
@@ -240247,7 +240526,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4096
+      "rank": 4103
     },
     {
       "name": "Rueben  Lombard",
@@ -240283,7 +240562,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4097
+      "rank": 4104
     },
     {
       "name": "Corban Lombard",
@@ -240319,7 +240598,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4098
+      "rank": 4105
     },
     {
       "name": "Jacob McGaha",
@@ -240355,7 +240634,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4099
+      "rank": 4106
     },
     {
       "name": "Jared Bellows",
@@ -240391,7 +240670,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4100
+      "rank": 4107
     },
     {
       "name": "Maximilian Auers",
@@ -240427,7 +240706,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4101
+      "rank": 4108
     },
     {
       "name": "Nicholas Gentile",
@@ -240463,7 +240742,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4102
+      "rank": 4109
     },
     {
       "name": "Chang-Cing Yeh",
@@ -240499,7 +240778,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4103
+      "rank": 4110
     },
     {
       "name": "Zach Lopez",
@@ -240535,7 +240814,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4104
+      "rank": 4111
     },
     {
       "name": "Michael Smith",
@@ -240571,7 +240850,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4105
+      "rank": 4112
     },
     {
       "name": "Corey Smith",
@@ -240607,7 +240886,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4106
+      "rank": 4113
     },
     {
       "name": "Connor Monaghan",
@@ -240643,7 +240922,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4107
+      "rank": 4114
     },
     {
       "name": "Jack Richardson",
@@ -240679,7 +240958,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4108
+      "rank": 4115
     },
     {
       "name": "Sam Grover",
@@ -240715,7 +240994,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4109
+      "rank": 4116
     },
     {
       "name": "Andrew Wilson",
@@ -240751,7 +241030,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4110
+      "rank": 4117
     },
     {
       "name": "Joe Page",
@@ -240787,7 +241066,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4111
+      "rank": 4118
     },
     {
       "name": "Seth Martin",
@@ -240823,7 +241102,151 @@
           "bonus": 0
         }
       ],
-      "rank": 4112
+      "rank": 4119
+    },
+    {
+      "name": "Roberta Oliveira",
+      "firstName": "Roberta",
+      "lastName": "Oliveira",
+      "country": "BRA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 Ultimate Strongman U63 World Championship",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4120
+    },
+    {
+      "name": "Tamara  Virginio",
+      "firstName": "Tamara",
+      "lastName": " Virginio",
+      "country": "BRA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 Ultimate Strongman U63 World Championship",
+          "year": 2026,
+          "rank": 3,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4121
+    },
+    {
+      "name": "Tyrone Seaton-Smith",
+      "firstName": "Tyrone",
+      "lastName": "Seaton-Smith",
+      "country": "RSA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 Ultimate Strongman U120 World Championship",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4122
+    },
+    {
+      "name": "Juvan Bornman",
+      "firstName": "Juvan",
+      "lastName": "Bornman",
+      "country": "RSA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 Ultimate Strongman U120 World Championship",
+          "year": 2026,
+          "rank": 3,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4123
     }
   ],
   "women": [
@@ -263202,6 +263625,78 @@
       "rank": 459
     },
     {
+      "name": "Kari Thibeault",
+      "firstName": "Kari",
+      "lastName": "Thibeault",
+      "country": "CAN",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Seated 2 (Women)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 460
+    },
+    {
+      "name": "Anne  Eaddy",
+      "firstName": "Anne",
+      "lastName": " Eaddy",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Adaptive World Championship-Standing 1 (Women)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 461
+    },
+    {
       "name": "Leila Amirbekian",
       "firstName": "Leila",
       "lastName": "Amirbekian",
@@ -263235,7 +263730,7 @@
           "bonus": 0
         }
       ],
-      "rank": 460
+      "rank": 462
     },
     {
       "name": "Victoria Yakovenko",
@@ -263271,7 +263766,7 @@
           "bonus": 0
         }
       ],
-      "rank": 461
+      "rank": 463
     },
     {
       "name": "Nataliya Kuznetsova",
@@ -263307,7 +263802,7 @@
           "bonus": 0
         }
       ],
-      "rank": 462
+      "rank": 464
     },
     {
       "name": "Olga Yaremyuk",
@@ -263343,7 +263838,7 @@
           "bonus": 0
         }
       ],
-      "rank": 463
+      "rank": 465
     },
     {
       "name": "Kseniya Baturina",
@@ -263379,7 +263874,7 @@
           "bonus": 0
         }
       ],
-      "rank": 464
+      "rank": 466
     },
     {
       "name": "Salla Romo",
@@ -263415,7 +263910,7 @@
           "bonus": 0
         }
       ],
-      "rank": 465
+      "rank": 467
     },
     {
       "name": "Annika Karhu",
@@ -263451,7 +263946,7 @@
           "bonus": 0
         }
       ],
-      "rank": 466
+      "rank": 468
     },
     {
       "name": "Sari Paukkunen",
@@ -263487,7 +263982,7 @@
           "bonus": 0
         }
       ],
-      "rank": 467
+      "rank": 469
     },
     {
       "name": "Bea Enholm",
@@ -263523,7 +264018,7 @@
           "bonus": 0
         }
       ],
-      "rank": 468
+      "rank": 470
     },
     {
       "name": "Piia Schulte",
@@ -263559,7 +264054,7 @@
           "bonus": 0
         }
       ],
-      "rank": 469
+      "rank": 471
     },
     {
       "name": "Esther Waqa",
@@ -263595,7 +264090,7 @@
           "bonus": 0
         }
       ],
-      "rank": 470
+      "rank": 472
     },
     {
       "name": "Christina Ualesi",
@@ -263631,7 +264126,7 @@
           "bonus": 0
         }
       ],
-      "rank": 471
+      "rank": 473
     },
     {
       "name": "Nerisa Utailesolo",
@@ -263676,7 +264171,7 @@
           "bonus": 0
         }
       ],
-      "rank": 472
+      "rank": 474
     },
     {
       "name": "Nime Tupuola",
@@ -263721,7 +264216,7 @@
           "bonus": 0
         }
       ],
-      "rank": 473
+      "rank": 475
     },
     {
       "name": "Rayanna Jackson",
@@ -263757,7 +264252,7 @@
           "bonus": 0
         }
       ],
-      "rank": 474
+      "rank": 476
     },
     {
       "name": "Abigail Rapana",
@@ -263793,7 +264288,7 @@
           "bonus": 0
         }
       ],
-      "rank": 475
+      "rank": 477
     },
     {
       "name": "Monique Hougaard",
@@ -263838,7 +264333,7 @@
           "bonus": 0
         }
       ],
-      "rank": 476
+      "rank": 478
     },
     {
       "name": "Louise Faber",
@@ -263883,7 +264378,7 @@
           "bonus": 0
         }
       ],
-      "rank": 477
+      "rank": 479
     },
     {
       "name": "Peiyin Liou",
@@ -263919,7 +264414,7 @@
           "bonus": 0
         }
       ],
-      "rank": 478
+      "rank": 480
     },
     {
       "name": "Kim Best",
@@ -263955,7 +264450,7 @@
           "bonus": 0
         }
       ],
-      "rank": 479
+      "rank": 481
     },
     {
       "name": "Nicole Gruber",
@@ -263991,7 +264486,7 @@
           "bonus": 0
         }
       ],
-      "rank": 480
+      "rank": 482
     },
     {
       "name": "Kiri Lawrence",
@@ -264027,7 +264522,7 @@
           "bonus": 0
         }
       ],
-      "rank": 481
+      "rank": 483
     },
     {
       "name": "Shiree Walkinshaw",
@@ -264063,7 +264558,7 @@
           "bonus": 0
         }
       ],
-      "rank": 482
+      "rank": 484
     },
     {
       "name": "Shalom Lima",
@@ -264099,7 +264594,7 @@
           "bonus": 0
         }
       ],
-      "rank": 483
+      "rank": 485
     },
     {
       "name": "Nicole Lindsay",
@@ -264135,7 +264630,7 @@
           "bonus": 0
         }
       ],
-      "rank": 484
+      "rank": 486
     },
     {
       "name": "Berglind Rós Bergsdóttir",
@@ -264171,7 +264666,7 @@
           "bonus": 0
         }
       ],
-      "rank": 485
+      "rank": 487
     },
     {
       "name": "Erika Jónsdóttir",
@@ -264207,7 +264702,7 @@
           "bonus": 0
         }
       ],
-      "rank": 486
+      "rank": 488
     },
     {
       "name": "Anna Björk Hjaltadóttir",
@@ -264243,7 +264738,7 @@
           "bonus": 0
         }
       ],
-      "rank": 487
+      "rank": 489
     },
     {
       "name": "Sigrún Jóhannsdóttir",
@@ -264279,7 +264774,7 @@
           "bonus": 0
         }
       ],
-      "rank": 488
+      "rank": 490
     },
     {
       "name": "Hildur Inga Rós Gudmundsdóttir",
@@ -264315,7 +264810,7 @@
           "bonus": 0
         }
       ],
-      "rank": 489
+      "rank": 491
     },
     {
       "name": "Birna Ármey",
@@ -264351,7 +264846,7 @@
           "bonus": 0
         }
       ],
-      "rank": 490
+      "rank": 492
     },
     {
       "name": "Kirsty Robathan-Smith",
@@ -264396,7 +264891,7 @@
           "bonus": 0
         }
       ],
-      "rank": 491
+      "rank": 493
     },
     {
       "name": "Sarah Jones",
@@ -264432,7 +264927,7 @@
           "bonus": 0
         }
       ],
-      "rank": 492
+      "rank": 494
     },
     {
       "name": "Naomi Zimba",
@@ -264477,7 +264972,7 @@
           "bonus": 0
         }
       ],
-      "rank": 493
+      "rank": 495
     },
     {
       "name": "Vimbai Goba",
@@ -264513,7 +265008,7 @@
           "bonus": 0
         }
       ],
-      "rank": 494
+      "rank": 496
     },
     {
       "name": "Regina Jonga",
@@ -264549,7 +265044,7 @@
           "bonus": 0
         }
       ],
-      "rank": 495
+      "rank": 497
     },
     {
       "name": "Loveness Chibuye",
@@ -264585,7 +265080,7 @@
           "bonus": 0
         }
       ],
-      "rank": 496
+      "rank": 498
     },
     {
       "name": "Kavuyi Mubanga",
@@ -264621,7 +265116,7 @@
           "bonus": 0
         }
       ],
-      "rank": 497
+      "rank": 499
     }
   ]
 }
