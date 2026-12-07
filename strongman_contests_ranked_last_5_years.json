@@ -120,7 +120,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 9,
-    "raw_difficulty": 25768.247527552867,
+    "raw_difficulty": 25745.71316567278,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -141,7 +141,7 @@
         "person_name": "Tom Stoltman",
         "country": "GBR",
         "power": 3335.7,
-        "percent": 12.9
+        "percent": 13.0
       },
       {
         "rank": "4",
@@ -161,7 +161,7 @@
         "rank": "5",
         "person_name": "Bryce Johnson",
         "country": "USA",
-        "power": 2946.5,
+        "power": 2924.0,
         "percent": 11.4
       }
     ],
@@ -221,7 +221,7 @@
         "score": 21
       }
     ],
-    "difficulty_score": 951.8,
+    "difficulty_score": 950.6,
     "competition_rank": 2
   },
   {
@@ -2618,7 +2618,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 16,
-    "raw_difficulty": 16237.571903722923,
+    "raw_difficulty": 16215.037541842834,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -2632,7 +2632,7 @@
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 23.0
+        "percent": 23.1
       },
       {
         "rank": "3",
@@ -2652,8 +2652,8 @@
         "rank": "5",
         "person_name": "Bryce Johnson",
         "country": "USA",
-        "power": 2946.5,
-        "percent": 18.1
+        "power": 2924.0,
+        "percent": 18.0
       }
     ],
     "results": [
@@ -2754,7 +2754,7 @@
         "score": 14.5
       }
     ],
-    "difficulty_score": 476.1,
+    "difficulty_score": 475.1,
     "competition_rank": 23
   },
   {
@@ -3740,13 +3740,13 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 14,
-    "raw_difficulty": 14487.022683375093,
+    "raw_difficulty": 14407.016064378635,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Bryce Johnson",
         "country": "USA",
-        "power": 2946.5,
+        "power": 2924.0,
         "percent": 20.3
       },
       {
@@ -3754,28 +3754,28 @@
         "person_name": "Trey Mitchell",
         "country": "USA",
         "power": 6034.8,
-        "percent": 41.7
+        "percent": 41.9
       },
       {
         "rank": "3",
         "person_name": "Thomas Evans",
         "country": "USA",
         "power": 2388.8,
-        "percent": 16.5
+        "percent": 16.6
       },
       {
         "rank": "4",
         "person_name": "Nick Guardione",
         "country": "USA",
-        "power": 1844.3,
-        "percent": 12.7
+        "power": 1804.8,
+        "percent": 12.5
       },
       {
         "rank": "5",
         "person_name": "Nick Wortham",
         "country": "USA",
-        "power": 1272.7,
-        "percent": 8.8
+        "power": 1254.7,
+        "percent": 8.7
       }
     ],
     "results": [
@@ -3864,7 +3864,7 @@
         "score": 27.5
       }
     ],
-    "difficulty_score": 401.2,
+    "difficulty_score": 397.9,
     "competition_rank": 32
   },
   {
@@ -4106,7 +4106,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 12523.461542625408,
+    "raw_difficulty": 12500.927180745319,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -4119,8 +4119,8 @@
         "rank": "2",
         "person_name": "Bryce Johnson",
         "country": "USA",
-        "power": 2946.5,
-        "percent": 23.5
+        "power": 2924.0,
+        "percent": 23.4
       },
       {
         "rank": "3",
@@ -4218,7 +4218,7 @@
         "score": 0
       }
     ],
-    "difficulty_score": 322.5,
+    "difficulty_score": 321.6,
     "competition_rank": 35
   },
   {
@@ -5719,7 +5719,7 @@
     "recency_multiplier": 0.25,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 10128.080432529508,
+    "raw_difficulty": 10088.571728464425,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -5733,28 +5733,28 @@
         "person_name": "Austin Andrade",
         "country": "USA",
         "power": 3597.1,
-        "percent": 35.5
+        "percent": 35.7
       },
       {
         "rank": "3",
         "person_name": "Josh Hatfield",
         "country": "USA",
         "power": 238.0,
-        "percent": 2.3
+        "percent": 2.4
       },
       {
         "rank": "4",
         "person_name": "Nick Guardione",
         "country": "USA",
-        "power": 1844.3,
-        "percent": 18.2
+        "power": 1804.8,
+        "percent": 17.9
       },
       {
         "rank": "5",
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 36.9
+        "percent": 37.1
       }
     ],
     "results": [
@@ -5807,7 +5807,7 @@
         "score": 9.5
       }
     ],
-    "difficulty_score": 234.5,
+    "difficulty_score": 233.2,
     "competition_rank": 48
   },
   {
@@ -5819,21 +5819,21 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 16,
-    "raw_difficulty": 9875.072899360486,
+    "raw_difficulty": 9852.538537480397,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Maxime Boudreault",
         "country": "CAN",
         "power": 843.3,
-        "percent": 8.5
+        "percent": 8.6
       },
       {
         "rank": "2",
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 37.9
+        "percent": 38.0
       },
       {
         "rank": "3",
@@ -5846,8 +5846,8 @@
         "rank": "4",
         "person_name": "Bryce Johnson",
         "country": "USA",
-        "power": 2946.5,
-        "percent": 29.8
+        "power": 2924.0,
+        "percent": 29.7
       },
       {
         "rank": "5",
@@ -5955,7 +5955,7 @@
         "score": 15
       }
     ],
-    "difficulty_score": 225.8,
+    "difficulty_score": 225.0,
     "competition_rank": 49
   },
   {
@@ -6942,42 +6942,42 @@
     "recency_multiplier": 0.25,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 8446.852389671449,
+    "raw_difficulty": 8373.999183973008,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Spenser Remick",
         "country": "USA",
-        "power": 192.4,
-        "percent": 2.3
+        "power": 172.0,
+        "percent": 2.1
       },
       {
         "rank": "2",
         "person_name": "Jaco Schoonwinkel",
         "country": "RSA",
         "power": 1585.3,
-        "percent": 18.8
+        "percent": 18.9
       },
       {
         "rank": "3",
         "person_name": "Mathew Ragg",
         "country": "NZL",
         "power": 1773.3,
-        "percent": 21.0
+        "percent": 21.2
       },
       {
         "rank": "4",
         "person_name": "Tim Buck",
         "country": "USA",
-        "power": 1156.6,
-        "percent": 13.7
+        "power": 1104.1,
+        "percent": 13.2
       },
       {
         "rank": "5",
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 44.3
+        "percent": 44.7
       }
     ],
     "results": [
@@ -7042,120 +7042,8 @@
         "score": 20
       }
     ],
-    "difficulty_score": 178.6,
+    "difficulty_score": 176.3,
     "competition_rank": 58
-  },
-  {
-    "contest_id": 1521,
-    "contest_name": "2024 Official Strongman Games",
-    "details": "Madison, Wisconsin, 2024-12-06 to 2024-12-08",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 8400.844295802835,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "power": 1844.3,
-        "percent": 22.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Bryce Johnson",
-        "country": "USA",
-        "power": 2946.5,
-        "percent": 35.1
-      },
-      {
-        "rank": "3",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 13.8
-      },
-      {
-        "rank": "4",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 14.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Nick Wortham",
-        "country": "USA",
-        "power": 1272.7,
-        "percent": 15.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "score": 48
-      },
-      {
-        "rank": "2",
-        "person_name": "Bryce Johnson",
-        "country": "USA",
-        "score": 46.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 46.5
-      },
-      {
-        "rank": "4",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 43
-      },
-      {
-        "rank": "5",
-        "person_name": "Nick Wortham",
-        "country": "USA",
-        "score": 37.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Ryan Bennett",
-        "country": "GBR",
-        "score": 34.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Josh Patacca",
-        "country": "AUS",
-        "score": 34.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Spenser Remick",
-        "country": "USA",
-        "score": 34
-      },
-      {
-        "rank": "9",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "score": 33
-      },
-      {
-        "rank": "10",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "score": 27.5
-      }
-    ],
-    "difficulty_score": 177.2,
-    "competition_rank": 59
   },
   {
     "contest_id": 1558,
@@ -7285,7 +7173,7 @@
       }
     ],
     "difficulty_score": 176.2,
-    "competition_rank": 60
+    "competition_rank": 59
   },
   {
     "contest_id": 1670,
@@ -7296,7 +7184,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 8333.577708637702,
+    "raw_difficulty": 8315.614155586416,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -7310,28 +7198,28 @@
         "person_name": "Jordan Osborne",
         "country": "AUS",
         "power": 1036.4,
-        "percent": 12.4
+        "percent": 12.5
       },
       {
         "rank": "3",
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 44.9
+        "percent": 45.0
       },
       {
         "rank": "4",
         "person_name": "Nick Wortham",
         "country": "USA",
-        "power": 1272.7,
-        "percent": 15.3
+        "power": 1254.7,
+        "percent": 15.1
       },
       {
         "rank": "5",
         "person_name": "Vilius Jokužys",
         "country": "LTU",
         "power": 1294.3,
-        "percent": 15.5
+        "percent": 15.6
       }
     ],
     "results": [
@@ -7408,7 +7296,119 @@
         "score": 18
       }
     ],
-    "difficulty_score": 175.1,
+    "difficulty_score": 174.5,
+    "competition_rank": 60
+  },
+  {
+    "contest_id": 1521,
+    "contest_name": "2024 Official Strongman Games",
+    "details": "Madison, Wisconsin, 2024-12-06 to 2024-12-08",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 8254.234115646123,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "power": 1804.8,
+        "percent": 21.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "power": 2924.0,
+        "percent": 35.4
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 13.4
+      },
+      {
+        "rank": "4",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 14.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Nick Wortham",
+        "country": "USA",
+        "power": 1254.7,
+        "percent": 15.2
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "score": 48
+      },
+      {
+        "rank": "2",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "score": 46.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 46.5
+      },
+      {
+        "rank": "4",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 43
+      },
+      {
+        "rank": "5",
+        "person_name": "Nick Wortham",
+        "country": "USA",
+        "score": 37.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Bennett",
+        "country": "GBR",
+        "score": 34.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Josh Patacca",
+        "country": "AUS",
+        "score": 34.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Spenser Remick",
+        "country": "USA",
+        "score": 34
+      },
+      {
+        "rank": "9",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "score": 33
+      },
+      {
+        "rank": "10",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "score": 27.5
+      }
+    ],
+    "difficulty_score": 172.6,
     "competition_rank": 61
   },
   {
@@ -7902,166 +7902,6 @@
     "competition_rank": 65
   },
   {
-    "contest_id": 2033,
-    "contest_name": "2025 America's Strongest Man",
-    "details": "Las Vegas, Nevada, 2025-10-10 to 2025-10-11",
-    "tier": "TIER_3",
-    "tier_multiplier": 2.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 18,
-    "raw_difficulty": 7801.285164325908,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Lucas Hatton",
-        "country": "USA",
-        "power": 3739.2,
-        "percent": 47.9
-      },
-      {
-        "rank": "2",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "power": 1844.3,
-        "percent": 23.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Austin Hamm",
-        "country": "USA",
-        "power": 878.2,
-        "percent": 11.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Justin Legere",
-        "country": "USA",
-        "power": 627.8,
-        "percent": 8.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "power": 711.7,
-        "percent": 9.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Lucas Hatton",
-        "country": "USA",
-        "score": 103
-      },
-      {
-        "rank": "2",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "score": 98.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Austin Hamm",
-        "country": "USA",
-        "score": 85.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Justin Legere",
-        "country": "USA",
-        "score": 80
-      },
-      {
-        "rank": "5",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "score": 79
-      },
-      {
-        "rank": "6",
-        "person_name": "Roy Orrantia",
-        "country": "USA",
-        "score": 75.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Dan McGuire",
-        "country": "USA",
-        "score": 65.5
-      },
-      {
-        "rank": "8",
-        "person_name": "CJ Allen",
-        "country": "USA",
-        "score": 55
-      },
-      {
-        "rank": "9",
-        "person_name": "Ajuna Rwakatare",
-        "country": "USA",
-        "score": 53.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Tyler Thompson",
-        "country": "USA",
-        "score": 49
-      },
-      {
-        "rank": "11",
-        "person_name": "Tyler Collins",
-        "country": "USA",
-        "score": 44.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Josh Hatfield",
-        "country": "USA",
-        "score": 40.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Shawn Schellenger",
-        "country": "USA",
-        "score": 40.5
-      },
-      {
-        "rank": "14",
-        "person_name": "Tyler Gustafson",
-        "country": "USA",
-        "score": 36
-      },
-      {
-        "rank": "15",
-        "person_name": "Sturgeon Anderson",
-        "country": "USA",
-        "score": 33
-      },
-      {
-        "rank": "16",
-        "person_name": "Dillon Gartner",
-        "country": "USA",
-        "score": 32
-      },
-      {
-        "rank": "17",
-        "person_name": "Brett Thompson",
-        "country": "USA",
-        "score": 22.5
-      },
-      {
-        "rank": "18",
-        "person_name": "Alexander Kopp",
-        "country": "USA",
-        "score": 21.5
-      }
-    ],
-    "difficulty_score": 158.6,
-    "competition_rank": 66
-  },
-  {
     "contest_id": 1388,
     "contest_name": "2023 SCL Cyprus",
     "details": "Limassol, Cyprus, 2023-10-07",
@@ -8177,6 +8017,166 @@
       }
     ],
     "difficulty_score": 157.9,
+    "competition_rank": 66
+  },
+  {
+    "contest_id": 2033,
+    "contest_name": "2025 America's Strongest Man",
+    "details": "Las Vegas, Nevada, 2025-10-10 to 2025-10-11",
+    "tier": "TIER_3",
+    "tier_multiplier": 2.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 18,
+    "raw_difficulty": 7761.776460260826,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Lucas Hatton",
+        "country": "USA",
+        "power": 3739.2,
+        "percent": 48.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "power": 1804.8,
+        "percent": 23.3
+      },
+      {
+        "rank": "3",
+        "person_name": "Austin Hamm",
+        "country": "USA",
+        "power": 878.2,
+        "percent": 11.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Justin Legere",
+        "country": "USA",
+        "power": 627.8,
+        "percent": 8.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "power": 711.7,
+        "percent": 9.2
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Lucas Hatton",
+        "country": "USA",
+        "score": 103
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "score": 98.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Austin Hamm",
+        "country": "USA",
+        "score": 85.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Justin Legere",
+        "country": "USA",
+        "score": 80
+      },
+      {
+        "rank": "5",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "score": 79
+      },
+      {
+        "rank": "6",
+        "person_name": "Roy Orrantia",
+        "country": "USA",
+        "score": 75.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Dan McGuire",
+        "country": "USA",
+        "score": 65.5
+      },
+      {
+        "rank": "8",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 55
+      },
+      {
+        "rank": "9",
+        "person_name": "Ajuna Rwakatare",
+        "country": "USA",
+        "score": 53.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Tyler Thompson",
+        "country": "USA",
+        "score": 49
+      },
+      {
+        "rank": "11",
+        "person_name": "Tyler Collins",
+        "country": "USA",
+        "score": 44.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Josh Hatfield",
+        "country": "USA",
+        "score": 40.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Shawn Schellenger",
+        "country": "USA",
+        "score": 40.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Tyler Gustafson",
+        "country": "USA",
+        "score": 36
+      },
+      {
+        "rank": "15",
+        "person_name": "Sturgeon Anderson",
+        "country": "USA",
+        "score": 33
+      },
+      {
+        "rank": "16",
+        "person_name": "Dillon Gartner",
+        "country": "USA",
+        "score": 32
+      },
+      {
+        "rank": "17",
+        "person_name": "Brett Thompson",
+        "country": "USA",
+        "score": 22.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Alexander Kopp",
+        "country": "USA",
+        "score": 21.5
+      }
+    ],
+    "difficulty_score": 157.4,
     "competition_rank": 67
   },
   {
@@ -8312,7 +8312,7 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 7601.97460542483,
+    "raw_difficulty": 7549.522296452893,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -8326,28 +8326,28 @@
         "person_name": "Evan Singleton",
         "country": "USA",
         "power": 3566.0,
-        "percent": 46.9
+        "percent": 47.2
       },
       {
         "rank": "3",
         "person_name": "Roy Orrantia",
         "country": "USA",
         "power": 1179.2,
-        "percent": 15.5
+        "percent": 15.6
       },
       {
         "rank": "4",
         "person_name": "Tim Buck",
         "country": "USA",
-        "power": 1156.6,
-        "percent": 15.2
+        "power": 1104.1,
+        "percent": 14.6
       },
       {
         "rank": "5",
         "person_name": "Beau Bathery",
         "country": "USA",
         "power": 700.3,
-        "percent": 9.2
+        "percent": 9.3
       }
     ],
     "results": [
@@ -8424,138 +8424,8 @@
         "score": 6.0
       }
     ],
-    "difficulty_score": 152.5,
+    "difficulty_score": 150.9,
     "competition_rank": 69
-  },
-  {
-    "contest_id": 1634,
-    "contest_name": "2025 North America's Strongest Man",
-    "details": "Victoriaville, Canada, 2025-07-26 to 2025-07-27",
-    "tier": "TIER_3",
-    "tier_multiplier": 2.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 7523.065238152275,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Bryce Johnson",
-        "country": "USA",
-        "power": 2946.5,
-        "percent": 39.2
-      },
-      {
-        "rank": "2",
-        "person_name": "Wesley Derwinsky",
-        "country": "CAN",
-        "power": 966.5,
-        "percent": 12.8
-      },
-      {
-        "rank": "3",
-        "person_name": "Nick Wortham",
-        "country": "USA",
-        "power": 1272.7,
-        "percent": 16.9
-      },
-      {
-        "rank": "4",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 15.7
-      },
-      {
-        "rank": "5",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 15.4
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Bryce Johnson",
-        "country": "USA",
-        "score": 81.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Wesley Derwinsky",
-        "country": "CAN",
-        "score": 74.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Nick Wortham",
-        "country": "USA",
-        "score": 71.5
-      },
-      {
-        "rank": "4",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 70
-      },
-      {
-        "rank": "5",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 67.5
-      },
-      {
-        "rank": "6",
-        "person_name": "CJ Allen",
-        "country": "USA",
-        "score": 58.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Colten Sloan",
-        "country": "CAN",
-        "score": 58
-      },
-      {
-        "rank": "8",
-        "person_name": "Gabriel Rhéaume",
-        "country": "CAN",
-        "score": 53.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Dan McGuire",
-        "country": "USA",
-        "score": 47
-      },
-      {
-        "rank": "10",
-        "person_name": "Kevin Faires",
-        "country": "USA",
-        "score": 39.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "score": 39.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Frédérick Rhéaume",
-        "country": "CAN",
-        "score": 31.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Maxime Boudreault",
-        "country": "CAN",
-        "score": 30.5
-      }
-    ],
-    "difficulty_score": 150.1,
-    "competition_rank": 70
   },
   {
     "contest_id": 1457,
@@ -8679,7 +8549,7 @@
       }
     ],
     "difficulty_score": 147.9,
-    "competition_rank": 71
+    "competition_rank": 70
   },
   {
     "contest_id": 2561,
@@ -8797,6 +8667,136 @@
       }
     ],
     "difficulty_score": 147.6,
+    "competition_rank": 71
+  },
+  {
+    "contest_id": 1634,
+    "contest_name": "2025 North America's Strongest Man",
+    "details": "Victoriaville, Canada, 2025-07-26 to 2025-07-27",
+    "tier": "TIER_3",
+    "tier_multiplier": 2.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 7415.963762060646,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "power": 2924.0,
+        "percent": 39.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Wesley Derwinsky",
+        "country": "CAN",
+        "power": 966.5,
+        "percent": 13.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Nick Wortham",
+        "country": "USA",
+        "power": 1254.7,
+        "percent": 16.9
+      },
+      {
+        "rank": "4",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 15.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 14.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "score": 81.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Wesley Derwinsky",
+        "country": "CAN",
+        "score": 74.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Nick Wortham",
+        "country": "USA",
+        "score": 71.5
+      },
+      {
+        "rank": "4",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 70
+      },
+      {
+        "rank": "5",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 67.5
+      },
+      {
+        "rank": "6",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 58.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Colten Sloan",
+        "country": "CAN",
+        "score": 58
+      },
+      {
+        "rank": "8",
+        "person_name": "Gabriel Rhéaume",
+        "country": "CAN",
+        "score": 53.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Dan McGuire",
+        "country": "USA",
+        "score": 47
+      },
+      {
+        "rank": "10",
+        "person_name": "Kevin Faires",
+        "country": "USA",
+        "score": 39.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "score": 39.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Frédérick Rhéaume",
+        "country": "CAN",
+        "score": 31.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Maxime Boudreault",
+        "country": "CAN",
+        "score": 30.5
+      }
+    ],
+    "difficulty_score": 147.0,
     "competition_rank": 72
   },
   {
@@ -9050,7 +9050,7 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 7291.63021628804,
+    "raw_difficulty": 7277.478964099723,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -9078,14 +9078,14 @@
         "person_name": "Ondřej Fojtů",
         "country": "CZE",
         "power": 4878.8,
-        "percent": 66.9
+        "percent": 67.0
       },
       {
         "rank": "5",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 16.2
+        "power": 1166.6,
+        "percent": 16.0
       }
     ],
     "results": [
@@ -9150,7 +9150,7 @@
         "score": 16
       }
     ],
-    "difficulty_score": 143.3,
+    "difficulty_score": 142.9,
     "competition_rank": 75
   },
   {
@@ -10348,7 +10348,7 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 6735.68312509675,
+    "raw_difficulty": 6721.531872908433,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -10362,7 +10362,7 @@
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 55.5
+        "percent": 55.6
       },
       {
         "rank": "3",
@@ -10382,8 +10382,8 @@
         "rank": "5",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 17.5
+        "power": 1166.6,
+        "percent": 17.4
       }
     ],
     "results": [
@@ -10448,7 +10448,7 @@
         "score": 33.66
       }
     ],
-    "difficulty_score": 127.2,
+    "difficulty_score": 126.8,
     "competition_rank": 86
   },
   {
@@ -10702,42 +10702,42 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 14,
-    "raw_difficulty": 6648.995075737668,
+    "raw_difficulty": 6631.031522686381,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Tristain Hoath",
         "country": "CAN",
         "power": 1379.6,
-        "percent": 20.7
+        "percent": 20.8
       },
       {
         "rank": "2",
         "person_name": "Nick Wortham",
         "country": "USA",
-        "power": 1272.7,
-        "percent": 19.1
+        "power": 1254.7,
+        "percent": 18.9
       },
       {
         "rank": "3",
         "person_name": "Wesley Derwinsky",
         "country": "CAN",
         "power": 966.5,
-        "percent": 14.5
+        "percent": 14.6
       },
       {
         "rank": "4",
         "person_name": "Kevin Hazeleger",
         "country": "NED",
         "power": 1379.1,
-        "percent": 20.7
+        "percent": 20.8
       },
       {
         "rank": "5",
         "person_name": "Patrick Eibel",
         "country": "GER",
         "power": 1651.2,
-        "percent": 24.8
+        "percent": 24.9
       }
     ],
     "results": [
@@ -10826,7 +10826,7 @@
         "score": 0
       }
     ],
-    "difficulty_score": 124.8,
+    "difficulty_score": 124.3,
     "competition_rank": 89
   },
   {
@@ -11228,7 +11228,7 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 6412.067459728903,
+    "raw_difficulty": 6407.554561978174,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -11242,7 +11242,7 @@
         "person_name": "Hafthór Júlíus Björnsson",
         "country": "ISL",
         "power": 3515.1,
-        "percent": 54.8
+        "percent": 54.9
       },
       {
         "rank": "3",
@@ -11255,8 +11255,8 @@
         "rank": "4",
         "person_name": "Seth Soukup",
         "country": "USA",
-        "power": 737.9,
-        "percent": 11.5
+        "power": 733.4,
+        "percent": 11.4
       },
       {
         "rank": "5",
@@ -11340,7 +11340,7 @@
         "score": 8
       }
     ],
-    "difficulty_score": 118.1,
+    "difficulty_score": 118.0,
     "competition_rank": 93
   },
   {
@@ -11352,21 +11352,21 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 6380.292747750803,
+    "raw_difficulty": 6327.840438778866,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Lucas Hatton",
         "country": "USA",
         "power": 3739.2,
-        "percent": 58.6
+        "percent": 59.1
       },
       {
         "rank": "2",
         "person_name": "Tim Buck",
         "country": "USA",
-        "power": 1156.6,
-        "percent": 18.1
+        "power": 1104.1,
+        "percent": 17.4
       },
       {
         "rank": "3",
@@ -11380,14 +11380,14 @@
         "person_name": "Andrew Burton",
         "country": "USA",
         "power": 974.7,
-        "percent": 15.3
+        "percent": 15.4
       },
       {
         "rank": "5",
         "person_name": "Josh Hatfield",
         "country": "USA",
         "power": 238.0,
-        "percent": 3.7
+        "percent": 3.8
       }
     ],
     "results": [
@@ -11452,120 +11452,8 @@
         "score": 19
       }
     ],
-    "difficulty_score": 117.3,
+    "difficulty_score": 115.8,
     "competition_rank": 94
-  },
-  {
-    "contest_id": 1709,
-    "contest_name": "2025 Official Strongman Games",
-    "details": "Arlington, Texas, 2025-11-21 to 2025-11-23",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 6316.892649360189,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Josh Patacca",
-        "country": "AUS",
-        "power": 712.7,
-        "percent": 11.3
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 18.7
-      },
-      {
-        "rank": "3",
-        "person_name": "Matyáš Funiok",
-        "country": "CZE",
-        "power": 2413.5,
-        "percent": 38.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "power": 845.7,
-        "percent": 13.4
-      },
-      {
-        "rank": "5",
-        "person_name": "Oskar Ziółkowski",
-        "country": "POL",
-        "power": 1164.2,
-        "percent": 18.4
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Josh Patacca",
-        "country": "AUS",
-        "score": 52
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 39.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Matyáš Funiok",
-        "country": "CZE",
-        "score": 39
-      },
-      {
-        "rank": "4",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "score": 39
-      },
-      {
-        "rank": "5",
-        "person_name": "Oskar Ziółkowski",
-        "country": "POL",
-        "score": 30.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Ryan Rullis",
-        "country": "AUS",
-        "score": 28
-      },
-      {
-        "rank": "7",
-        "person_name": "Austin Hamm",
-        "country": "USA",
-        "score": 27
-      },
-      {
-        "rank": "7",
-        "person_name": "Gabriel Rhéaume",
-        "country": "CAN",
-        "score": 27
-      },
-      {
-        "rank": "9",
-        "person_name": "Jamie Butler",
-        "country": "GBR",
-        "score": 24
-      },
-      {
-        "rank": "10",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "score": 23
-      }
-    ],
-    "difficulty_score": 115.5,
-    "competition_rank": 95
   },
   {
     "contest_id": 1382,
@@ -11677,7 +11565,7 @@
       }
     ],
     "difficulty_score": 115.2,
-    "competition_rank": 96
+    "competition_rank": 95
   },
   {
     "contest_id": 2853,
@@ -11765,6 +11653,118 @@
       }
     ],
     "difficulty_score": 114.5,
+    "competition_rank": 96
+  },
+  {
+    "contest_id": 1709,
+    "contest_name": "2025 Official Strongman Games",
+    "details": "Arlington, Texas, 2025-11-21 to 2025-11-23",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 6267.843767698215,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Josh Patacca",
+        "country": "AUS",
+        "power": 683.2,
+        "percent": 10.9
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 18.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "power": 2413.5,
+        "percent": 38.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "power": 840.3,
+        "percent": 13.4
+      },
+      {
+        "rank": "5",
+        "person_name": "Oskar Ziółkowski",
+        "country": "POL",
+        "power": 1164.2,
+        "percent": 18.6
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Josh Patacca",
+        "country": "AUS",
+        "score": 52
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 39.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "score": 39
+      },
+      {
+        "rank": "4",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "score": 39
+      },
+      {
+        "rank": "5",
+        "person_name": "Oskar Ziółkowski",
+        "country": "POL",
+        "score": 30.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Rullis",
+        "country": "AUS",
+        "score": 28
+      },
+      {
+        "rank": "7",
+        "person_name": "Austin Hamm",
+        "country": "USA",
+        "score": 27
+      },
+      {
+        "rank": "7",
+        "person_name": "Gabriel Rhéaume",
+        "country": "CAN",
+        "score": 27
+      },
+      {
+        "rank": "9",
+        "person_name": "Jamie Butler",
+        "country": "GBR",
+        "score": 24
+      },
+      {
+        "rank": "10",
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "score": 23
+      }
+    ],
+    "difficulty_score": 114.2,
     "competition_rank": 97
   },
   {
@@ -11878,154 +11878,6 @@
     ],
     "difficulty_score": 113.8,
     "competition_rank": 98
-  },
-  {
-    "contest_id": 1394,
-    "contest_name": "2023 Shaw Classic Open (Men)",
-    "details": "Loveland, Colorado, 2023-08-19 to 2023-08-20",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 16,
-    "raw_difficulty": 6171.418346173239,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Austin Andrade",
-        "country": "USA",
-        "power": 3597.1,
-        "percent": 58.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Wesley Derwinsky",
-        "country": "CAN",
-        "power": 966.5,
-        "percent": 15.7
-      },
-      {
-        "rank": "3",
-        "person_name": "Joey Lavallée",
-        "country": "CAN",
-        "power": 226.7,
-        "percent": 3.7
-      },
-      {
-        "rank": "4",
-        "person_name": "Brett Thompson",
-        "country": "USA",
-        "power": 224.6,
-        "percent": 3.6
-      },
-      {
-        "rank": "5",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 18.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Austin Andrade",
-        "country": "USA",
-        "score": 65
-      },
-      {
-        "rank": "2",
-        "person_name": "Wesley Derwinsky",
-        "country": "CAN",
-        "score": 59
-      },
-      {
-        "rank": "3",
-        "person_name": "Joey Lavallée",
-        "country": "CAN",
-        "score": 58.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Brett Thompson",
-        "country": "USA",
-        "score": 57.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 54.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Nathan Goltry",
-        "country": "USA",
-        "score": 51.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "score": 48
-      },
-      {
-        "rank": "8",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 44
-      },
-      {
-        "rank": "9",
-        "person_name": "Bryce Johnson",
-        "country": "USA",
-        "score": 42
-      },
-      {
-        "rank": "10",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "score": 41.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Josh Gregory",
-        "country": "USA",
-        "score": 32.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "score": 31.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Alexander Kopp",
-        "country": "USA",
-        "score": 28
-      },
-      {
-        "rank": "13",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "score": 28
-      },
-      {
-        "rank": "15",
-        "person_name": "Andrew Montoya",
-        "country": "USA",
-        "score": 27
-      },
-      {
-        "rank": "16",
-        "person_name": "Donald Treglia",
-        "country": "USA",
-        "score": 10.5
-      }
-    ],
-    "difficulty_score": 111.6,
-    "competition_rank": 99
   },
   {
     "contest_id": 1150,
@@ -12149,7 +12001,7 @@
       }
     ],
     "difficulty_score": 110.8,
-    "competition_rank": 100
+    "competition_rank": 99
   },
   {
     "contest_id": 2456,
@@ -12249,6 +12101,154 @@
       }
     ],
     "difficulty_score": 110.6,
+    "competition_rank": 100
+  },
+  {
+    "contest_id": 1394,
+    "contest_name": "2023 Shaw Classic Open (Men)",
+    "details": "Loveland, Colorado, 2023-08-19 to 2023-08-20",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 16,
+    "raw_difficulty": 6118.966037201301,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Austin Andrade",
+        "country": "USA",
+        "power": 3597.1,
+        "percent": 58.8
+      },
+      {
+        "rank": "2",
+        "person_name": "Wesley Derwinsky",
+        "country": "CAN",
+        "power": 966.5,
+        "percent": 15.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Joey Lavallée",
+        "country": "CAN",
+        "power": 226.7,
+        "percent": 3.7
+      },
+      {
+        "rank": "4",
+        "person_name": "Brett Thompson",
+        "country": "USA",
+        "power": 224.6,
+        "percent": 3.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 18.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Austin Andrade",
+        "country": "USA",
+        "score": 65
+      },
+      {
+        "rank": "2",
+        "person_name": "Wesley Derwinsky",
+        "country": "CAN",
+        "score": 59
+      },
+      {
+        "rank": "3",
+        "person_name": "Joey Lavallée",
+        "country": "CAN",
+        "score": 58.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Brett Thompson",
+        "country": "USA",
+        "score": 57.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 54.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Nathan Goltry",
+        "country": "USA",
+        "score": 51.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "score": 48
+      },
+      {
+        "rank": "8",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 44
+      },
+      {
+        "rank": "9",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "score": 42
+      },
+      {
+        "rank": "10",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "score": 41.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Josh Gregory",
+        "country": "USA",
+        "score": 32.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "score": 31.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Alexander Kopp",
+        "country": "USA",
+        "score": 28
+      },
+      {
+        "rank": "13",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "score": 28
+      },
+      {
+        "rank": "15",
+        "person_name": "Andrew Montoya",
+        "country": "USA",
+        "score": 27
+      },
+      {
+        "rank": "16",
+        "person_name": "Donald Treglia",
+        "country": "USA",
+        "score": 10.5
+      }
+    ],
+    "difficulty_score": 110.1,
     "competition_rank": 101
   },
   {
@@ -14068,142 +14068,6 @@
     "competition_rank": 117
   },
   {
-    "contest_id": 1437,
-    "contest_name": "2023 Western Canada's Strongest Man",
-    "details": "Fort McMurray, Canada, 2023-07-01 to 2023-07-02",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 14,
-    "raw_difficulty": 5199.871742252227,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 22.7
-      },
-      {
-        "rank": "2",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "power": 1379.6,
-        "percent": 26.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Colten Sloan",
-        "country": "CAN",
-        "power": 1651.6,
-        "percent": 31.8
-      },
-      {
-        "rank": "4",
-        "person_name": "Sean Hayes",
-        "country": "CAN",
-        "power": 750.4,
-        "percent": 14.4
-      },
-      {
-        "rank": "5",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "power": 237.5,
-        "percent": 4.6
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 102
-      },
-      {
-        "rank": "2",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "score": 98.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Colten Sloan",
-        "country": "CAN",
-        "score": 94
-      },
-      {
-        "rank": "4",
-        "person_name": "Sean Hayes",
-        "country": "CAN",
-        "score": 91.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "score": 84.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Alex Crisby",
-        "country": "CAN",
-        "score": 57.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Daniel Cadger",
-        "country": "CAN",
-        "score": 51
-      },
-      {
-        "rank": "8",
-        "person_name": "Ryan Vance",
-        "country": "CAN",
-        "score": 48.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Leif Palsen",
-        "country": "CAN",
-        "score": 47
-      },
-      {
-        "rank": "10",
-        "person_name": "Kalem Nygren",
-        "country": "CAN",
-        "score": 42
-      },
-      {
-        "rank": "11",
-        "person_name": "Brent Lazanik",
-        "country": "CAN",
-        "score": 21
-      },
-      {
-        "rank": "12",
-        "person_name": "Garry MacDonald",
-        "country": "CAN",
-        "score": 18.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Doug Jones",
-        "country": "CAN",
-        "score": 15.5
-      },
-      {
-        "rank": "14",
-        "person_name": "Tomas Dobson",
-        "country": "CAN",
-        "score": 6.5
-      }
-    ],
-    "difficulty_score": 86.3,
-    "competition_rank": 118
-  },
-  {
     "contest_id": 2020,
     "contest_name": "2025 Central European Strongman Cup",
     "details": "Białystok, Poland, 2025-09-14",
@@ -14301,6 +14165,142 @@
       }
     ],
     "difficulty_score": 86.0,
+    "competition_rank": 118
+  },
+  {
+    "contest_id": 1437,
+    "contest_name": "2023 Western Canada's Strongest Man",
+    "details": "Fort McMurray, Canada, 2023-07-01 to 2023-07-02",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 14,
+    "raw_difficulty": 5185.720490063911,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 22.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "power": 1379.6,
+        "percent": 26.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Colten Sloan",
+        "country": "CAN",
+        "power": 1651.6,
+        "percent": 31.8
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Hayes",
+        "country": "CAN",
+        "power": 750.4,
+        "percent": 14.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "power": 237.5,
+        "percent": 4.6
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 102
+      },
+      {
+        "rank": "2",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "score": 98.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Colten Sloan",
+        "country": "CAN",
+        "score": 94
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Hayes",
+        "country": "CAN",
+        "score": 91.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "score": 84.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Alex Crisby",
+        "country": "CAN",
+        "score": 57.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Daniel Cadger",
+        "country": "CAN",
+        "score": 51
+      },
+      {
+        "rank": "8",
+        "person_name": "Ryan Vance",
+        "country": "CAN",
+        "score": 48.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Leif Palsen",
+        "country": "CAN",
+        "score": 47
+      },
+      {
+        "rank": "10",
+        "person_name": "Kalem Nygren",
+        "country": "CAN",
+        "score": 42
+      },
+      {
+        "rank": "11",
+        "person_name": "Brent Lazanik",
+        "country": "CAN",
+        "score": 21
+      },
+      {
+        "rank": "12",
+        "person_name": "Garry MacDonald",
+        "country": "CAN",
+        "score": 18.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Doug Jones",
+        "country": "CAN",
+        "score": 15.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Tomas Dobson",
+        "country": "CAN",
+        "score": 6.5
+      }
+    ],
+    "difficulty_score": 85.9,
     "competition_rank": 119
   },
   {
@@ -14454,28 +14454,28 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 13,
-    "raw_difficulty": 5150.050425209181,
+    "raw_difficulty": 5135.8991730208645,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Tristain Hoath",
         "country": "CAN",
         "power": 1379.6,
-        "percent": 26.8
+        "percent": 26.9
       },
       {
         "rank": "2",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 22.9
+        "power": 1166.6,
+        "percent": 22.7
       },
       {
         "rank": "3",
         "person_name": "Gabriel Rhéaume",
         "country": "CAN",
         "power": 1072.3,
-        "percent": 20.8
+        "percent": 20.9
       },
       {
         "rank": "4",
@@ -14572,7 +14572,7 @@
         "score": 24
       }
     ],
-    "difficulty_score": 85.0,
+    "difficulty_score": 84.7,
     "competition_rank": 121
   },
   {
@@ -14690,21 +14690,21 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 5111.871664833328,
+    "raw_difficulty": 5093.9081117820415,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Aivars Šmaukstelis",
         "country": "LAT",
         "power": 961.1,
-        "percent": 18.8
+        "percent": 18.9
       },
       {
         "rank": "2",
         "person_name": "Nick Wortham",
         "country": "USA",
-        "power": 1272.7,
-        "percent": 24.9
+        "power": 1254.7,
+        "percent": 24.6
       },
       {
         "rank": "3",
@@ -14718,7 +14718,7 @@
         "person_name": "Colten Sloan",
         "country": "CAN",
         "power": 1651.6,
-        "percent": 32.3
+        "percent": 32.4
       },
       {
         "rank": "5",
@@ -14802,7 +14802,7 @@
         "score": 20
       }
     ],
-    "difficulty_score": 84.1,
+    "difficulty_score": 83.7,
     "competition_rank": 123
   },
   {
@@ -14814,7 +14814,7 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 13,
-    "raw_difficulty": 5108.685906306901,
+    "raw_difficulty": 5094.534654118585,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -14827,29 +14827,29 @@
         "rank": "2",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 23.1
+        "power": 1166.6,
+        "percent": 22.9
       },
       {
         "rank": "3",
         "person_name": "Wesley Derwinsky",
         "country": "CAN",
         "power": 966.5,
-        "percent": 18.9
+        "percent": 19.0
       },
       {
         "rank": "4",
         "person_name": "Colten Sloan",
         "country": "CAN",
         "power": 1651.6,
-        "percent": 32.3
+        "percent": 32.4
       },
       {
         "rank": "5",
         "person_name": "Tyler Sigurdson",
         "country": "CAN",
         "power": 237.5,
-        "percent": 4.6
+        "percent": 4.7
       }
     ],
     "results": [
@@ -14932,7 +14932,7 @@
         "score": 16
       }
     ],
-    "difficulty_score": 84.0,
+    "difficulty_score": 83.7,
     "competition_rank": 124
   },
   {
@@ -15178,142 +15178,6 @@
     "competition_rank": 126
   },
   {
-    "contest_id": 1638,
-    "contest_name": "2025 OSG European Championships (Men)",
-    "details": "York, England, 2025-08-02 to 2025-08-03",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 14,
-    "raw_difficulty": 5075.15990284501,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Oleh Pylypiak",
-        "country": "UKR",
-        "power": 1032.3,
-        "percent": 20.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Matyáš Funiok",
-        "country": "CZE",
-        "power": 2413.5,
-        "percent": 47.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Ryan Bennett",
-        "country": "GBR",
-        "power": 625.8,
-        "percent": 12.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Marek Czajkowski",
-        "country": "POL",
-        "power": 339.9,
-        "percent": 6.7
-      },
-      {
-        "rank": "5",
-        "person_name": "Jamie Butler",
-        "country": "GBR",
-        "power": 663.7,
-        "percent": 13.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Oleh Pylypiak",
-        "country": "UKR",
-        "score": 56
-      },
-      {
-        "rank": "2",
-        "person_name": "Matyáš Funiok",
-        "country": "CZE",
-        "score": 52.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Ryan Bennett",
-        "country": "GBR",
-        "score": 51.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Marek Czajkowski",
-        "country": "POL",
-        "score": 51
-      },
-      {
-        "rank": "5",
-        "person_name": "Jamie Butler",
-        "country": "GBR",
-        "score": 49.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "score": 42.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "score": 37.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Fredrik Johansson",
-        "country": "SWE",
-        "score": 36.5
-      },
-      {
-        "rank": "9",
-        "person_name": "William Relf",
-        "country": "GBR",
-        "score": 34
-      },
-      {
-        "rank": "10",
-        "person_name": "Peter Reinthaler",
-        "country": "AUT",
-        "score": 31.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Dawid Pakulski",
-        "country": "POL",
-        "score": 31
-      },
-      {
-        "rank": "12",
-        "person_name": "Luboš Klinecký",
-        "country": "CZE",
-        "score": 20
-      },
-      {
-        "rank": "13",
-        "person_name": "Mitch Flowers",
-        "country": "GBR",
-        "score": 18
-      },
-      {
-        "rank": "14",
-        "person_name": "Tom Place",
-        "country": "GBR",
-        "score": 11.5
-      }
-    ],
-    "difficulty_score": 83.2,
-    "competition_rank": 127
-  },
-  {
     "contest_id": 1491,
     "contest_name": "2024 Beasts of Burden",
     "details": "Molendinar, Australia, 2024-01-21",
@@ -15417,119 +15281,143 @@
       }
     ],
     "difficulty_score": 82.8,
-    "competition_rank": 128
+    "competition_rank": 127
   },
   {
-    "contest_id": 1592,
-    "contest_name": "2024 Shaw Classic Open (Men)",
-    "details": "Loveland, Colorado, 2024-08-16 to 2024-08-18",
+    "contest_id": 1638,
+    "contest_name": "2025 OSG European Championships (Men)",
+    "details": "York, England, 2025-08-02 to 2025-08-03",
     "tier": "TIER_4",
     "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
+    "recency_multiplier": 3.0,
     "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 5047.909593122239,
+    "total_competitors": 14,
+    "raw_difficulty": 5060.496700997202,
     "top_5_finishers": [
       {
         "rank": "1",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "power": 845.7,
-        "percent": 16.8
+        "person_name": "Oleh Pylypiak",
+        "country": "UKR",
+        "power": 1032.3,
+        "percent": 20.4
       },
       {
         "rank": "2",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "power": 1844.3,
-        "percent": 36.5
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "power": 2413.5,
+        "percent": 47.7
       },
       {
         "rank": "3",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 22.9
+        "person_name": "Ryan Bennett",
+        "country": "GBR",
+        "power": 611.1,
+        "percent": 12.1
       },
       {
         "rank": "4",
-        "person_name": "Joey Lavallée",
-        "country": "CAN",
-        "power": 226.7,
-        "percent": 4.5
+        "person_name": "Marek Czajkowski",
+        "country": "POL",
+        "power": 339.9,
+        "percent": 6.7
       },
       {
         "rank": "5",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "power": 974.7,
-        "percent": 19.3
+        "person_name": "Jamie Butler",
+        "country": "GBR",
+        "power": 663.7,
+        "percent": 13.1
       }
     ],
     "results": [
       {
         "rank": "1",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "score": 52.5
+        "person_name": "Oleh Pylypiak",
+        "country": "UKR",
+        "score": 56
       },
       {
         "rank": "2",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "score": 50
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "score": 52.5
       },
       {
         "rank": "3",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 47
+        "person_name": "Ryan Bennett",
+        "country": "GBR",
+        "score": 51.5
       },
       {
         "rank": "4",
-        "person_name": "Joey Lavallée",
-        "country": "CAN",
-        "score": 45
+        "person_name": "Marek Czajkowski",
+        "country": "POL",
+        "score": 51
       },
       {
         "rank": "5",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "score": 43.5
+        "person_name": "Jamie Butler",
+        "country": "GBR",
+        "score": 49.5
       },
       {
         "rank": "6",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 37.5
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "score": 42.5
       },
       {
         "rank": "7",
-        "person_name": "Alexander Kopp",
-        "country": "USA",
-        "score": 36
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "score": 37.5
       },
       {
         "rank": "8",
-        "person_name": "Nicholas Smith",
-        "country": "USA",
-        "score": 25
+        "person_name": "Fredrik Johansson",
+        "country": "SWE",
+        "score": 36.5
       },
       {
         "rank": "9",
-        "person_name": "Jon Furrh",
-        "country": "USA",
-        "score": 23
+        "person_name": "William Relf",
+        "country": "GBR",
+        "score": 34
       },
       {
         "rank": "10",
-        "person_name": "Josh Gregory",
-        "country": "USA",
-        "score": 12.5
+        "person_name": "Peter Reinthaler",
+        "country": "AUT",
+        "score": 31.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "score": 31
+      },
+      {
+        "rank": "12",
+        "person_name": "Luboš Klinecký",
+        "country": "CZE",
+        "score": 20
+      },
+      {
+        "rank": "13",
+        "person_name": "Mitch Flowers",
+        "country": "GBR",
+        "score": 18
+      },
+      {
+        "rank": "14",
+        "person_name": "Tom Place",
+        "country": "GBR",
+        "score": 11.5
       }
     ],
-    "difficulty_score": 82.5,
-    "competition_rank": 129
+    "difficulty_score": 82.8,
+    "competition_rank": 128
   },
   {
     "contest_id": 2459,
@@ -15641,7 +15529,7 @@
       }
     ],
     "difficulty_score": 82.3,
-    "competition_rank": 130
+    "competition_rank": 129
   },
   {
     "contest_id": 1532,
@@ -15759,7 +15647,7 @@
       }
     ],
     "difficulty_score": 81.8,
-    "competition_rank": 131
+    "competition_rank": 130
   },
   {
     "contest_id": 1350,
@@ -15877,125 +15765,7 @@
       }
     ],
     "difficulty_score": 81.5,
-    "competition_rank": 132
-  },
-  {
-    "contest_id": 1950,
-    "contest_name": "2024 Pasaulio Taurė",
-    "details": "Kaunas, Lithuania, 2024-05-25",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 4971.478385498493,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 23.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "power": 1025.6,
-        "percent": 20.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "power": 1044.7,
-        "percent": 21.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Robert Marian Topîrceanu",
-        "country": "ROU",
-        "power": 528.1,
-        "percent": 10.6
-      },
-      {
-        "rank": "5",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "power": 1216.5,
-        "percent": 24.5
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 65
-      },
-      {
-        "rank": "2",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "score": 60.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "score": 53.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Robert Marian Topîrceanu",
-        "country": "ROU",
-        "score": 48.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "score": 47
-      },
-      {
-        "rank": "6",
-        "person_name": "Anders Aslak",
-        "country": "DEN",
-        "score": 42
-      },
-      {
-        "rank": "7",
-        "person_name": "Cim Johansson",
-        "country": "SWE",
-        "score": 40
-      },
-      {
-        "rank": "8",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "score": 37.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Lukas Mataitis",
-        "country": "LTU",
-        "score": 30
-      },
-      {
-        "rank": "10",
-        "person_name": "Alex Lungu",
-        "country": "ROU",
-        "score": 17.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Robertas Bartkevičius",
-        "country": "LTU",
-        "score": 14.5
-      }
-    ],
-    "difficulty_score": 80.7,
-    "competition_rank": 133
+    "competition_rank": 131
   },
   {
     "contest_id": 1913,
@@ -16131,7 +15901,119 @@
       }
     ],
     "difficulty_score": 80.5,
-    "competition_rank": 134
+    "competition_rank": 132
+  },
+  {
+    "contest_id": 1592,
+    "contest_name": "2024 Shaw Classic Open (Men)",
+    "details": "Loveland, Colorado, 2024-08-16 to 2024-08-18",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 4950.574754331723,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "power": 840.3,
+        "percent": 17.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "power": 1804.8,
+        "percent": 36.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 22.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Joey Lavallée",
+        "country": "CAN",
+        "power": 226.7,
+        "percent": 4.6
+      },
+      {
+        "rank": "5",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "power": 974.7,
+        "percent": 19.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "score": 52.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "score": 50
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 47
+      },
+      {
+        "rank": "4",
+        "person_name": "Joey Lavallée",
+        "country": "CAN",
+        "score": 45
+      },
+      {
+        "rank": "5",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "score": 43.5
+      },
+      {
+        "rank": "6",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 37.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Alexander Kopp",
+        "country": "USA",
+        "score": 36
+      },
+      {
+        "rank": "8",
+        "person_name": "Nicholas Smith",
+        "country": "USA",
+        "score": 25
+      },
+      {
+        "rank": "9",
+        "person_name": "Jon Furrh",
+        "country": "USA",
+        "score": 23
+      },
+      {
+        "rank": "10",
+        "person_name": "Josh Gregory",
+        "country": "USA",
+        "score": 12.5
+      }
+    ],
+    "difficulty_score": 80.2,
+    "competition_rank": 133
   },
   {
     "contest_id": 1448,
@@ -16255,7 +16137,7 @@
       }
     ],
     "difficulty_score": 80.1,
-    "competition_rank": 135
+    "competition_rank": 134
   },
   {
     "contest_id": 1517,
@@ -16379,7 +16261,7 @@
       }
     ],
     "difficulty_score": 79.9,
-    "competition_rank": 136
+    "competition_rank": 135
   },
   {
     "contest_id": 1423,
@@ -16527,7 +16409,7 @@
       }
     ],
     "difficulty_score": 79.7,
-    "competition_rank": 137
+    "competition_rank": 136
   },
   {
     "contest_id": 1640,
@@ -16642,6 +16524,124 @@
         "person_name": "Ayyub Mohammad",
         "country": "GER",
         "score": 18
+      }
+    ],
+    "difficulty_score": 79.4,
+    "competition_rank": 137
+  },
+  {
+    "contest_id": 1950,
+    "contest_name": "2024 Pasaulio Taurė",
+    "details": "Kaunas, Lithuania, 2024-05-25",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 4919.026076526555,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 22.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "power": 1025.6,
+        "percent": 20.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "power": 1044.7,
+        "percent": 21.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Robert Marian Topîrceanu",
+        "country": "ROU",
+        "power": 528.1,
+        "percent": 10.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "power": 1216.5,
+        "percent": 24.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 65
+      },
+      {
+        "rank": "2",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "score": 60.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "score": 53.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Robert Marian Topîrceanu",
+        "country": "ROU",
+        "score": 48.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "score": 47
+      },
+      {
+        "rank": "6",
+        "person_name": "Anders Aslak",
+        "country": "DEN",
+        "score": 42
+      },
+      {
+        "rank": "7",
+        "person_name": "Cim Johansson",
+        "country": "SWE",
+        "score": 40
+      },
+      {
+        "rank": "8",
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "score": 37.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Lukas Mataitis",
+        "country": "LTU",
+        "score": 30
+      },
+      {
+        "rank": "10",
+        "person_name": "Alex Lungu",
+        "country": "ROU",
+        "score": 17.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Robertas Bartkevičius",
+        "country": "LTU",
+        "score": 14.5
       }
     ],
     "difficulty_score": 79.4,
@@ -17122,41 +17122,41 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 39,
-    "raw_difficulty": 4871.349175768382,
+    "raw_difficulty": 4843.49889921287,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "B.J. Stone",
         "country": "AUS",
         "power": 1040.3,
-        "percent": 21.4
+        "percent": 21.5
       },
       {
         "rank": "2",
         "person_name": "Josh Spurgeon",
         "country": "USA",
-        "power": 845.7,
-        "percent": 17.4
+        "power": 840.3,
+        "percent": 17.3
       },
       {
         "rank": "3",
         "person_name": "Andrew Burton",
         "country": "USA",
         "power": 974.7,
-        "percent": 20.0
+        "percent": 20.1
       },
       {
         "rank": "4",
         "person_name": "Nick Wortham",
         "country": "USA",
-        "power": 1272.7,
-        "percent": 26.1
+        "power": 1254.7,
+        "percent": 25.9
       },
       {
         "rank": "5",
         "person_name": "Seth Soukup",
         "country": "USA",
-        "power": 737.9,
+        "power": 733.4,
         "percent": 15.1
       }
     ],
@@ -17396,7 +17396,7 @@
         "score": 4.5
       }
     ],
-    "difficulty_score": 78.2,
+    "difficulty_score": 77.6,
     "competition_rank": 143
   },
   {
@@ -17730,118 +17730,6 @@
     "competition_rank": 146
   },
   {
-    "contest_id": 1524,
-    "contest_name": "2024 Arnold Amateur Strongman World Championships",
-    "details": "Columbus, Ohio, 2024-03-02 to 2024-03-03",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 4721.243629899907,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "power": 1844.3,
-        "percent": 39.1
-      },
-      {
-        "rank": "2",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "power": 974.7,
-        "percent": 20.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "power": 845.7,
-        "percent": 17.9
-      },
-      {
-        "rank": "4",
-        "person_name": "Joe Mass",
-        "country": "USA",
-        "power": 59.4,
-        "percent": 1.3
-      },
-      {
-        "rank": "5",
-        "person_name": "Brian Kichton",
-        "country": "USA",
-        "power": 997.1,
-        "percent": 21.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Nick Guardione",
-        "country": "USA",
-        "score": 37.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "score": 32.14
-      },
-      {
-        "rank": "3",
-        "person_name": "Josh Spurgeon",
-        "country": "USA",
-        "score": 31.76
-      },
-      {
-        "rank": "4",
-        "person_name": "Joe Mass",
-        "country": "USA",
-        "score": 31.69
-      },
-      {
-        "rank": "5",
-        "person_name": "Brian Kichton",
-        "country": "USA",
-        "score": 29.94
-      },
-      {
-        "rank": "6",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "score": 29.3
-      },
-      {
-        "rank": "7",
-        "person_name": "Nathan Warfel",
-        "country": "USA",
-        "score": 24.51
-      },
-      {
-        "rank": "8",
-        "person_name": "Matyáš Funiok",
-        "country": "CZE",
-        "score": 22.61
-      },
-      {
-        "rank": "9",
-        "person_name": "Shawn Schellenger",
-        "country": "USA",
-        "score": 20.46
-      },
-      {
-        "rank": "10",
-        "person_name": "Denis Berezhnyk",
-        "country": "UKR",
-        "score": 19.41
-      }
-    ],
-    "difficulty_score": 74.6,
-    "competition_rank": 147
-  },
-  {
     "contest_id": 1429,
     "contest_name": "2023 UK's Strongest Man",
     "details": "Nottingham, England, 2023-05-27 to 2023-05-29",
@@ -17939,7 +17827,7 @@
       }
     ],
     "difficulty_score": 74.2,
-    "competition_rank": 148
+    "competition_rank": 147
   },
   {
     "contest_id": 1564,
@@ -18051,7 +17939,7 @@
       }
     ],
     "difficulty_score": 74.2,
-    "competition_rank": 149
+    "competition_rank": 148
   },
   {
     "contest_id": 2602,
@@ -18145,7 +18033,7 @@
       }
     ],
     "difficulty_score": 74.1,
-    "competition_rank": 150
+    "competition_rank": 149
   },
   {
     "contest_id": 2351,
@@ -18269,6 +18157,118 @@
       }
     ],
     "difficulty_score": 73.9,
+    "competition_rank": 150
+  },
+  {
+    "contest_id": 1524,
+    "contest_name": "2024 Arnold Amateur Strongman World Championships",
+    "details": "Columbus, Ohio, 2024-03-02 to 2024-03-03",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 4676.361100081327,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "power": 1804.8,
+        "percent": 38.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "power": 974.7,
+        "percent": 20.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "power": 840.3,
+        "percent": 18.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Joe Mass",
+        "country": "USA",
+        "power": 59.4,
+        "percent": 1.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Brian Kichton",
+        "country": "USA",
+        "power": 997.1,
+        "percent": 21.3
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Guardione",
+        "country": "USA",
+        "score": 37.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "score": 32.14
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Spurgeon",
+        "country": "USA",
+        "score": 31.76
+      },
+      {
+        "rank": "4",
+        "person_name": "Joe Mass",
+        "country": "USA",
+        "score": 31.69
+      },
+      {
+        "rank": "5",
+        "person_name": "Brian Kichton",
+        "country": "USA",
+        "score": 29.94
+      },
+      {
+        "rank": "6",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "score": 29.3
+      },
+      {
+        "rank": "7",
+        "person_name": "Nathan Warfel",
+        "country": "USA",
+        "score": 24.51
+      },
+      {
+        "rank": "8",
+        "person_name": "Matyáš Funiok",
+        "country": "CZE",
+        "score": 22.61
+      },
+      {
+        "rank": "9",
+        "person_name": "Shawn Schellenger",
+        "country": "USA",
+        "score": 20.46
+      },
+      {
+        "rank": "10",
+        "person_name": "Denis Berezhnyk",
+        "country": "UKR",
+        "score": 19.41
+      }
+    ],
+    "difficulty_score": 73.6,
     "competition_rank": 151
   },
   {
@@ -18490,6 +18490,100 @@
     "competition_rank": 153
   },
   {
+    "contest_id": 2590,
+    "contest_name": "2025 Lietuvos galiūnų čempionato",
+    "details": "Mažeikiai, Lithuania, 2025-05-31",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 7,
+    "raw_difficulty": 4555.121427123677,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "power": 1044.7,
+        "percent": 22.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "power": 1216.5,
+        "percent": 26.7
+      },
+      {
+        "rank": "3",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "power": 1025.6,
+        "percent": 22.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Saulius Skikas",
+        "country": "LTU",
+        "power": 551.6,
+        "percent": 12.1
+      },
+      {
+        "rank": "5",
+        "person_name": "Vytenis Pauža",
+        "country": "LTU",
+        "power": 716.7,
+        "percent": 15.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Audrius Jokūbaitis",
+        "country": "LTU",
+        "score": 40.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tomas Šliupas",
+        "country": "LTU",
+        "score": 38
+      },
+      {
+        "rank": "3",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "score": 36
+      },
+      {
+        "rank": "4",
+        "person_name": "Saulius Skikas",
+        "country": "LTU",
+        "score": 24
+      },
+      {
+        "rank": "5",
+        "person_name": "Vytenis Pauža",
+        "country": "LTU",
+        "score": 23.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Robertas Bartkevičius",
+        "country": "LTU",
+        "score": 19
+      },
+      {
+        "rank": "7",
+        "person_name": "Donatas Maskolaitis",
+        "country": "LTU",
+        "score": 14
+      }
+    ],
+    "difficulty_score": 70.7,
+    "competition_rank": 154
+  },
+  {
     "contest_id": 1573,
     "contest_name": "2024 Western Canada's Strongest Man",
     "details": "Duncan, Canada, 2024-07-01",
@@ -18498,7 +18592,7 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 17,
-    "raw_difficulty": 4558.511193624945,
+    "raw_difficulty": 4544.359941436629,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -18511,22 +18605,22 @@
         "rank": "2",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 25.9
+        "power": 1166.6,
+        "percent": 25.7
       },
       {
         "rank": "3",
         "person_name": "Colten Sloan",
         "country": "CAN",
         "power": 1651.6,
-        "percent": 36.2
+        "percent": 36.3
       },
       {
         "rank": "4",
         "person_name": "Larson Hehr",
         "country": "CAN",
         "power": 762.5,
-        "percent": 16.7
+        "percent": 16.8
       },
       {
         "rank": "5",
@@ -18640,101 +18734,7 @@
         "score": 9
       }
     ],
-    "difficulty_score": 70.8,
-    "competition_rank": 154
-  },
-  {
-    "contest_id": 2590,
-    "contest_name": "2025 Lietuvos galiūnų čempionato",
-    "details": "Mažeikiai, Lithuania, 2025-05-31",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 7,
-    "raw_difficulty": 4555.121427123677,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "power": 1044.7,
-        "percent": 22.9
-      },
-      {
-        "rank": "2",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "power": 1216.5,
-        "percent": 26.7
-      },
-      {
-        "rank": "3",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "power": 1025.6,
-        "percent": 22.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Saulius Skikas",
-        "country": "LTU",
-        "power": 551.6,
-        "percent": 12.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Vytenis Pauža",
-        "country": "LTU",
-        "power": 716.7,
-        "percent": 15.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Audrius Jokūbaitis",
-        "country": "LTU",
-        "score": 40.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Tomas Šliupas",
-        "country": "LTU",
-        "score": 38
-      },
-      {
-        "rank": "3",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "score": 36
-      },
-      {
-        "rank": "4",
-        "person_name": "Saulius Skikas",
-        "country": "LTU",
-        "score": 24
-      },
-      {
-        "rank": "5",
-        "person_name": "Vytenis Pauža",
-        "country": "LTU",
-        "score": 23.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Robertas Bartkevičius",
-        "country": "LTU",
-        "score": 19
-      },
-      {
-        "rank": "7",
-        "person_name": "Donatas Maskolaitis",
-        "country": "LTU",
-        "score": 14
-      }
-    ],
-    "difficulty_score": 70.7,
+    "difficulty_score": 70.5,
     "competition_rank": 155
   },
   {
@@ -19734,124 +19734,6 @@
     "competition_rank": 164
   },
   {
-    "contest_id": 2187,
-    "contest_name": "2022 Magnús Classic Gimli",
-    "details": "Gimli, Canada, 2022-07-30",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 0.25,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 4419.37967590793,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 26.7
-      },
-      {
-        "rank": "2",
-        "person_name": "Colten Sloan",
-        "country": "CAN",
-        "power": 1651.6,
-        "percent": 37.4
-      },
-      {
-        "rank": "3",
-        "person_name": "Vilius Jokužys",
-        "country": "LTU",
-        "power": 1294.3,
-        "percent": 29.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Theodór Már Gudmundsson",
-        "country": "ISL",
-        "power": 55.2,
-        "percent": 1.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "power": 237.5,
-        "percent": 5.4
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 62.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Colten Sloan",
-        "country": "CAN",
-        "score": 49
-      },
-      {
-        "rank": "3",
-        "person_name": "Vilius Jokužys",
-        "country": "LTU",
-        "score": 48
-      },
-      {
-        "rank": "4",
-        "person_name": "Theodór Már Gudmundsson",
-        "country": "ISL",
-        "score": 42
-      },
-      {
-        "rank": "5",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "score": 40.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Frank Quartucci",
-        "country": "USA",
-        "score": 37
-      },
-      {
-        "rank": "7",
-        "person_name": "Eric Zurloff",
-        "country": "CAN",
-        "score": 36
-      },
-      {
-        "rank": "8",
-        "person_name": "Christopher Blakley",
-        "country": "CAN",
-        "score": 24
-      },
-      {
-        "rank": "9",
-        "person_name": "Josh Cloherty",
-        "country": "CAN",
-        "score": 20
-      },
-      {
-        "rank": "10",
-        "person_name": "Mathew Bouchie",
-        "country": "CAN",
-        "score": 17
-      },
-      {
-        "rank": "11",
-        "person_name": "Daniel Cadger",
-        "country": "CAN",
-        "score": 17
-      }
-    ],
-    "difficulty_score": 67.6,
-    "competition_rank": 165
-  },
-  {
     "contest_id": 2696,
     "contest_name": "2026 Western Canada's Strongest Man",
     "details": "Calgary, Canada , 2026-07-04",
@@ -19961,137 +19843,125 @@
       }
     ],
     "difficulty_score": 67.6,
-    "competition_rank": 166
+    "competition_rank": 165
   },
   {
-    "contest_id": 1602,
-    "contest_name": "2024 Kaos Strongest Man",
-    "details": "Preston, England, 2024-09-14",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
+    "contest_id": 2187,
+    "contest_name": "2022 Magnús Classic Gimli",
+    "details": "Gimli, Canada, 2022-07-30",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 0.25,
     "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 4403.095206036115,
+    "total_competitors": 11,
+    "raw_difficulty": 4405.228423719614,
     "top_5_finishers": [
       {
         "rank": "1",
-        "person_name": "Jack Osborn",
-        "country": "ENG",
-        "power": 496.0,
-        "percent": 11.3
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 26.5
       },
       {
         "rank": "2",
-        "person_name": "Ryan Bennett",
-        "country": "ENG",
-        "power": 625.8,
-        "percent": 14.2
+        "person_name": "Colten Sloan",
+        "country": "CAN",
+        "power": 1651.6,
+        "percent": 37.5
       },
       {
         "rank": "3",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "power": 957.2,
-        "percent": 21.7
+        "person_name": "Vilius Jokužys",
+        "country": "LTU",
+        "power": 1294.3,
+        "percent": 29.4
       },
       {
         "rank": "4",
-        "person_name": "Dawid Pakulski",
-        "country": "POL",
-        "power": 1783.0,
-        "percent": 40.5
+        "person_name": "Theodór Már Gudmundsson",
+        "country": "ISL",
+        "power": 55.2,
+        "percent": 1.3
       },
       {
         "rank": "5",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "power": 541.1,
-        "percent": 12.3
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "power": 237.5,
+        "percent": 5.4
       }
     ],
     "results": [
       {
         "rank": "1",
-        "person_name": "Jack Osborn",
-        "country": "ENG",
-        "score": 52.5
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 62.5
       },
       {
         "rank": "2",
-        "person_name": "Ryan Bennett",
-        "country": "ENG",
-        "score": 52
+        "person_name": "Colten Sloan",
+        "country": "CAN",
+        "score": 49
       },
       {
         "rank": "3",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "score": 46
+        "person_name": "Vilius Jokužys",
+        "country": "LTU",
+        "score": 48
       },
       {
         "rank": "4",
-        "person_name": "Dawid Pakulski",
-        "country": "POL",
-        "score": 42.5
+        "person_name": "Theodór Már Gudmundsson",
+        "country": "ISL",
+        "score": 42
       },
       {
         "rank": "5",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "score": 39.5
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "score": 40.5
       },
       {
         "rank": "6",
-        "person_name": "Ben Glasscock",
-        "country": "ENG",
-        "score": 36
+        "person_name": "Frank Quartucci",
+        "country": "USA",
+        "score": 37
       },
       {
-        "rank": "6",
-        "person_name": "Joe Oliver",
-        "country": "ENG",
+        "rank": "7",
+        "person_name": "Eric Zurloff",
+        "country": "CAN",
         "score": 36
       },
       {
         "rank": "8",
-        "person_name": "Joe Brown",
-        "country": "ENG",
-        "score": 35
+        "person_name": "Christopher Blakley",
+        "country": "CAN",
+        "score": 24
       },
       {
         "rank": "9",
-        "person_name": "Jamie Butler",
-        "country": "WAL",
-        "score": 29.5
+        "person_name": "Josh Cloherty",
+        "country": "CAN",
+        "score": 20
       },
       {
         "rank": "10",
-        "person_name": "Shane Nye",
-        "country": "ENG",
-        "score": 27.5
+        "person_name": "Mathew Bouchie",
+        "country": "CAN",
+        "score": 17
       },
       {
         "rank": "11",
-        "person_name": "Alex Feri",
-        "country": "ENG",
-        "score": 25
-      },
-      {
-        "rank": "12",
-        "person_name": "Zack Hill",
-        "country": "ENG",
-        "score": 15
-      },
-      {
-        "rank": "13",
-        "person_name": "Max Searby",
-        "country": "ENG",
-        "score": 12.5
+        "person_name": "Daniel Cadger",
+        "country": "CAN",
+        "score": 17
       }
     ],
-    "difficulty_score": 67.2,
-    "competition_rank": 167
+    "difficulty_score": 67.3,
+    "competition_rank": 166
   },
   {
     "contest_id": 1512,
@@ -20203,6 +20073,136 @@
       }
     ],
     "difficulty_score": 67.1,
+    "competition_rank": 167
+  },
+  {
+    "contest_id": 1602,
+    "contest_name": "2024 Kaos Strongest Man",
+    "details": "Preston, England, 2024-09-14",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 4388.4320041883075,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Jack Osborn",
+        "country": "ENG",
+        "power": 496.0,
+        "percent": 11.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Bennett",
+        "country": "ENG",
+        "power": 611.1,
+        "percent": 13.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "power": 957.2,
+        "percent": 21.8
+      },
+      {
+        "rank": "4",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "power": 1783.0,
+        "percent": 40.6
+      },
+      {
+        "rank": "5",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "power": 541.1,
+        "percent": 12.3
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jack Osborn",
+        "country": "ENG",
+        "score": 52.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Bennett",
+        "country": "ENG",
+        "score": 52
+      },
+      {
+        "rank": "3",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "score": 46
+      },
+      {
+        "rank": "4",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "score": 42.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "score": 39.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ben Glasscock",
+        "country": "ENG",
+        "score": 36
+      },
+      {
+        "rank": "6",
+        "person_name": "Joe Oliver",
+        "country": "ENG",
+        "score": 36
+      },
+      {
+        "rank": "8",
+        "person_name": "Joe Brown",
+        "country": "ENG",
+        "score": 35
+      },
+      {
+        "rank": "9",
+        "person_name": "Jamie Butler",
+        "country": "WAL",
+        "score": 29.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Shane Nye",
+        "country": "ENG",
+        "score": 27.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Alex Feri",
+        "country": "ENG",
+        "score": 25
+      },
+      {
+        "rank": "12",
+        "person_name": "Zack Hill",
+        "country": "ENG",
+        "score": 15
+      },
+      {
+        "rank": "13",
+        "person_name": "Max Searby",
+        "country": "ENG",
+        "score": 12.5
+      }
+    ],
+    "difficulty_score": 66.9,
     "competition_rank": 168
   },
   {
@@ -20640,14 +20640,14 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 10,
-    "raw_difficulty": 4307.593468081388,
+    "raw_difficulty": 4303.08057033066,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Ben Glasscock",
         "country": "GBR",
         "power": 1564.6,
-        "percent": 36.3
+        "percent": 36.4
       },
       {
         "rank": "2",
@@ -20667,8 +20667,8 @@
         "rank": "4",
         "person_name": "Seth Soukup",
         "country": "USA",
-        "power": 737.9,
-        "percent": 17.1
+        "power": 733.4,
+        "percent": 17.0
       },
       {
         "rank": "5",
@@ -20740,7 +20740,7 @@
         "score": 15.5
       }
     ],
-    "difficulty_score": 65.1,
+    "difficulty_score": 65.0,
     "competition_rank": 172
   },
   {
@@ -20950,6 +20950,94 @@
     "competition_rank": 174
   },
   {
+    "contest_id": 2807,
+    "contest_name": "2026 Harlem European Strongman Cup",
+    "details": "Poronin, Poland, 2026-06-28",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 6,
+    "raw_difficulty": 4266.862425930482,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "power": 717.4,
+        "percent": 16.8
+      },
+      {
+        "rank": "2",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "power": 1083.2,
+        "percent": 25.4
+      },
+      {
+        "rank": "3",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "power": 1218.2,
+        "percent": 28.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "power": 1025.6,
+        "percent": 24.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Łukasz Kracik",
+        "country": "POL",
+        "power": 222.4,
+        "percent": 5.2
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "score": 33
+      },
+      {
+        "rank": "2",
+        "person_name": "Jan Lacina",
+        "country": "CZE",
+        "score": 27
+      },
+      {
+        "rank": "3",
+        "person_name": "Péter Juhász",
+        "country": "HUN",
+        "score": 19
+      },
+      {
+        "rank": "4",
+        "person_name": "Modestas Struckus",
+        "country": "LTU",
+        "score": 18
+      },
+      {
+        "rank": "5",
+        "person_name": "Łukasz Kracik",
+        "country": "POL",
+        "score": 16
+      },
+      {
+        "rank": "6",
+        "person_name": "Mário Karička",
+        "country": "SVK",
+        "score": 10
+      }
+    ],
+    "difficulty_score": 64.1,
+    "competition_rank": 175
+  },
+  {
     "contest_id": 1594,
     "contest_name": "2024 OSG European Championships (Men)",
     "details": "York, England, 2024-08-17 to 2024-08-18",
@@ -20958,7 +21046,7 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 15,
-    "raw_difficulty": 4272.615818036594,
+    "raw_difficulty": 4257.952616188786,
     "top_5_finishers": [
       {
         "rank": "1",
@@ -20972,7 +21060,7 @@
         "person_name": "Ben Glasscock",
         "country": "GBR",
         "power": 1564.6,
-        "percent": 36.6
+        "percent": 36.7
       },
       {
         "rank": "3",
@@ -20985,15 +21073,15 @@
         "rank": "4",
         "person_name": "Ryan Bennett",
         "country": "GBR",
-        "power": 625.8,
-        "percent": 14.6
+        "power": 611.1,
+        "percent": 14.4
       },
       {
         "rank": "5",
         "person_name": "Adam Roszkowski",
         "country": "POL",
         "power": 1596.4,
-        "percent": 37.4
+        "percent": 37.5
       }
     ],
     "results": [
@@ -21088,95 +21176,7 @@
         "score": 7
       }
     ],
-    "difficulty_score": 64.3,
-    "competition_rank": 175
-  },
-  {
-    "contest_id": 2807,
-    "contest_name": "2026 Harlem European Strongman Cup",
-    "details": "Poronin, Poland, 2026-06-28",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 6,
-    "raw_difficulty": 4266.862425930482,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "power": 717.4,
-        "percent": 16.8
-      },
-      {
-        "rank": "2",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "power": 1083.2,
-        "percent": 25.4
-      },
-      {
-        "rank": "3",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "power": 1218.2,
-        "percent": 28.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "power": 1025.6,
-        "percent": 24.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Łukasz Kracik",
-        "country": "POL",
-        "power": 222.4,
-        "percent": 5.2
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Robert Cyrwus",
-        "country": "POL",
-        "score": 33
-      },
-      {
-        "rank": "2",
-        "person_name": "Jan Lacina",
-        "country": "CZE",
-        "score": 27
-      },
-      {
-        "rank": "3",
-        "person_name": "Péter Juhász",
-        "country": "HUN",
-        "score": 19
-      },
-      {
-        "rank": "4",
-        "person_name": "Modestas Struckus",
-        "country": "LTU",
-        "score": 18
-      },
-      {
-        "rank": "5",
-        "person_name": "Łukasz Kracik",
-        "country": "POL",
-        "score": 16
-      },
-      {
-        "rank": "6",
-        "person_name": "Mário Karička",
-        "country": "SVK",
-        "score": 10
-      }
-    ],
-    "difficulty_score": 64.1,
+    "difficulty_score": 63.9,
     "competition_rank": 176
   },
   {
@@ -21954,42 +21954,42 @@
     "recency_multiplier": 5.0,
     "division": "men",
     "total_competitors": 15,
-    "raw_difficulty": 4190.740215978758,
+    "raw_difficulty": 4176.588963790442,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 28.2
+        "power": 1166.6,
+        "percent": 27.9
       },
       {
         "rank": "2",
         "person_name": "Dawid Pakulski",
         "country": "POL",
         "power": 1783.0,
-        "percent": 42.5
+        "percent": 42.7
       },
       {
         "rank": "3",
         "person_name": "Evgeny Konovalov",
         "country": "RUS",
         "power": 265.4,
-        "percent": 6.3
+        "percent": 6.4
       },
       {
         "rank": "4",
         "person_name": "Dmitrii Skosyrskii",
         "country": "RUS",
         "power": 269.7,
-        "percent": 6.4
+        "percent": 6.5
       },
       {
         "rank": "5",
         "person_name": "Tiano Fa'apoi",
         "country": "NZL",
         "power": 691.9,
-        "percent": 16.5
+        "percent": 16.6
       }
     ],
     "results": [
@@ -22084,7 +22084,7 @@
         "score": 19.5
       }
     ],
-    "difficulty_score": 62.4,
+    "difficulty_score": 62.1,
     "competition_rank": 184
   },
   {
@@ -24188,130 +24188,6 @@
     "competition_rank": 202
   },
   {
-    "contest_id": 1330,
-    "contest_name": "2022 Western Canada's Strongest Man",
-    "details": "Regina, Canada, 2022-07-01",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.25,
-    "division": "men",
-    "total_competitors": 12,
-    "raw_difficulty": 3952.1147137305957,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Sean Hayes",
-        "country": "CAN",
-        "power": 750.4,
-        "percent": 19.0
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 29.9
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "power": 237.5,
-        "percent": 6.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Isaac Maze",
-        "country": "CAN",
-        "power": 403.8,
-        "percent": 10.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "power": 1379.6,
-        "percent": 34.9
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Sean Hayes",
-        "country": "CAN",
-        "score": 64
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 63
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "score": 56
-      },
-      {
-        "rank": "4",
-        "person_name": "Isaac Maze",
-        "country": "CAN",
-        "score": 46.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "score": 44
-      },
-      {
-        "rank": "6",
-        "person_name": "Eric Zurloff",
-        "country": "CAN",
-        "score": 38.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Liam Woodroffe",
-        "country": "CAN",
-        "score": 27.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Ryan Jabalee",
-        "country": "CAN",
-        "score": 26.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Brad Shepherd",
-        "country": "CAN",
-        "score": 24.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Josh Cloherty",
-        "country": "CAN",
-        "score": 24.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Mitch Koop",
-        "country": "CAN",
-        "score": 20.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Eric Paul",
-        "country": "CAN",
-        "score": 17.5
-      }
-    ],
-    "difficulty_score": 57.2,
-    "competition_rank": 203
-  },
-  {
     "contest_id": 1667,
     "contest_name": "2023 Strongman Golčův Jeníkov",
     "details": "Golčův Jeníkov, Czech Republic, 2023-08-16",
@@ -24427,6 +24303,130 @@
       }
     ],
     "difficulty_score": 57.0,
+    "competition_rank": 203
+  },
+  {
+    "contest_id": 1330,
+    "contest_name": "2022 Western Canada's Strongest Man",
+    "details": "Regina, Canada, 2022-07-01",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.25,
+    "division": "men",
+    "total_competitors": 12,
+    "raw_difficulty": 3937.9634615422797,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Sean Hayes",
+        "country": "CAN",
+        "power": 750.4,
+        "percent": 19.1
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 29.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "power": 237.5,
+        "percent": 6.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Isaac Maze",
+        "country": "CAN",
+        "power": 403.8,
+        "percent": 10.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "power": 1379.6,
+        "percent": 35.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sean Hayes",
+        "country": "CAN",
+        "score": 64
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 63
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "score": 56
+      },
+      {
+        "rank": "4",
+        "person_name": "Isaac Maze",
+        "country": "CAN",
+        "score": 46.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "score": 44
+      },
+      {
+        "rank": "6",
+        "person_name": "Eric Zurloff",
+        "country": "CAN",
+        "score": 38.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Liam Woodroffe",
+        "country": "CAN",
+        "score": 27.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Ryan Jabalee",
+        "country": "CAN",
+        "score": 26.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Brad Shepherd",
+        "country": "CAN",
+        "score": 24.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Josh Cloherty",
+        "country": "CAN",
+        "score": 24.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Mitch Koop",
+        "country": "CAN",
+        "score": 20.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Eric Paul",
+        "country": "CAN",
+        "score": 17.5
+      }
+    ],
+    "difficulty_score": 56.9,
     "competition_rank": 204
   },
   {
@@ -26208,14 +26208,14 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 12,
-    "raw_difficulty": 3718.517925470356,
+    "raw_difficulty": 3704.36667328204,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Simon Pratte",
         "country": "CAN",
         "power": 825.0,
-        "percent": 22.2
+        "percent": 22.3
       },
       {
         "rank": "2",
@@ -26236,14 +26236,14 @@
         "person_name": "Wesley Derwinsky",
         "country": "CAN",
         "power": 966.5,
-        "percent": 26.0
+        "percent": 26.1
       },
       {
         "rank": "5",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
-        "percent": 31.8
+        "power": 1166.6,
+        "percent": 31.5
       }
     ],
     "results": [
@@ -26320,7 +26320,7 @@
         "score": 17.5
       }
     ],
-    "difficulty_score": 52.2,
+    "difficulty_score": 51.9,
     "competition_rank": 220
   },
   {
@@ -29402,130 +29402,6 @@
     "competition_rank": 247
   },
   {
-    "contest_id": 2732,
-    "contest_name": "2026 Rainier Classic Pro-Am (Men)",
-    "details": "Burien, Washington, 2026-07-11 to 2026-07-12",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 12,
-    "raw_difficulty": 3447.9995352166975,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Jasper Haney",
-        "country": "USA",
-        "power": 604.2,
-        "percent": 17.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 33.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "power": 737.9,
-        "percent": 21.4
-      },
-      {
-        "rank": "4",
-        "person_name": "Joe Stella",
-        "country": "USA",
-        "power": 249.1,
-        "percent": 7.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Beau Bathery",
-        "country": "USA",
-        "power": 700.3,
-        "percent": 20.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Jasper Haney",
-        "country": "USA",
-        "score": 57.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 52.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "score": 51
-      },
-      {
-        "rank": "4",
-        "person_name": "Joe Stella",
-        "country": "USA",
-        "score": 50.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Beau Bathery",
-        "country": "USA",
-        "score": 40.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Franklin Easton",
-        "country": "USA",
-        "score": 33.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Blake  Taylor",
-        "country": "USA",
-        "score": 30.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Dominic Tangaro",
-        "country": "USA",
-        "score": 25
-      },
-      {
-        "rank": "9",
-        "person_name": "Bob Moyer",
-        "country": "USA",
-        "score": 21.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Eric Carlson",
-        "country": "USA",
-        "score": 20.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Andy Nyberg",
-        "country": "USA",
-        "score": 15
-      },
-      {
-        "rank": "12",
-        "person_name": "Christopher French",
-        "country": "USA",
-        "score": 11
-      }
-    ],
-    "difficulty_score": 46.6,
-    "competition_rank": 248
-  },
-  {
     "contest_id": 1963,
     "contest_name": "2023 Lithuania's Strongest Man",
     "details": "Druskininkai, Lithuania, 2023-07-29",
@@ -29635,7 +29511,7 @@
       }
     ],
     "difficulty_score": 46.4,
-    "competition_rank": 249
+    "competition_rank": 248
   },
   {
     "contest_id": 2358,
@@ -29801,7 +29677,7 @@
       }
     ],
     "difficulty_score": 45.8,
-    "competition_rank": 250
+    "competition_rank": 249
   },
   {
     "contest_id": 2902,
@@ -29913,7 +29789,7 @@
       }
     ],
     "difficulty_score": 45.8,
-    "competition_rank": 251
+    "competition_rank": 250
   },
   {
     "contest_id": 2016,
@@ -30001,6 +29877,130 @@
       }
     ],
     "difficulty_score": 45.7,
+    "competition_rank": 251
+  },
+  {
+    "contest_id": 2732,
+    "contest_name": "2026 Rainier Classic Pro-Am (Men)",
+    "details": "Burien, Washington, 2026-07-11 to 2026-07-12",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 12,
+    "raw_difficulty": 3391.034328494032,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Jasper Haney",
+        "country": "USA",
+        "power": 604.2,
+        "percent": 17.8
+      },
+      {
+        "rank": "2",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 32.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "power": 733.4,
+        "percent": 21.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Joe Stella",
+        "country": "USA",
+        "power": 249.1,
+        "percent": 7.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Beau Bathery",
+        "country": "USA",
+        "power": 700.3,
+        "percent": 20.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jasper Haney",
+        "country": "USA",
+        "score": 57.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 52.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "score": 51
+      },
+      {
+        "rank": "4",
+        "person_name": "Joe Stella",
+        "country": "USA",
+        "score": 50.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Beau Bathery",
+        "country": "USA",
+        "score": 40.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Franklin Easton",
+        "country": "USA",
+        "score": 33.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Blake  Taylor",
+        "country": "USA",
+        "score": 30.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Dominic Tangaro",
+        "country": "USA",
+        "score": 25
+      },
+      {
+        "rank": "9",
+        "person_name": "Bob Moyer",
+        "country": "USA",
+        "score": 21.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Eric Carlson",
+        "country": "USA",
+        "score": 20.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Andy Nyberg",
+        "country": "USA",
+        "score": 15
+      },
+      {
+        "rank": "12",
+        "person_name": "Christopher French",
+        "country": "USA",
+        "score": 11
+      }
+    ],
+    "difficulty_score": 45.4,
     "competition_rank": 252
   },
   {
@@ -30772,42 +30772,42 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 17,
-    "raw_difficulty": 3309.8090661230526,
+    "raw_difficulty": 3280.2852624028915,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Jordan Osborne",
         "country": "AUS",
         "power": 1036.4,
-        "percent": 31.3
+        "percent": 31.6
       },
       {
         "rank": "2",
         "person_name": "Josh Patacca",
         "country": "AUS",
-        "power": 712.7,
-        "percent": 21.5
+        "power": 683.2,
+        "percent": 20.8
       },
       {
         "rank": "3",
         "person_name": "Macauley Tinker",
         "country": "AUS",
         "power": 166.2,
-        "percent": 5.0
+        "percent": 5.1
       },
       {
         "rank": "4",
         "person_name": "B.J. Stone",
         "country": "AUS",
         "power": 1040.3,
-        "percent": 31.4
+        "percent": 31.7
       },
       {
         "rank": "5",
         "person_name": "Ryan Rullis",
         "country": "AUS",
         "power": 354.2,
-        "percent": 10.7
+        "percent": 10.8
       }
     ],
     "results": [
@@ -30914,7 +30914,7 @@
         "score": 22
       }
     ],
-    "difficulty_score": 43.8,
+    "difficulty_score": 43.2,
     "competition_rank": 260
   },
   {
@@ -31248,124 +31248,6 @@
     "competition_rank": 263
   },
   {
-    "contest_id": 1391,
-    "contest_name": "2023 Australia's Strongest Man",
-    "details": "Melbourne, Australia, 2023-03-18 to 2023-03-19",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 3226.755442979174,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Josh Patacca",
-        "country": "AUS",
-        "power": 712.7,
-        "percent": 22.1
-      },
-      {
-        "rank": "2",
-        "person_name": "Ryan Rullis",
-        "country": "AUS",
-        "power": 354.2,
-        "percent": 11.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Macauley Tinker",
-        "country": "AUS",
-        "power": 166.2,
-        "percent": 5.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Jordan Osborne",
-        "country": "AUS",
-        "power": 1036.4,
-        "percent": 32.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Sean Gillen",
-        "country": "AUS",
-        "power": 957.2,
-        "percent": 29.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Josh Patacca",
-        "country": "AUS",
-        "score": 76.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Ryan Rullis",
-        "country": "AUS",
-        "score": 67
-      },
-      {
-        "rank": "3",
-        "person_name": "Macauley Tinker",
-        "country": "AUS",
-        "score": 59
-      },
-      {
-        "rank": "4",
-        "person_name": "Jordan Osborne",
-        "country": "AUS",
-        "score": 57.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Sean Gillen",
-        "country": "AUS",
-        "score": 51.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Aidan Canini",
-        "country": "AUS",
-        "score": 46.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Hank Theunissen",
-        "country": "AUS",
-        "score": 46
-      },
-      {
-        "rank": "8",
-        "person_name": "Dylan Lockard",
-        "country": "AUS",
-        "score": 36.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Jihad El Masri",
-        "country": "AUS",
-        "score": 35
-      },
-      {
-        "rank": "10",
-        "person_name": "Maximus McCall",
-        "country": "AUS",
-        "score": 21.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Nathan Woods",
-        "country": "AUS",
-        "score": 9
-      }
-    ],
-    "difficulty_score": 42.2,
-    "competition_rank": 264
-  },
-  {
     "contest_id": 1717,
     "contest_name": "2025 Eastern Canada's Strongest Man Qualifying",
     "details": "Competitor",
@@ -31547,7 +31429,7 @@
       }
     ],
     "difficulty_score": 42.1,
-    "competition_rank": 265
+    "competition_rank": 264
   },
   {
     "contest_id": 2011,
@@ -31635,7 +31517,7 @@
       }
     ],
     "difficulty_score": 41.7,
-    "competition_rank": 266
+    "competition_rank": 265
   },
   {
     "contest_id": 2546,
@@ -31747,6 +31629,124 @@
       }
     ],
     "difficulty_score": 41.7,
+    "competition_rank": 266
+  },
+  {
+    "contest_id": 1391,
+    "contest_name": "2023 Australia's Strongest Man",
+    "details": "Melbourne, Australia, 2023-03-18 to 2023-03-19",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 3197.231639259013,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Josh Patacca",
+        "country": "AUS",
+        "power": 683.2,
+        "percent": 21.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Rullis",
+        "country": "AUS",
+        "power": 354.2,
+        "percent": 11.1
+      },
+      {
+        "rank": "3",
+        "person_name": "Macauley Tinker",
+        "country": "AUS",
+        "power": 166.2,
+        "percent": 5.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Jordan Osborne",
+        "country": "AUS",
+        "power": 1036.4,
+        "percent": 32.4
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Gillen",
+        "country": "AUS",
+        "power": 957.2,
+        "percent": 29.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Josh Patacca",
+        "country": "AUS",
+        "score": 76.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Rullis",
+        "country": "AUS",
+        "score": 67
+      },
+      {
+        "rank": "3",
+        "person_name": "Macauley Tinker",
+        "country": "AUS",
+        "score": 59
+      },
+      {
+        "rank": "4",
+        "person_name": "Jordan Osborne",
+        "country": "AUS",
+        "score": 57.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Gillen",
+        "country": "AUS",
+        "score": 51.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Aidan Canini",
+        "country": "AUS",
+        "score": 46.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Hank Theunissen",
+        "country": "AUS",
+        "score": 46
+      },
+      {
+        "rank": "8",
+        "person_name": "Dylan Lockard",
+        "country": "AUS",
+        "score": 36.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Jihad El Masri",
+        "country": "AUS",
+        "score": 35
+      },
+      {
+        "rank": "10",
+        "person_name": "Maximus McCall",
+        "country": "AUS",
+        "score": 21.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Nathan Woods",
+        "country": "AUS",
+        "score": 9
+      }
+    ],
+    "difficulty_score": 41.6,
     "competition_rank": 267
   },
   {
@@ -32164,106 +32164,6 @@
     "competition_rank": 270
   },
   {
-    "contest_id": 1622,
-    "contest_name": "2025 Arnold Strongman Pro/Am (Men)",
-    "details": "Columbus, Ohio, 2025-03-01 to 2025-03-02",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 8,
-    "raw_difficulty": 3159.1266136894246,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "power": 974.7,
-        "percent": 30.9
-      },
-      {
-        "rank": "2",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "power": 737.9,
-        "percent": 23.4
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Thompson",
-        "country": "USA",
-        "power": 238.7,
-        "percent": 7.6
-      },
-      {
-        "rank": "4",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "power": 496.0,
-        "percent": 15.7
-      },
-      {
-        "rank": "4",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "power": 711.7,
-        "percent": 22.5
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Andrew Burton",
-        "country": "USA",
-        "score": 31
-      },
-      {
-        "rank": "2",
-        "person_name": "Seth Soukup",
-        "country": "USA",
-        "score": 25.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Thompson",
-        "country": "USA",
-        "score": 23.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Jack Osborn",
-        "country": "GBR",
-        "score": 22.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "score": 22.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Anthony Balzano",
-        "country": "USA",
-        "score": 20.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Marc Sanchez",
-        "country": "USA",
-        "score": 18.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Raul Flores",
-        "country": "MEX",
-        "score": 16
-      }
-    ],
-    "difficulty_score": 40.9,
-    "competition_rank": 271
-  },
-  {
     "contest_id": 1444,
     "contest_name": "2023 Iceland's Strongest Man",
     "details": "Selfoss, Iceland, 2023-08-12 to 2023-08-13",
@@ -32346,6 +32246,106 @@
         "person_name": "Ísleifur Orri Arngrímsson",
         "country": "ISL",
         "score": 8
+      }
+    ],
+    "difficulty_score": 40.8,
+    "competition_rank": 271
+  },
+  {
+    "contest_id": 1622,
+    "contest_name": "2025 Arnold Strongman Pro/Am (Men)",
+    "details": "Columbus, Ohio, 2025-03-01 to 2025-03-02",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 8,
+    "raw_difficulty": 3154.6137159386963,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "power": 974.7,
+        "percent": 30.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "power": 733.4,
+        "percent": 23.2
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Thompson",
+        "country": "USA",
+        "power": 238.7,
+        "percent": 7.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "power": 496.0,
+        "percent": 15.7
+      },
+      {
+        "rank": "4",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "power": 711.7,
+        "percent": 22.6
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Andrew Burton",
+        "country": "USA",
+        "score": 31
+      },
+      {
+        "rank": "2",
+        "person_name": "Seth Soukup",
+        "country": "USA",
+        "score": 25.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Thompson",
+        "country": "USA",
+        "score": 23.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Osborn",
+        "country": "GBR",
+        "score": 22.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "score": 22.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Anthony Balzano",
+        "country": "USA",
+        "score": 20.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Marc Sanchez",
+        "country": "USA",
+        "score": 18.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Raul Flores",
+        "country": "MEX",
+        "score": 16
       }
     ],
     "difficulty_score": 40.8,
@@ -36036,106 +36036,6 @@
     "competition_rank": 305
   },
   {
-    "contest_id": 2186,
-    "contest_name": "2023 Magnús Classic Gimli",
-    "details": "Gimli, Canada, 2023-08-05",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 8,
-    "raw_difficulty": 2866.653346588086,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "power": 1379.6,
-        "percent": 48.1
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 41.2
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "power": 237.5,
-        "percent": 8.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Jonathan Winberly",
-        "country": "USA",
-        "power": 64.2,
-        "percent": 2.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Patrick Gregoire",
-        "country": "CAN",
-        "power": 4.6,
-        "percent": 0.2
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Tristain Hoath",
-        "country": "CAN",
-        "score": 43
-      },
-      {
-        "rank": "2",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 38
-      },
-      {
-        "rank": "3",
-        "person_name": "Tyler Sigurdson",
-        "country": "CAN",
-        "score": 30.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Jonathan Winberly",
-        "country": "USA",
-        "score": 27
-      },
-      {
-        "rank": "5",
-        "person_name": "Patrick Gregoire",
-        "country": "CAN",
-        "score": 22.5
-      },
-      {
-        "rank": "6",
-        "person_name": "David Nollet",
-        "country": "CAN",
-        "score": 20
-      },
-      {
-        "rank": "7",
-        "person_name": "Daniel Cadger",
-        "country": "CAN",
-        "score": 16.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Conner Gordon",
-        "country": "USA",
-        "score": 15.5
-      }
-    ],
-    "difficulty_score": 35.3,
-    "competition_rank": 306
-  },
-  {
     "contest_id": 2538,
     "contest_name": "2026 Beast of the East",
     "details": "Fredericton, Canada, 2026-05-09",
@@ -36251,7 +36151,7 @@
       }
     ],
     "difficulty_score": 35.2,
-    "competition_rank": 307
+    "competition_rank": 306
   },
   {
     "contest_id": 1839,
@@ -36375,7 +36275,7 @@
       }
     ],
     "difficulty_score": 35.1,
-    "competition_rank": 308
+    "competition_rank": 307
   },
   {
     "contest_id": 1872,
@@ -36490,6 +36390,106 @@
         "person_name": "Sebastian Petrů",
         "country": "CZE",
         "score": 6.5
+      }
+    ],
+    "difficulty_score": 35.1,
+    "competition_rank": 308
+  },
+  {
+    "contest_id": 2186,
+    "contest_name": "2023 Magnús Classic Gimli",
+    "details": "Gimli, Canada, 2023-08-05",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 8,
+    "raw_difficulty": 2852.50209439977,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "power": 1379.6,
+        "percent": 48.4
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 40.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "power": 237.5,
+        "percent": 8.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Jonathan Winberly",
+        "country": "USA",
+        "power": 64.2,
+        "percent": 2.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Patrick Gregoire",
+        "country": "CAN",
+        "power": 4.6,
+        "percent": 0.2
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tristain Hoath",
+        "country": "CAN",
+        "score": 43
+      },
+      {
+        "rank": "2",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 38
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Sigurdson",
+        "country": "CAN",
+        "score": 30.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jonathan Winberly",
+        "country": "USA",
+        "score": 27
+      },
+      {
+        "rank": "5",
+        "person_name": "Patrick Gregoire",
+        "country": "CAN",
+        "score": 22.5
+      },
+      {
+        "rank": "6",
+        "person_name": "David Nollet",
+        "country": "CAN",
+        "score": 20
+      },
+      {
+        "rank": "7",
+        "person_name": "Daniel Cadger",
+        "country": "CAN",
+        "score": 16.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Conner Gordon",
+        "country": "USA",
+        "score": 15.5
       }
     ],
     "difficulty_score": 35.1,
@@ -45221,148 +45221,6 @@
     "competition_rank": 387
   },
   {
-    "contest_id": 2500,
-    "contest_name": "2026 Irish Strength Cup",
-    "details": "Claregalway, Ireland, 2026-06-27",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 15,
-    "raw_difficulty": 2329.952329465421,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Ryan Bennett",
-        "country": "GBR",
-        "power": 625.8,
-        "percent": 26.9
-      },
-      {
-        "rank": "2",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "power": 957.2,
-        "percent": 41.1
-      },
-      {
-        "rank": "3",
-        "person_name": "Dillon Gartner",
-        "country": "USA",
-        "power": 168.5,
-        "percent": 7.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Shane Nye",
-        "country": "GBR",
-        "power": 77.3,
-        "percent": 3.3
-      },
-      {
-        "rank": "5",
-        "person_name": "Pierre Motal",
-        "country": "FRA",
-        "power": 501.1,
-        "percent": 21.5
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Ryan Bennett",
-        "country": "GBR",
-        "score": 83.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "score": 75.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Dillon Gartner",
-        "country": "USA",
-        "score": 65.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Shane Nye",
-        "country": "GBR",
-        "score": 61
-      },
-      {
-        "rank": "5",
-        "person_name": "Pierre Motal",
-        "country": "FRA",
-        "score": 59.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Paul Smith",
-        "country": "GBR",
-        "score": 56.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Calum Nicholls",
-        "country": "GBR",
-        "score": 53.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Gavin McNamee",
-        "country": "IRL",
-        "score": 50
-      },
-      {
-        "rank": "9",
-        "person_name": "Paulius Lukša",
-        "country": "LTU",
-        "score": 44
-      },
-      {
-        "rank": "10",
-        "person_name": "Dillon Doyle",
-        "country": "IRL",
-        "score": 36
-      },
-      {
-        "rank": "11",
-        "person_name": "Cathal McNally",
-        "country": "IRL",
-        "score": 36
-      },
-      {
-        "rank": "12",
-        "person_name": "Darren Simpson",
-        "country": "IRL",
-        "score": 30.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Liam Shiels",
-        "country": "IRL",
-        "score": 19.5
-      },
-      {
-        "rank": "14",
-        "person_name": "Dan McGuire",
-        "country": "USA",
-        "score": 14
-      },
-      {
-        "rank": "15",
-        "person_name": "Matt Dimond",
-        "country": "WAL",
-        "score": 11
-      }
-    ],
-    "difficulty_score": 25.9,
-    "competition_rank": 388
-  },
-  {
     "contest_id": 2662,
     "contest_name": "2026 Kalita Strongman Show",
     "details": "Moscow, Russia, 2026-06-27",
@@ -45460,7 +45318,7 @@
       }
     ],
     "difficulty_score": 25.9,
-    "competition_rank": 389
+    "competition_rank": 388
   },
   {
     "contest_id": 1957,
@@ -45584,155 +45442,149 @@
       }
     ],
     "difficulty_score": 25.6,
-    "competition_rank": 390
+    "competition_rank": 389
   },
   {
-    "contest_id": 2823,
-    "contest_name": "2026 Saskatchewan's Strongest Man",
-    "details": "Regina, Canada, 2026-08-02",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
+    "contest_id": 2500,
+    "contest_name": "2026 Irish Strength Cup",
+    "details": "Claregalway, Ireland, 2026-06-27",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
     "recency_multiplier": 5.0,
     "division": "men",
-    "total_competitors": 16,
-    "raw_difficulty": 2309.354614286486,
+    "total_competitors": 15,
+    "raw_difficulty": 2315.2891276176133,
     "top_5_finishers": [
       {
         "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "power": 1180.8,
-        "percent": 51.1
+        "person_name": "Ryan Bennett",
+        "country": "GBR",
+        "power": 611.1,
+        "percent": 26.4
       },
       {
         "rank": "2",
-        "person_name": "Isaac Maze",
-        "country": "CAN",
-        "power": 403.8,
-        "percent": 17.5
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "power": 957.2,
+        "percent": 41.3
       },
       {
         "rank": "3",
-        "person_name": "Shayne Teed",
-        "country": "CAN",
-        "power": 303.3,
-        "percent": 13.1
+        "person_name": "Dillon Gartner",
+        "country": "USA",
+        "power": 168.5,
+        "percent": 7.3
       },
       {
         "rank": "4",
-        "person_name": "Eric Paul",
-        "country": "CAN",
-        "power": 237.5,
-        "percent": 10.3
+        "person_name": "Shane Nye",
+        "country": "GBR",
+        "power": 77.3,
+        "percent": 3.3
       },
       {
         "rank": "5",
-        "person_name": "Mike Schiml",
-        "country": "CAN",
-        "power": 183.9,
-        "percent": 8.0
+        "person_name": "Pierre Motal",
+        "country": "FRA",
+        "power": 501.1,
+        "percent": 21.6
       }
     ],
     "results": [
       {
         "rank": "1",
-        "person_name": "James Jeffers",
-        "country": "CAN",
-        "score": 89
+        "person_name": "Ryan Bennett",
+        "country": "GBR",
+        "score": 83.5
       },
       {
         "rank": "2",
-        "person_name": "Isaac Maze",
-        "country": "CAN",
-        "score": 88
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "score": 75.5
       },
       {
         "rank": "3",
-        "person_name": "Shayne Teed",
-        "country": "CAN",
-        "score": 75
+        "person_name": "Dillon Gartner",
+        "country": "USA",
+        "score": 65.5
       },
       {
         "rank": "4",
-        "person_name": "Eric Paul",
-        "country": "CAN",
-        "score": 69
-      },
-      {
-        "rank": "5",
-        "person_name": "Mike Schiml",
-        "country": "CAN",
+        "person_name": "Shane Nye",
+        "country": "GBR",
         "score": 61
       },
       {
+        "rank": "5",
+        "person_name": "Pierre Motal",
+        "country": "FRA",
+        "score": 59.5
+      },
+      {
         "rank": "6",
-        "person_name": "Carter McKim",
-        "country": "CAN",
-        "score": 60
+        "person_name": "Paul Smith",
+        "country": "GBR",
+        "score": 56.5
       },
       {
         "rank": "7",
-        "person_name": "Alex Zacaruk",
-        "country": "CAN",
-        "score": 59
+        "person_name": "Calum Nicholls",
+        "country": "GBR",
+        "score": 53.5
       },
       {
         "rank": "8",
-        "person_name": "Trent  Wilton",
-        "country": "CAN",
-        "score": 51
+        "person_name": "Gavin McNamee",
+        "country": "IRL",
+        "score": 50
       },
       {
         "rank": "9",
-        "person_name": "Tom Bryson",
-        "country": "CAN",
-        "score": 40
+        "person_name": "Paulius Lukša",
+        "country": "LTU",
+        "score": 44
       },
       {
         "rank": "10",
-        "person_name": "Virgil Thomson",
-        "country": "CAN",
-        "score": 40
+        "person_name": "Dillon Doyle",
+        "country": "IRL",
+        "score": 36
       },
       {
         "rank": "11",
-        "person_name": "Shadoe Moshenko",
-        "country": "CAN",
-        "score": 38
+        "person_name": "Cathal McNally",
+        "country": "IRL",
+        "score": 36
       },
       {
         "rank": "12",
-        "person_name": "Tyler Eaglesham",
-        "country": "CAN",
-        "score": 37.5
+        "person_name": "Darren Simpson",
+        "country": "IRL",
+        "score": 30.5
       },
       {
         "rank": "13",
-        "person_name": "Cordell Parisian",
-        "country": "CAN",
-        "score": 31
+        "person_name": "Liam Shiels",
+        "country": "IRL",
+        "score": 19.5
       },
       {
         "rank": "14",
-        "person_name": "Tyler Dyck",
-        "country": "CAN",
-        "score": 26
+        "person_name": "Dan McGuire",
+        "country": "USA",
+        "score": 14
       },
       {
         "rank": "15",
-        "person_name": "Declan Young",
-        "country": "CAN",
-        "score": 25.5
-      },
-      {
-        "rank": "16",
-        "person_name": "Kaylen Rekken",
-        "country": "CAN",
-        "score": 16
+        "person_name": "Matt Dimond",
+        "country": "WAL",
+        "score": 11
       }
     ],
-    "difficulty_score": 25.5,
-    "competition_rank": 391
+    "difficulty_score": 25.6,
+    "competition_rank": 390
   },
   {
     "contest_id": 1918,
@@ -45904,7 +45756,7 @@
       }
     ],
     "difficulty_score": 25.4,
-    "competition_rank": 392
+    "competition_rank": 391
   },
   {
     "contest_id": 1606,
@@ -46013,6 +45865,154 @@
         "person_name": "Jonas Tinnerholm",
         "country": "SWE",
         "score": 11
+      }
+    ],
+    "difficulty_score": 25.3,
+    "competition_rank": 392
+  },
+  {
+    "contest_id": 2823,
+    "contest_name": "2026 Saskatchewan's Strongest Man",
+    "details": "Regina, Canada, 2026-08-02",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 16,
+    "raw_difficulty": 2295.2033620981697,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "power": 1166.6,
+        "percent": 50.8
+      },
+      {
+        "rank": "2",
+        "person_name": "Isaac Maze",
+        "country": "CAN",
+        "power": 403.8,
+        "percent": 17.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Shayne Teed",
+        "country": "CAN",
+        "power": 303.3,
+        "percent": 13.2
+      },
+      {
+        "rank": "4",
+        "person_name": "Eric Paul",
+        "country": "CAN",
+        "power": 237.5,
+        "percent": 10.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Mike Schiml",
+        "country": "CAN",
+        "power": 183.9,
+        "percent": 8.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Jeffers",
+        "country": "CAN",
+        "score": 89
+      },
+      {
+        "rank": "2",
+        "person_name": "Isaac Maze",
+        "country": "CAN",
+        "score": 88
+      },
+      {
+        "rank": "3",
+        "person_name": "Shayne Teed",
+        "country": "CAN",
+        "score": 75
+      },
+      {
+        "rank": "4",
+        "person_name": "Eric Paul",
+        "country": "CAN",
+        "score": 69
+      },
+      {
+        "rank": "5",
+        "person_name": "Mike Schiml",
+        "country": "CAN",
+        "score": 61
+      },
+      {
+        "rank": "6",
+        "person_name": "Carter McKim",
+        "country": "CAN",
+        "score": 60
+      },
+      {
+        "rank": "7",
+        "person_name": "Alex Zacaruk",
+        "country": "CAN",
+        "score": 59
+      },
+      {
+        "rank": "8",
+        "person_name": "Trent  Wilton",
+        "country": "CAN",
+        "score": 51
+      },
+      {
+        "rank": "9",
+        "person_name": "Tom Bryson",
+        "country": "CAN",
+        "score": 40
+      },
+      {
+        "rank": "10",
+        "person_name": "Virgil Thomson",
+        "country": "CAN",
+        "score": 40
+      },
+      {
+        "rank": "11",
+        "person_name": "Shadoe Moshenko",
+        "country": "CAN",
+        "score": 38
+      },
+      {
+        "rank": "12",
+        "person_name": "Tyler Eaglesham",
+        "country": "CAN",
+        "score": 37.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Cordell Parisian",
+        "country": "CAN",
+        "score": 31
+      },
+      {
+        "rank": "14",
+        "person_name": "Tyler Dyck",
+        "country": "CAN",
+        "score": 26
+      },
+      {
+        "rank": "15",
+        "person_name": "Declan Young",
+        "country": "CAN",
+        "score": 25.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Kaylen Rekken",
+        "country": "CAN",
+        "score": 16
       }
     ],
     "difficulty_score": 25.3,
@@ -46737,136 +46737,6 @@
     "competition_rank": 400
   },
   {
-    "contest_id": 1782,
-    "contest_name": "2022 Rainier Classic Pro-Am (Men)",
-    "details": "Burien, Washington, 2022-06-04 to 2022-06-05",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.25,
-    "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 2246.201945210582,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Brett Thompson",
-        "country": "USA",
-        "power": 224.6,
-        "percent": 10.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "power": 1156.6,
-        "percent": 51.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Jasper Haney",
-        "country": "USA",
-        "power": 604.2,
-        "percent": 26.9
-      },
-      {
-        "rank": "4",
-        "person_name": "Josh Reynolds",
-        "country": "USA",
-        "power": 11.8,
-        "percent": 0.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Joe Stella",
-        "country": "USA",
-        "power": 249.1,
-        "percent": 11.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Brett Thompson",
-        "country": "USA",
-        "score": 66
-      },
-      {
-        "rank": "2",
-        "person_name": "Tim Buck",
-        "country": "USA",
-        "score": 65
-      },
-      {
-        "rank": "3",
-        "person_name": "Jasper Haney",
-        "country": "USA",
-        "score": 57
-      },
-      {
-        "rank": "4",
-        "person_name": "Josh Reynolds",
-        "country": "USA",
-        "score": 45
-      },
-      {
-        "rank": "5",
-        "person_name": "Joe Stella",
-        "country": "USA",
-        "score": 44
-      },
-      {
-        "rank": "6",
-        "person_name": "Tyler Davis",
-        "country": "USA",
-        "score": 39.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Zach Price",
-        "country": "USA",
-        "score": 38.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Bronson Tiwanak",
-        "country": "USA",
-        "score": 38
-      },
-      {
-        "rank": "9",
-        "person_name": "Taylor Gohn",
-        "country": "USA",
-        "score": 35
-      },
-      {
-        "rank": "10",
-        "person_name": "Franklin Easton",
-        "country": "USA",
-        "score": 32
-      },
-      {
-        "rank": "11",
-        "person_name": "Caleb Perkins",
-        "country": "USA",
-        "score": 26
-      },
-      {
-        "rank": "12",
-        "person_name": "Bob Moyer",
-        "country": "USA",
-        "score": 22.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Andrew Lehti",
-        "country": "USA",
-        "score": 13.5
-      }
-    ],
-    "difficulty_score": 24.5,
-    "competition_rank": 401
-  },
-  {
     "contest_id": 2890,
     "contest_name": "2026 Harlem European Strongman Cup",
     "details": "BiaÅystok, Poland, 2026-08-23",
@@ -46958,7 +46828,7 @@
       }
     ],
     "difficulty_score": 24.4,
-    "competition_rank": 402
+    "competition_rank": 401
   },
   {
     "contest_id": 1306,
@@ -47082,7 +46952,7 @@
       }
     ],
     "difficulty_score": 24.3,
-    "competition_rank": 403
+    "competition_rank": 402
   },
   {
     "contest_id": 1443,
@@ -47212,7 +47082,7 @@
       }
     ],
     "difficulty_score": 24.1,
-    "competition_rank": 404
+    "competition_rank": 403
   },
   {
     "contest_id": 2815,
@@ -47330,7 +47200,7 @@
       }
     ],
     "difficulty_score": 23.9,
-    "competition_rank": 405
+    "competition_rank": 404
   },
   {
     "contest_id": 1335,
@@ -47454,6 +47324,136 @@
       }
     ],
     "difficulty_score": 23.8,
+    "competition_rank": 405
+  },
+  {
+    "contest_id": 1782,
+    "contest_name": "2022 Rainier Classic Pro-Am (Men)",
+    "details": "Burien, Washington, 2022-06-04 to 2022-06-05",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.25,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 2193.7496362386446,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Brett Thompson",
+        "country": "USA",
+        "power": 224.6,
+        "percent": 10.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "power": 1104.1,
+        "percent": 50.3
+      },
+      {
+        "rank": "3",
+        "person_name": "Jasper Haney",
+        "country": "USA",
+        "power": 604.2,
+        "percent": 27.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Josh Reynolds",
+        "country": "USA",
+        "power": 11.8,
+        "percent": 0.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Joe Stella",
+        "country": "USA",
+        "power": 249.1,
+        "percent": 11.4
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Brett Thompson",
+        "country": "USA",
+        "score": 66
+      },
+      {
+        "rank": "2",
+        "person_name": "Tim Buck",
+        "country": "USA",
+        "score": 65
+      },
+      {
+        "rank": "3",
+        "person_name": "Jasper Haney",
+        "country": "USA",
+        "score": 57
+      },
+      {
+        "rank": "4",
+        "person_name": "Josh Reynolds",
+        "country": "USA",
+        "score": 45
+      },
+      {
+        "rank": "5",
+        "person_name": "Joe Stella",
+        "country": "USA",
+        "score": 44
+      },
+      {
+        "rank": "6",
+        "person_name": "Tyler Davis",
+        "country": "USA",
+        "score": 39.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Zach Price",
+        "country": "USA",
+        "score": 38.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Bronson Tiwanak",
+        "country": "USA",
+        "score": 38
+      },
+      {
+        "rank": "9",
+        "person_name": "Taylor Gohn",
+        "country": "USA",
+        "score": 35
+      },
+      {
+        "rank": "10",
+        "person_name": "Franklin Easton",
+        "country": "USA",
+        "score": 32
+      },
+      {
+        "rank": "11",
+        "person_name": "Caleb Perkins",
+        "country": "USA",
+        "score": 26
+      },
+      {
+        "rank": "12",
+        "person_name": "Bob Moyer",
+        "country": "USA",
+        "score": 22.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Andrew Lehti",
+        "country": "USA",
+        "score": 13.5
+      }
+    ],
+    "difficulty_score": 23.6,
     "competition_rank": 406
   },
   {
@@ -55184,6 +55184,124 @@
     "competition_rank": 476
   },
   {
+    "contest_id": 3295,
+    "contest_name": "2026 OSG Teen 16-18 World Championship (Men)",
+    "details": "",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 1612.7887183482476,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Henry Millard",
+        "country": "USA",
+        "power": 500.0,
+        "percent": 31.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Eli Kemp",
+        "country": "USA",
+        "power": 389.4,
+        "percent": 24.1
+      },
+      {
+        "rank": "3",
+        "person_name": "Bubba Pritchett",
+        "country": "USA",
+        "power": 303.3,
+        "percent": 18.8
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Livingston",
+        "country": "USA",
+        "power": 236.2,
+        "percent": 14.6
+      },
+      {
+        "rank": "5",
+        "person_name": "Caleb Zimmerman",
+        "country": "USA",
+        "power": 183.9,
+        "percent": 11.4
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Henry Millard",
+        "country": "USA",
+        "score": 62.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Eli Kemp",
+        "country": "USA",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Bubba Pritchett",
+        "country": "USA",
+        "score": 47.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Livingston",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Caleb Zimmerman",
+        "country": "USA",
+        "score": 42.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Liam Stringer",
+        "country": "GBR",
+        "score": 40.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Gerry Morton",
+        "country": "USA",
+        "score": 34.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Isaac Martin",
+        "country": "USA",
+        "score": 27.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jackson Eggink",
+        "country": "USA",
+        "score": 24.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Zachary Graziano",
+        "country": "USA",
+        "score": 16.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Evan Hessamfar",
+        "country": "USA",
+        "score": 5.0
+      }
+    ],
+    "difficulty_score": 14.9,
+    "competition_rank": 477
+  },
+  {
     "contest_id": 2007,
     "contest_name": "2023 Bánovský Silák",
     "details": "Bánovce nad Bebravou, Slovakia, 2023-09-10",
@@ -55293,7 +55411,7 @@
       }
     ],
     "difficulty_score": 14.8,
-    "competition_rank": 477
+    "competition_rank": 478
   },
   {
     "contest_id": 1781,
@@ -55423,7 +55541,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 478
+    "competition_rank": 479
   },
   {
     "contest_id": 3135,
@@ -55511,7 +55629,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 479
+    "competition_rank": 480
   },
   {
     "contest_id": 3147,
@@ -55599,7 +55717,7 @@
       }
     ],
     "difficulty_score": 14.6,
-    "competition_rank": 480
+    "competition_rank": 481
   },
   {
     "contest_id": 1966,
@@ -55699,7 +55817,7 @@
       }
     ],
     "difficulty_score": 14.5,
-    "competition_rank": 481
+    "competition_rank": 482
   },
   {
     "contest_id": 3083,
@@ -55793,7 +55911,7 @@
       }
     ],
     "difficulty_score": 14.3,
-    "competition_rank": 482
+    "competition_rank": 483
   },
   {
     "contest_id": 1348,
@@ -55905,7 +56023,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 483
+    "competition_rank": 484
   },
   {
     "contest_id": 1941,
@@ -55993,7 +56111,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 484
+    "competition_rank": 485
   },
   {
     "contest_id": 1970,
@@ -56093,7 +56211,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 485
+    "competition_rank": 486
   },
   {
     "contest_id": 2894,
@@ -56193,7 +56311,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 486
+    "competition_rank": 487
   },
   {
     "contest_id": 2548,
@@ -56311,7 +56429,7 @@
       }
     ],
     "difficulty_score": 14.0,
-    "competition_rank": 487
+    "competition_rank": 488
   },
   {
     "contest_id": 1547,
@@ -56393,7 +56511,7 @@
       }
     ],
     "difficulty_score": 13.9,
-    "competition_rank": 488
+    "competition_rank": 489
   },
   {
     "contest_id": 1696,
@@ -56511,7 +56629,7 @@
       }
     ],
     "difficulty_score": 13.8,
-    "competition_rank": 489
+    "competition_rank": 490
   },
   {
     "contest_id": 2711,
@@ -56599,7 +56717,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 490
+    "competition_rank": 491
   },
   {
     "contest_id": 2821,
@@ -56705,7 +56823,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 491
+    "competition_rank": 492
   },
   {
     "contest_id": 1548,
@@ -56787,7 +56905,7 @@
       }
     ],
     "difficulty_score": 13.5,
-    "competition_rank": 492
+    "competition_rank": 493
   },
   {
     "contest_id": 2455,
@@ -56917,7 +57035,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 493
+    "competition_rank": 494
   },
   {
     "contest_id": 2799,
@@ -57023,7 +57141,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 494
+    "competition_rank": 495
   },
   {
     "contest_id": 3102,
@@ -57111,7 +57229,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 495
+    "competition_rank": 496
   },
   {
     "contest_id": 3133,
@@ -57199,7 +57317,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 496
+    "competition_rank": 497
   },
   {
     "contest_id": 2891,
@@ -57365,7 +57483,7 @@
       }
     ],
     "difficulty_score": 12.9,
-    "competition_rank": 497
+    "competition_rank": 498
   },
   {
     "contest_id": 1609,
@@ -57483,7 +57601,7 @@
       }
     ],
     "difficulty_score": 12.5,
-    "competition_rank": 498
+    "competition_rank": 499
   },
   {
     "contest_id": 1155,
@@ -57571,7 +57689,7 @@
       }
     ],
     "difficulty_score": 12.3,
-    "competition_rank": 499
+    "competition_rank": 500
   },
   {
     "contest_id": 1723,
@@ -57671,7 +57789,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 500
+    "competition_rank": 501
   },
   {
     "contest_id": 3146,
@@ -57759,7 +57877,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 501
+    "competition_rank": 502
   },
   {
     "contest_id": 3148,
@@ -57847,7 +57965,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 502
+    "competition_rank": 503
   },
   {
     "contest_id": 3246,
@@ -57977,7 +58095,7 @@
       }
     ],
     "difficulty_score": 12.1,
-    "competition_rank": 503
+    "competition_rank": 504
   },
   {
     "contest_id": 2609,
@@ -58083,7 +58201,7 @@
       }
     ],
     "difficulty_score": 11.9,
-    "competition_rank": 504
+    "competition_rank": 505
   },
   {
     "contest_id": 1413,
@@ -58201,7 +58319,7 @@
       }
     ],
     "difficulty_score": 11.8,
-    "competition_rank": 505
+    "competition_rank": 506
   },
   {
     "contest_id": 2453,
@@ -58313,7 +58431,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 506
+    "competition_rank": 507
   },
   {
     "contest_id": 2595,
@@ -58431,7 +58549,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 507
+    "competition_rank": 508
   },
   {
     "contest_id": 2930,
@@ -58519,7 +58637,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 508
+    "competition_rank": 509
   },
   {
     "contest_id": 1351,
@@ -58631,7 +58749,7 @@
       }
     ],
     "difficulty_score": 11.4,
-    "competition_rank": 509
+    "competition_rank": 510
   },
   {
     "contest_id": 2627,
@@ -58767,7 +58885,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 510
+    "competition_rank": 511
   },
   {
     "contest_id": 3145,
@@ -58855,7 +58973,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 511
+    "competition_rank": 512
   },
   {
     "contest_id": 3040,
@@ -58949,7 +59067,7 @@
       }
     ],
     "difficulty_score": 11.2,
-    "competition_rank": 512
+    "competition_rank": 513
   },
   {
     "contest_id": 1896,
@@ -59055,7 +59173,7 @@
       }
     ],
     "difficulty_score": 11.1,
-    "competition_rank": 513
+    "competition_rank": 514
   },
   {
     "contest_id": 3012,
@@ -59066,13 +59184,13 @@
     "recency_multiplier": 0.25,
     "division": "men",
     "total_competitors": 8,
-    "raw_difficulty": 1289.8151528700316,
+    "raw_difficulty": 1275.6639006817154,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "James Jeffers",
         "country": "CAN",
-        "power": 1180.8,
+        "power": 1166.6,
         "percent": 91.5
       },
       {
@@ -59101,7 +59219,7 @@
         "person_name": "Josh Cloherty",
         "country": "CAN",
         "power": 41.6,
-        "percent": 3.2
+        "percent": 3.3
       }
     ],
     "results": [
@@ -59154,8 +59272,8 @@
         "score": 8.5
       }
     ],
-    "difficulty_score": 10.7,
-    "competition_rank": 514
+    "difficulty_score": 10.5,
+    "competition_rank": 515
   },
   {
     "contest_id": 2935,
@@ -59249,7 +59367,7 @@
       }
     ],
     "difficulty_score": 10.4,
-    "competition_rank": 515
+    "competition_rank": 516
   },
   {
     "contest_id": 1698,
@@ -59361,7 +59479,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 516
+    "competition_rank": 517
   },
   {
     "contest_id": 3098,
@@ -59449,7 +59567,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 517
+    "competition_rank": 518
   },
   {
     "contest_id": 1336,
@@ -59537,7 +59655,7 @@
       }
     ],
     "difficulty_score": 10.2,
-    "competition_rank": 518
+    "competition_rank": 519
   },
   {
     "contest_id": 2047,
@@ -59655,7 +59773,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 519
+    "competition_rank": 520
   },
   {
     "contest_id": 2653,
@@ -59749,7 +59867,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 520
+    "competition_rank": 521
   },
   {
     "contest_id": 3087,
@@ -59843,7 +59961,7 @@
       }
     ],
     "difficulty_score": 10.0,
-    "competition_rank": 521
+    "competition_rank": 522
   },
   {
     "contest_id": 1499,
@@ -59925,7 +60043,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 522
+    "competition_rank": 523
   },
   {
     "contest_id": 3099,
@@ -60019,7 +60137,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 523
+    "competition_rank": 524
   },
   {
     "contest_id": 3041,
@@ -60113,7 +60231,7 @@
       }
     ],
     "difficulty_score": 9.8,
-    "competition_rank": 524
+    "competition_rank": 525
   },
   {
     "contest_id": 3085,
@@ -60201,7 +60319,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 525
+    "competition_rank": 526
   },
   {
     "contest_id": 3100,
@@ -60289,7 +60407,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 526
+    "competition_rank": 527
   },
   {
     "contest_id": 3101,
@@ -60377,7 +60495,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 527
+    "competition_rank": 528
   },
   {
     "contest_id": 1544,
@@ -60537,7 +60655,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 528
+    "competition_rank": 529
   },
   {
     "contest_id": 1739,
@@ -60643,7 +60761,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 529
+    "competition_rank": 530
   },
   {
     "contest_id": 2945,
@@ -60749,7 +60867,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 530
+    "competition_rank": 531
   },
   {
     "contest_id": 2583,
@@ -60903,7 +61021,7 @@
       }
     ],
     "difficulty_score": 9.3,
-    "competition_rank": 531
+    "competition_rank": 532
   },
   {
     "contest_id": 1672,
@@ -60985,7 +61103,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 532
+    "competition_rank": 533
   },
   {
     "contest_id": 2181,
@@ -61079,7 +61197,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 533
+    "competition_rank": 534
   },
   {
     "contest_id": 1307,
@@ -61209,7 +61327,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 534
+    "competition_rank": 535
   },
   {
     "contest_id": 2657,
@@ -61309,7 +61427,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 535
+    "competition_rank": 536
   },
   {
     "contest_id": 3017,
@@ -61397,7 +61515,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 536
+    "competition_rank": 537
   },
   {
     "contest_id": 1504,
@@ -61479,7 +61597,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 537
+    "competition_rank": 538
   },
   {
     "contest_id": 2631,
@@ -61609,7 +61727,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 538
+    "competition_rank": 539
   },
   {
     "contest_id": 1947,
@@ -61697,7 +61815,7 @@
       }
     ],
     "difficulty_score": 8.5,
-    "competition_rank": 539
+    "competition_rank": 540
   },
   {
     "contest_id": 2603,
@@ -61809,7 +61927,7 @@
       }
     ],
     "difficulty_score": 8.4,
-    "competition_rank": 540
+    "competition_rank": 541
   },
   {
     "contest_id": 2629,
@@ -61915,7 +62033,7 @@
       }
     ],
     "difficulty_score": 8.3,
-    "competition_rank": 541
+    "competition_rank": 542
   },
   {
     "contest_id": 2511,
@@ -62009,7 +62127,7 @@
       }
     ],
     "difficulty_score": 8.1,
-    "competition_rank": 542
+    "competition_rank": 543
   },
   {
     "contest_id": 1897,
@@ -62121,7 +62239,7 @@
       }
     ],
     "difficulty_score": 8.0,
-    "competition_rank": 543
+    "competition_rank": 544
   },
   {
     "contest_id": 1446,
@@ -62221,7 +62339,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 544
+    "competition_rank": 545
   },
   {
     "contest_id": 2419,
@@ -62333,7 +62451,95 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 545
+    "competition_rank": 546
+  },
+  {
+    "contest_id": 3287,
+    "contest_name": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+    "details": "",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 6,
+    "raw_difficulty": 1052.6732310089487,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Patrick Werth",
+        "country": "USA",
+        "power": 300.0,
+        "percent": 28.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Rick Long",
+        "country": "GBR",
+        "power": 233.6,
+        "percent": 22.2
+      },
+      {
+        "rank": "3",
+        "person_name": "Joshua Rucker",
+        "country": "USA",
+        "power": 182.0,
+        "percent": 17.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Rollin Abbott",
+        "country": "USA",
+        "power": 226.7,
+        "percent": 21.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Peter Linnett",
+        "country": "GBR",
+        "power": 110.4,
+        "percent": 10.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Patrick Werth",
+        "country": "USA",
+        "score": 23.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Rick Long",
+        "country": "GBR",
+        "score": 21.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Joshua Rucker",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Rollin Abbott",
+        "country": "USA",
+        "score": 11.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Peter Linnett",
+        "country": "GBR",
+        "score": 5.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Alexander Espino",
+        "country": "USA",
+        "score": 5.0
+      }
+    ],
+    "difficulty_score": 7.9,
+    "competition_rank": 547
   },
   {
     "contest_id": 1329,
@@ -62481,7 +62687,7 @@
       }
     ],
     "difficulty_score": 7.8,
-    "competition_rank": 546
+    "competition_rank": 548
   },
   {
     "contest_id": 1376,
@@ -62593,7 +62799,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 547
+    "competition_rank": 549
   },
   {
     "contest_id": 1959,
@@ -62723,7 +62929,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 548
+    "competition_rank": 550
   },
   {
     "contest_id": 2432,
@@ -62805,7 +63011,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 549
+    "competition_rank": 551
   },
   {
     "contest_id": 2537,
@@ -62893,7 +63099,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 550
+    "competition_rank": 552
   },
   {
     "contest_id": 1393,
@@ -63053,7 +63259,7 @@
       }
     ],
     "difficulty_score": 7.5,
-    "competition_rank": 551
+    "competition_rank": 553
   },
   {
     "contest_id": 2838,
@@ -63165,7 +63371,7 @@
       }
     ],
     "difficulty_score": 7.4,
-    "competition_rank": 552
+    "competition_rank": 554
   },
   {
     "contest_id": 1300,
@@ -63289,7 +63495,7 @@
       }
     ],
     "difficulty_score": 7.3,
-    "competition_rank": 553
+    "competition_rank": 555
   },
   {
     "contest_id": 1728,
@@ -63401,7 +63607,7 @@
       }
     ],
     "difficulty_score": 7.1,
-    "competition_rank": 554
+    "competition_rank": 556
   },
   {
     "contest_id": 1237,
@@ -63525,7 +63731,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 555
+    "competition_rank": 557
   },
   {
     "contest_id": 2633,
@@ -63625,7 +63831,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 556
+    "competition_rank": 558
   },
   {
     "contest_id": 1338,
@@ -63749,7 +63955,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 557
+    "competition_rank": 559
   },
   {
     "contest_id": 1540,
@@ -63861,7 +64067,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 558
+    "competition_rank": 560
   },
   {
     "contest_id": 2596,
@@ -63979,7 +64185,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 559
+    "competition_rank": 561
   },
   {
     "contest_id": 2628,
@@ -64085,7 +64291,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 560
+    "competition_rank": 562
   },
   {
     "contest_id": 1714,
@@ -64185,7 +64391,7 @@
       }
     ],
     "difficulty_score": 6.7,
-    "competition_rank": 561
+    "competition_rank": 563
   },
   {
     "contest_id": 2198,
@@ -64309,7 +64515,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 562
+    "competition_rank": 564
   },
   {
     "contest_id": 2452,
@@ -64427,7 +64633,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 563
+    "competition_rank": 565
   },
   {
     "contest_id": 2574,
@@ -64533,7 +64739,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 564
+    "competition_rank": 566
   },
   {
     "contest_id": 2600,
@@ -64651,7 +64857,7 @@
       }
     ],
     "difficulty_score": 6.4,
-    "competition_rank": 565
+    "competition_rank": 567
   },
   {
     "contest_id": 2547,
@@ -64769,7 +64975,7 @@
       }
     ],
     "difficulty_score": 6.2,
-    "competition_rank": 566
+    "competition_rank": 568
   },
   {
     "contest_id": 3082,
@@ -64887,7 +65093,7 @@
       }
     ],
     "difficulty_score": 6.1,
-    "competition_rank": 567
+    "competition_rank": 569
   },
   {
     "contest_id": 1157,
@@ -65011,7 +65217,7 @@
       }
     ],
     "difficulty_score": 5.8,
-    "competition_rank": 568
+    "competition_rank": 570
   },
   {
     "contest_id": 2597,
@@ -65123,7 +65329,7 @@
       }
     ],
     "difficulty_score": 5.7,
-    "competition_rank": 569
+    "competition_rank": 571
   },
   {
     "contest_id": 2006,
@@ -65217,7 +65423,7 @@
       }
     ],
     "difficulty_score": 4.6,
-    "competition_rank": 570
+    "competition_rank": 572
   },
   {
     "contest_id": 1740,
@@ -65305,7 +65511,7 @@
       }
     ],
     "difficulty_score": 4.5,
-    "competition_rank": 571
+    "competition_rank": 573
   },
   {
     "contest_id": 1604,
@@ -65447,7 +65653,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 572
+    "competition_rank": 574
   },
   {
     "contest_id": 2913,
@@ -65529,7 +65735,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 573
+    "competition_rank": 575
   },
   {
     "contest_id": 3174,
@@ -65617,7 +65823,7 @@
       }
     ],
     "difficulty_score": 3.9,
-    "competition_rank": 574
+    "competition_rank": 576
   },
   {
     "contest_id": 2418,
@@ -65741,7 +65947,7 @@
       }
     ],
     "difficulty_score": 3.6,
-    "competition_rank": 575
+    "competition_rank": 577
   },
   {
     "contest_id": 2614,
@@ -65859,7 +66065,7 @@
       }
     ],
     "difficulty_score": 3.4,
-    "competition_rank": 576
+    "competition_rank": 578
   },
   {
     "contest_id": 1898,
@@ -65971,7 +66177,7 @@
       }
     ],
     "difficulty_score": 3.3,
-    "competition_rank": 577
+    "competition_rank": 579
   },
   {
     "contest_id": 1882,
@@ -66089,7 +66295,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 578
+    "competition_rank": 580
   },
   {
     "contest_id": 2876,
@@ -66201,7 +66407,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 579
+    "competition_rank": 581
   },
   {
     "contest_id": 1312,
@@ -66361,7 +66567,7 @@
       }
     ],
     "difficulty_score": 3.1,
-    "competition_rank": 580
+    "competition_rank": 582
   },
   {
     "contest_id": 3201,
@@ -66497,7 +66703,7 @@
       }
     ],
     "difficulty_score": 3.0,
-    "competition_rank": 581
+    "competition_rank": 583
   },
   {
     "contest_id": 1881,
@@ -66615,7 +66821,7 @@
       }
     ],
     "difficulty_score": 2.9,
-    "competition_rank": 582
+    "competition_rank": 584
   },
   {
     "contest_id": 2624,
@@ -66709,7 +66915,7 @@
       }
     ],
     "difficulty_score": 2.7,
-    "competition_rank": 583
+    "competition_rank": 585
   },
   {
     "contest_id": 2626,
@@ -66809,7 +67015,7 @@
       }
     ],
     "difficulty_score": 2.5,
-    "competition_rank": 584
+    "competition_rank": 586
   },
   {
     "contest_id": 1272,
@@ -66933,7 +67139,7 @@
       }
     ],
     "difficulty_score": 2.1,
-    "competition_rank": 585
+    "competition_rank": 587
   },
   {
     "contest_id": 1596,
@@ -67045,7 +67251,7 @@
       }
     ],
     "difficulty_score": 2.0,
-    "competition_rank": 586
+    "competition_rank": 588
   },
   {
     "contest_id": 1673,
@@ -67133,7 +67339,7 @@
       }
     ],
     "difficulty_score": 1.3,
-    "competition_rank": 587
+    "competition_rank": 589
   },
   {
     "contest_id": 1390,
@@ -67269,7 +67475,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 588
+    "competition_rank": 590
   },
   {
     "contest_id": 1408,
@@ -67381,7 +67587,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 589
+    "competition_rank": 591
   },
   {
     "contest_id": 2619,
@@ -67475,7 +67681,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 590
+    "competition_rank": 592
   },
   {
     "contest_id": 2618,
@@ -67575,7 +67781,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 591
+    "competition_rank": 593
   },
   {
     "contest_id": 2620,
@@ -67675,7 +67881,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 592
+    "competition_rank": 594
   },
   {
     "contest_id": 2617,
@@ -67775,7 +67981,7 @@
       }
     ],
     "difficulty_score": 0.6,
-    "competition_rank": 593
+    "competition_rank": 595
   },
   {
     "contest_id": 1369,
@@ -67881,7 +68087,7 @@
       }
     ],
     "difficulty_score": 0.5,
-    "competition_rank": 594
+    "competition_rank": 596
   },
   {
     "contest_id": 3016,
@@ -67981,7 +68187,7 @@
       }
     ],
     "difficulty_score": 0.2,
-    "competition_rank": 595
+    "competition_rank": 597
   },
   {
     "contest_id": 1238,
@@ -68081,7 +68287,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 596
+    "competition_rank": 598
   },
   {
     "contest_id": 1315,
@@ -68181,6 +68387,6 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 597
+    "competition_rank": 599
   }
 ]

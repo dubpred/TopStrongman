@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T07:05:05.065Z",
-  "totalRankedMen": 4123,
-  "totalRankedWomen": 499,
+  "lastUpdated": "2026-12-07T07:42:06.641Z",
+  "totalRankedMen": 4148,
+  "totalRankedWomen": 507,
   "men": [
     {
       "name": "Žydrūnas Savickas",
@@ -234882,10 +234882,10 @@
       "lastName": "Schwerbrock",
       "country": "USA",
       "goatScore": 0,
-      "totalShows": 2,
-      "evaluatedCount": 2,
-      "totalWins": 2,
-      "totalPodiums": 2,
+      "totalShows": 3,
+      "evaluatedCount": 3,
+      "totalWins": 3,
+      "totalPodiums": 3,
       "winRate": 100,
       "podiumRate": 100,
       "wsmWins": 0,
@@ -234917,6 +234917,15 @@
           "points": 0,
           "basePlacementPts": 0,
           "bonus": 0
+        },
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
         }
       ],
       "rank": 3952
@@ -234927,10 +234936,10 @@
       "lastName": "Spurgin",
       "country": "USA",
       "goatScore": 0,
-      "totalShows": 2,
-      "evaluatedCount": 2,
-      "totalWins": 2,
-      "totalPodiums": 2,
+      "totalShows": 3,
+      "evaluatedCount": 3,
+      "totalWins": 3,
+      "totalPodiums": 3,
       "winRate": 100,
       "podiumRate": 100,
       "wsmWins": 0,
@@ -234957,6 +234966,15 @@
         {
           "contest": "2024 OSG Adaptive World Championship-Standing 2 (Men)",
           "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 2 (Men)",
+          "year": 2025,
           "rank": 1,
           "difficulty": 0,
           "points": 0,
@@ -235728,11 +235746,11 @@
       "lastName": "George",
       "country": "USA",
       "goatScore": 0,
-      "totalShows": 1,
-      "evaluatedCount": 1,
+      "totalShows": 2,
+      "evaluatedCount": 2,
       "totalWins": 1,
-      "totalPodiums": 1,
-      "winRate": 100,
+      "totalPodiums": 2,
+      "winRate": 50,
       "podiumRate": 100,
       "wsmWins": 0,
       "wsmPodiums": 0,
@@ -235741,8 +235759,8 @@
       "rogueWins": 0,
       "esmWins": 0,
       "majorTitles": 0,
-      "activeYears": "2026",
-      "startYear": 2026,
+      "activeYears": "2025–2026",
+      "startYear": 2025,
       "endYear": 2026,
       "era": "New Era (2020–Present)",
       "topShows": [
@@ -235750,6 +235768,15 @@
           "contest": "2026 OSG Adaptive World Championship-Standing 1 (Men)",
           "year": 2026,
           "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2025,
+          "rank": 3,
           "difficulty": 0,
           "points": 0,
           "basePlacementPts": 0,
@@ -235800,6 +235827,96 @@
       "lastName": "Abbott",
       "country": "USA",
       "goatScore": 0,
+      "totalShows": 2,
+      "evaluatedCount": 2,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 50,
+      "podiumRate": 50,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024–2025",
+      "startYear": 2024,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2024 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
+          "rank": 4,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3976
+    },
+    {
+      "name": "Stephen Moore",
+      "firstName": "Stephen",
+      "lastName": "Moore",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 2,
+      "evaluatedCount": 2,
+      "totalWins": 1,
+      "totalPodiums": 2,
+      "winRate": 50,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2024–2025",
+      "startYear": 2024,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2024 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2024,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        },
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 1 (Men)",
+          "year": 2025,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3977
+    },
+    {
+      "name": "Scott Endersby",
+      "firstName": "Scott",
+      "lastName": "Endersby",
+      "country": "GBR",
+      "goatScore": 0,
       "totalShows": 1,
       "evaluatedCount": 1,
       "totalWins": 1,
@@ -235813,14 +235930,14 @@
       "rogueWins": 0,
       "esmWins": 0,
       "majorTitles": 0,
-      "activeYears": "2024",
-      "startYear": 2024,
-      "endYear": 2024,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
       "era": "New Era (2020–Present)",
       "topShows": [
         {
-          "contest": "2024 OSG Adaptive World Championship-Seated 2 (Men)",
-          "year": 2024,
+          "contest": "2025 OSG Adaptive World Championship-Seated 1 (Men)",
+          "year": 2025,
           "rank": 1,
           "difficulty": 0,
           "points": 0,
@@ -235828,12 +235945,12 @@
           "bonus": 0
         }
       ],
-      "rank": 3976
+      "rank": 3978
     },
     {
-      "name": "Stephen Moore",
-      "firstName": "Stephen",
-      "lastName": "Moore",
+      "name": "Patrick Werth",
+      "firstName": "Patrick",
+      "lastName": "Werth",
       "country": "USA",
       "goatScore": 0,
       "totalShows": 1,
@@ -235849,14 +235966,14 @@
       "rogueWins": 0,
       "esmWins": 0,
       "majorTitles": 0,
-      "activeYears": "2024",
-      "startYear": 2024,
-      "endYear": 2024,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
       "era": "New Era (2020–Present)",
       "topShows": [
         {
-          "contest": "2024 OSG Adaptive World Championship-Standing 1 (Men)",
-          "year": 2024,
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
           "rank": 1,
           "difficulty": 0,
           "points": 0,
@@ -235864,7 +235981,151 @@
           "bonus": 0
         }
       ],
-      "rank": 3977
+      "rank": 3979
+    },
+    {
+      "name": "Kari Thibeault",
+      "firstName": "Kari",
+      "lastName": "Thibeault",
+      "country": "CAN",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2+",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3980
+    },
+    {
+      "name": "Sebastian  Karabinis",
+      "firstName": "Sebastian",
+      "lastName": " Karabinis",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Junior World Championship (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3981
+    },
+    {
+      "name": "Henry Millard",
+      "firstName": "Henry",
+      "lastName": "Millard",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3982
+    },
+    {
+      "name": "Carson Hill",
+      "firstName": "Carson",
+      "lastName": "Hill",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 13-15 World Championship (Men)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 3983
     },
     {
       "name": "Rob Kennedy",
@@ -235900,7 +236161,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3978
+      "rank": 3984
     },
     {
       "name": "Craig Bongelli",
@@ -235936,7 +236197,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3979
+      "rank": 3985
     },
     {
       "name": "Johnny Wasiczko",
@@ -235972,7 +236233,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3980
+      "rank": 3986
     },
     {
       "name": "Jacob Miskimens",
@@ -236008,7 +236269,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3981
+      "rank": 3987
     },
     {
       "name": "Joe Stanton",
@@ -236044,7 +236305,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3982
+      "rank": 3988
     },
     {
       "name": "Wayne Tunstall",
@@ -236080,7 +236341,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3983
+      "rank": 3989
     },
     {
       "name": "Zach Gallman",
@@ -236116,7 +236377,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3984
+      "rank": 3990
     },
     {
       "name": "Pat Wilson",
@@ -236152,7 +236413,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3985
+      "rank": 3991
     },
     {
       "name": "Paul Amor",
@@ -236188,7 +236449,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3986
+      "rank": 3992
     },
     {
       "name": "Jordan Foley",
@@ -236224,7 +236485,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3987
+      "rank": 3993
     },
     {
       "name": "Zach Rupp",
@@ -236260,7 +236521,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3988
+      "rank": 3994
     },
     {
       "name": "Tamás Bartalos",
@@ -236296,7 +236557,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3989
+      "rank": 3995
     },
     {
       "name": "Brady Jones",
@@ -236332,7 +236593,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3990
+      "rank": 3996
     },
     {
       "name": "Anki Öberg",
@@ -236368,7 +236629,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3991
+      "rank": 3997
     },
     {
       "name": "Jaana Tanner",
@@ -236404,7 +236665,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3992
+      "rank": 3998
     },
     {
       "name": "Niina Jumppanen",
@@ -236440,7 +236701,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3993
+      "rank": 3999
     },
     {
       "name": "Bryndís Ólafsdóttir",
@@ -236476,7 +236737,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3994
+      "rank": 4000
     },
     {
       "name": "Alina Leisiö",
@@ -236512,7 +236773,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3995
+      "rank": 4001
     },
     {
       "name": "Leena Nurminen",
@@ -236548,7 +236809,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3996
+      "rank": 4002
     },
     {
       "name": "Samantha Belliveau",
@@ -236584,7 +236845,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3997
+      "rank": 4003
     },
     {
       "name": "Nadia Stowers",
@@ -236620,7 +236881,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3998
+      "rank": 4004
     },
     {
       "name": "Jodi Kennedy",
@@ -236656,7 +236917,7 @@
           "bonus": 0
         }
       ],
-      "rank": 3999
+      "rank": 4005
     },
     {
       "name": "Erin Walklet",
@@ -236692,7 +236953,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4000
+      "rank": 4006
     },
     {
       "name": "Rebecca Lorch",
@@ -236728,7 +236989,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4001
+      "rank": 4007
     },
     {
       "name": "Jessica Mitchell",
@@ -236764,7 +237025,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4002
+      "rank": 4008
     },
     {
       "name": "Laura de Berdt Romilly",
@@ -236800,7 +237061,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4003
+      "rank": 4009
     },
     {
       "name": "Gabi Dixson",
@@ -236836,7 +237097,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4004
+      "rank": 4010
     },
     {
       "name": "Julia Hamilton",
@@ -236872,7 +237133,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4005
+      "rank": 4011
     },
     {
       "name": "Stefanie Herod",
@@ -236908,7 +237169,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4006
+      "rank": 4012
     },
     {
       "name": "Cassandra Moore",
@@ -236944,7 +237205,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4007
+      "rank": 4013
     },
     {
       "name": "Julia Tomascheski",
@@ -236980,7 +237241,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4008
+      "rank": 4014
     },
     {
       "name": "Lauren Ryder",
@@ -237016,7 +237277,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4009
+      "rank": 4015
     },
     {
       "name": "Daphne Zhang",
@@ -237052,7 +237313,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4010
+      "rank": 4016
     },
     {
       "name": "Josefine Adele Liverød",
@@ -237088,7 +237349,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4011
+      "rank": 4017
     },
     {
       "name": "Cynthia Martinez",
@@ -237124,7 +237385,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4012
+      "rank": 4018
     },
     {
       "name": "Gina Cravedi",
@@ -237160,7 +237421,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4013
+      "rank": 4019
     },
     {
       "name": "Erin Anderson",
@@ -237196,7 +237457,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4014
+      "rank": 4020
     },
     {
       "name": "Teresa Waterfield",
@@ -237232,7 +237493,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4015
+      "rank": 4021
     },
     {
       "name": "Nicole Recchia",
@@ -237268,7 +237529,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4016
+      "rank": 4022
     },
     {
       "name": "Tatiana Viera",
@@ -237304,7 +237565,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4017
+      "rank": 4023
     },
     {
       "name": "Véronique Cormier",
@@ -237340,7 +237601,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4018
+      "rank": 4024
     },
     {
       "name": "Adam Conti",
@@ -237385,7 +237646,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4019
+      "rank": 4025
     },
     {
       "name": "Josh Reed",
@@ -237421,7 +237682,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4020
+      "rank": 4026
     },
     {
       "name": "Troy Stininger",
@@ -237457,7 +237718,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4021
+      "rank": 4027
     },
     {
       "name": "Matt Garee",
@@ -237493,7 +237754,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4022
+      "rank": 4028
     },
     {
       "name": "Thomas Benjamin",
@@ -237529,7 +237790,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4023
+      "rank": 4029
     },
     {
       "name": "Victor Casado",
@@ -237565,7 +237826,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4024
+      "rank": 4030
     },
     {
       "name": "Jakeb Barnett",
@@ -237601,7 +237862,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4025
+      "rank": 4031
     },
     {
       "name": "Josh Harrelson",
@@ -237637,7 +237898,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4026
+      "rank": 4032
     },
     {
       "name": "Nick Strauss",
@@ -237673,7 +237934,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4027
+      "rank": 4033
     },
     {
       "name": "Harry Walker",
@@ -237709,7 +237970,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4028
+      "rank": 4034
     },
     {
       "name": "Blake Hoffman",
@@ -237745,7 +238006,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4029
+      "rank": 4035
     },
     {
       "name": "Michael Simons",
@@ -237781,7 +238042,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4030
+      "rank": 4036
     },
     {
       "name": "Laurens Prontera",
@@ -237817,7 +238078,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4031
+      "rank": 4037
     },
     {
       "name": "Kevin Tancré",
@@ -237862,7 +238123,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4032
+      "rank": 4038
     },
     {
       "name": "Emilio Mesolaras",
@@ -237898,7 +238159,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4033
+      "rank": 4039
     },
     {
       "name": "Pekka Tompuri",
@@ -237934,7 +238195,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4034
+      "rank": 4040
     },
     {
       "name": "Christian Lindholm",
@@ -237970,7 +238231,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4035
+      "rank": 4041
     },
     {
       "name": "Ville Ruuskanen",
@@ -238006,7 +238267,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4036
+      "rank": 4042
     },
     {
       "name": "Kaveh Vefai",
@@ -238042,7 +238303,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4037
+      "rank": 4043
     },
     {
       "name": "Lauri Härkä",
@@ -238078,7 +238339,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4038
+      "rank": 4044
     },
     {
       "name": "Zach Veeneman",
@@ -238114,7 +238375,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4039
+      "rank": 4045
     },
     {
       "name": "Ross Mackintosh",
@@ -238159,7 +238420,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4040
+      "rank": 4046
     },
     {
       "name": "Dean Patch",
@@ -238195,7 +238456,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4041
+      "rank": 4047
     },
     {
       "name": "Ben Rant",
@@ -238231,7 +238492,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4042
+      "rank": 4048
     },
     {
       "name": "Jiří Bánovský",
@@ -238267,7 +238528,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4043
+      "rank": 4049
     },
     {
       "name": "Adam Csupori",
@@ -238303,7 +238564,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4044
+      "rank": 4050
     },
     {
       "name": "Imrich Švec",
@@ -238339,7 +238600,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4045
+      "rank": 4051
     },
     {
       "name": "Ondrej Magna",
@@ -238375,7 +238636,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4046
+      "rank": 4052
     },
     {
       "name": "Milan Erd",
@@ -238411,7 +238672,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4047
+      "rank": 4053
     },
     {
       "name": "Branislav Kopec",
@@ -238447,7 +238708,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4048
+      "rank": 4054
     },
     {
       "name": "Alexandre Lima",
@@ -238483,7 +238744,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4049
+      "rank": 4055
     },
     {
       "name": "Glenn Van Dierendonck",
@@ -238519,7 +238780,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4050
+      "rank": 4056
     },
     {
       "name": "Sergiu Golban",
@@ -238555,7 +238816,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4051
+      "rank": 4057
     },
     {
       "name": "Jordan Wychulis",
@@ -238591,7 +238852,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4052
+      "rank": 4058
     },
     {
       "name": "Sean Mullican",
@@ -238627,7 +238888,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4053
+      "rank": 4059
     },
     {
       "name": "Kevin Candito",
@@ -238663,7 +238924,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4054
+      "rank": 4060
     },
     {
       "name": "Christopher Otero",
@@ -238708,7 +238969,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4055
+      "rank": 4061
     },
     {
       "name": "Derek Brooks",
@@ -238744,7 +239005,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4056
+      "rank": 4062
     },
     {
       "name": "Joe Korasick",
@@ -238780,7 +239041,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4057
+      "rank": 4063
     },
     {
       "name": "Gabe Deal",
@@ -238816,7 +239077,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4058
+      "rank": 4064
     },
     {
       "name": "Bodie Giron",
@@ -238852,7 +239113,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4059
+      "rank": 4065
     },
     {
       "name": "Skye Olsen",
@@ -238888,7 +239149,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4060
+      "rank": 4066
     },
     {
       "name": "Jaendre van der Berg",
@@ -238924,7 +239185,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4061
+      "rank": 4067
     },
     {
       "name": "Kyle Rosslee",
@@ -238969,7 +239230,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4062
+      "rank": 4068
     },
     {
       "name": "Thuto Ramaele",
@@ -239005,7 +239266,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4063
+      "rank": 4069
     },
     {
       "name": "Ken Uedoi",
@@ -239041,7 +239302,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4064
+      "rank": 4070
     },
     {
       "name": "Keegan Macaulay",
@@ -239077,7 +239338,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4065
+      "rank": 4071
     },
     {
       "name": "Braedan Rupert",
@@ -239113,7 +239374,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4066
+      "rank": 4072
     },
     {
       "name": "Mike Hunt",
@@ -239158,7 +239419,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4067
+      "rank": 4073
     },
     {
       "name": "Sum Ting Wong",
@@ -239203,7 +239464,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4068
+      "rank": 4074
     },
     {
       "name": "Suuk Ma Deek",
@@ -239248,7 +239509,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4069
+      "rank": 4075
     },
     {
       "name": "Ben Dover",
@@ -239293,7 +239554,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4070
+      "rank": 4076
     },
     {
       "name": "Wayne Kerr",
@@ -239338,7 +239599,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4071
+      "rank": 4077
     },
     {
       "name": "Will Drysdale",
@@ -239374,7 +239635,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4072
+      "rank": 4078
     },
     {
       "name": "Nick Cox",
@@ -239410,7 +239671,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4073
+      "rank": 4079
     },
     {
       "name": "Daniel Maslen",
@@ -239446,7 +239707,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4074
+      "rank": 4080
     },
     {
       "name": "Leon Paterson",
@@ -239482,7 +239743,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4075
+      "rank": 4081
     },
     {
       "name": "Dougie Black",
@@ -239518,7 +239779,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4076
+      "rank": 4082
     },
     {
       "name": "Shane Buchan",
@@ -239554,7 +239815,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4077
+      "rank": 4083
     },
     {
       "name": "Bret Gillies",
@@ -239590,7 +239851,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4078
+      "rank": 4084
     },
     {
       "name": "Henrik Prutz",
@@ -239626,7 +239887,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4079
+      "rank": 4085
     },
     {
       "name": "Josh Graham",
@@ -239662,7 +239923,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4080
+      "rank": 4086
     },
     {
       "name": "Nathan Brown",
@@ -239698,7 +239959,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4081
+      "rank": 4087
     },
     {
       "name": "Therese Zoltan",
@@ -239743,7 +240004,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4082
+      "rank": 4088
     },
     {
       "name": "Kerri Gantly",
@@ -239779,7 +240040,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4083
+      "rank": 4089
     },
     {
       "name": "Jessica Pietrzyk",
@@ -239824,7 +240085,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4084
+      "rank": 4090
     },
     {
       "name": "Maria Barwig",
@@ -239860,7 +240121,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4085
+      "rank": 4091
     },
     {
       "name": "Astra Richards",
@@ -239896,7 +240157,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4086
+      "rank": 4092
     },
     {
       "name": "Danielle Elias",
@@ -239932,7 +240193,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4087
+      "rank": 4093
     },
     {
       "name": "Helen Lin",
@@ -239968,7 +240229,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4088
+      "rank": 4094
     },
     {
       "name": "Courtney Hollihan",
@@ -240004,7 +240265,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4089
+      "rank": 4095
     },
     {
       "name": "István Mester",
@@ -240040,7 +240301,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4090
+      "rank": 4096
     },
     {
       "name": "Nicholas Rowe",
@@ -240076,7 +240337,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4091
+      "rank": 4097
     },
     {
       "name": "Matt Smallacombe",
@@ -240112,7 +240373,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4092
+      "rank": 4098
     },
     {
       "name": "Jamin Kavula Mutombo",
@@ -240148,7 +240409,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4093
+      "rank": 4099
     },
     {
       "name": "Abed Milambo Zomb",
@@ -240184,7 +240445,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4094
+      "rank": 4100
     },
     {
       "name": "Thato Tlhomelang",
@@ -240220,7 +240481,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4095
+      "rank": 4101
     },
     {
       "name": "Gavin Bell",
@@ -240256,7 +240517,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4096
+      "rank": 4102
     },
     {
       "name": "Luke Meredith",
@@ -240292,7 +240553,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4097
+      "rank": 4103
     },
     {
       "name": "Jim Morris",
@@ -240337,7 +240598,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4098
+      "rank": 4104
     },
     {
       "name": "Joseph  Mcbride",
@@ -240373,7 +240634,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4099
+      "rank": 4105
     },
     {
       "name": "John Bishop",
@@ -240409,7 +240670,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4100
+      "rank": 4106
     },
     {
       "name": "Joshua  Fisher",
@@ -240445,7 +240706,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4101
+      "rank": 4107
     },
     {
       "name": "Jimmy Harris",
@@ -240490,7 +240751,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4102
+      "rank": 4108
     },
     {
       "name": "Travis Luke Dismore",
@@ -240526,7 +240787,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4103
+      "rank": 4109
     },
     {
       "name": "Rueben  Lombard",
@@ -240562,7 +240823,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4104
+      "rank": 4110
     },
     {
       "name": "Corban Lombard",
@@ -240598,7 +240859,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4105
+      "rank": 4111
     },
     {
       "name": "Jacob McGaha",
@@ -240634,7 +240895,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4106
+      "rank": 4112
     },
     {
       "name": "Jared Bellows",
@@ -240670,7 +240931,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4107
+      "rank": 4113
     },
     {
       "name": "Maximilian Auers",
@@ -240706,7 +240967,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4108
+      "rank": 4114
     },
     {
       "name": "Nicholas Gentile",
@@ -240742,7 +241003,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4109
+      "rank": 4115
     },
     {
       "name": "Chang-Cing Yeh",
@@ -240778,7 +241039,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4110
+      "rank": 4116
     },
     {
       "name": "Zach Lopez",
@@ -240814,7 +241075,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4111
+      "rank": 4117
     },
     {
       "name": "Michael Smith",
@@ -240850,7 +241111,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4112
+      "rank": 4118
     },
     {
       "name": "Corey Smith",
@@ -240886,7 +241147,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4113
+      "rank": 4119
     },
     {
       "name": "Connor Monaghan",
@@ -240922,7 +241183,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4114
+      "rank": 4120
     },
     {
       "name": "Jack Richardson",
@@ -240958,7 +241219,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4115
+      "rank": 4121
     },
     {
       "name": "Sam Grover",
@@ -240994,7 +241255,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4116
+      "rank": 4122
     },
     {
       "name": "Andrew Wilson",
@@ -241030,7 +241291,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4117
+      "rank": 4123
     },
     {
       "name": "Joe Page",
@@ -241066,7 +241327,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4118
+      "rank": 4124
     },
     {
       "name": "Seth Martin",
@@ -241102,7 +241363,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4119
+      "rank": 4125
     },
     {
       "name": "Roberta Oliveira",
@@ -241138,7 +241399,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4120
+      "rank": 4126
     },
     {
       "name": "Tamara  Virginio",
@@ -241174,7 +241435,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4121
+      "rank": 4127
     },
     {
       "name": "Tyrone Seaton-Smith",
@@ -241210,7 +241471,7 @@
           "bonus": 0
         }
       ],
-      "rank": 4122
+      "rank": 4128
     },
     {
       "name": "Juvan Bornman",
@@ -241246,7 +241507,691 @@
           "bonus": 0
         }
       ],
-      "rank": 4123
+      "rank": 4129
+    },
+    {
+      "name": "Joshua Smith",
+      "firstName": "Joshua",
+      "lastName": "Smith",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 1 (Men)",
+          "year": 2025,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4130
+    },
+    {
+      "name": "Rick Long",
+      "firstName": "Rick",
+      "lastName": "Long",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4131
+    },
+    {
+      "name": "Joshua Rucker",
+      "firstName": "Joshua",
+      "lastName": "Rucker",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
+          "rank": 3,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4132
+    },
+    {
+      "name": "Peter Linnett",
+      "firstName": "Peter",
+      "lastName": "Linnett",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
+          "rank": 5,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4133
+    },
+    {
+      "name": "Alexander Espino",
+      "firstName": "Alexander",
+      "lastName": "Espino",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Men)",
+          "year": 2025,
+          "rank": 6,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4134
+    },
+    {
+      "name": "Luke Spires",
+      "firstName": "Luke",
+      "lastName": "Spires",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Junior World Championship (Men)",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4135
+    },
+    {
+      "name": "Aidric Liljestrand",
+      "firstName": "Aidric",
+      "lastName": "Liljestrand",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Junior World Championship (Men)",
+          "year": 2026,
+          "rank": 3,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4136
+    },
+    {
+      "name": "Ryder Joy",
+      "firstName": "Ryder",
+      "lastName": "Joy",
+      "country": "CAN",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Junior World Championship (Men)",
+          "year": 2026,
+          "rank": 4,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4137
+    },
+    {
+      "name": "Eli Kemp",
+      "firstName": "Eli",
+      "lastName": "Kemp",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4138
+    },
+    {
+      "name": "Bubba Pritchett",
+      "firstName": "Bubba",
+      "lastName": "Pritchett",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 3,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4139
+    },
+    {
+      "name": "Jack Livingston",
+      "firstName": "Jack",
+      "lastName": "Livingston",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 4,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4140
+    },
+    {
+      "name": "Caleb Zimmerman",
+      "firstName": "Caleb",
+      "lastName": "Zimmerman",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 5,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4141
+    },
+    {
+      "name": "Liam Stringer",
+      "firstName": "Liam",
+      "lastName": "Stringer",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 6,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4142
+    },
+    {
+      "name": "Gerry Morton",
+      "firstName": "Gerry",
+      "lastName": "Morton",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 7,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4143
+    },
+    {
+      "name": "Isaac Martin",
+      "firstName": "Isaac",
+      "lastName": "Martin",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 8,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4144
+    },
+    {
+      "name": "Jackson Eggink",
+      "firstName": "Jackson",
+      "lastName": "Eggink",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 9,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4145
+    },
+    {
+      "name": "Zachary Graziano",
+      "firstName": "Zachary",
+      "lastName": "Graziano",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 10,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4146
+    },
+    {
+      "name": "Evan Hessamfar",
+      "firstName": "Evan",
+      "lastName": "Hessamfar",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 0,
+      "winRate": 0,
+      "podiumRate": 0,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Men)",
+          "year": 2026,
+          "rank": 11,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4147
+    },
+    {
+      "name": "Mayson  Hammonds",
+      "firstName": "Mayson",
+      "lastName": " Hammonds",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 13-15 World Championship (Men)",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 4148
     }
   ],
   "women": [
@@ -263697,6 +264642,258 @@
       "rank": 461
     },
     {
+      "name": "Carly Poyser",
+      "firstName": "Carly",
+      "lastName": "Poyser",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 1 (Women)",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 462
+    },
+    {
+      "name": "Erin Harris",
+      "firstName": "Erin",
+      "lastName": "Harris",
+      "country": "IRL",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Standing 2 (Women)",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 463
+    },
+    {
+      "name": "Gemma Kemble-Stephenson",
+      "firstName": "Gemma",
+      "lastName": "Kemble-Stephenson",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 1 (Women)",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 464
+    },
+    {
+      "name": "Louise Greer",
+      "firstName": "Louise",
+      "lastName": "Greer",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2025",
+      "startYear": 2025,
+      "endYear": 2025,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2025 OSG Adaptive World Championship-Seated 2 (Women)",
+          "year": 2025,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 465
+    },
+    {
+      "name": "Caitlin  McArdle",
+      "firstName": "Caitlin",
+      "lastName": " McArdle",
+      "country": "GBR",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Junior World Championship (Women)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 466
+    },
+    {
+      "name": "Annabelle Lynn",
+      "firstName": "Annabelle",
+      "lastName": "Lynn",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 13-15 World Championship (Women)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 467
+    },
+    {
+      "name": "Faith DeFrancisco",
+      "firstName": "Faith",
+      "lastName": "DeFrancisco",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 1,
+      "totalPodiums": 1,
+      "winRate": 100,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Women)",
+          "year": 2026,
+          "rank": 1,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 468
+    },
+    {
       "name": "Leila Amirbekian",
       "firstName": "Leila",
       "lastName": "Amirbekian",
@@ -263730,7 +264927,7 @@
           "bonus": 0
         }
       ],
-      "rank": 462
+      "rank": 469
     },
     {
       "name": "Victoria Yakovenko",
@@ -263766,7 +264963,7 @@
           "bonus": 0
         }
       ],
-      "rank": 463
+      "rank": 470
     },
     {
       "name": "Nataliya Kuznetsova",
@@ -263802,7 +264999,7 @@
           "bonus": 0
         }
       ],
-      "rank": 464
+      "rank": 471
     },
     {
       "name": "Olga Yaremyuk",
@@ -263838,7 +265035,7 @@
           "bonus": 0
         }
       ],
-      "rank": 465
+      "rank": 472
     },
     {
       "name": "Kseniya Baturina",
@@ -263874,7 +265071,7 @@
           "bonus": 0
         }
       ],
-      "rank": 466
+      "rank": 473
     },
     {
       "name": "Salla Romo",
@@ -263910,7 +265107,7 @@
           "bonus": 0
         }
       ],
-      "rank": 467
+      "rank": 474
     },
     {
       "name": "Annika Karhu",
@@ -263946,7 +265143,7 @@
           "bonus": 0
         }
       ],
-      "rank": 468
+      "rank": 475
     },
     {
       "name": "Sari Paukkunen",
@@ -263982,7 +265179,7 @@
           "bonus": 0
         }
       ],
-      "rank": 469
+      "rank": 476
     },
     {
       "name": "Bea Enholm",
@@ -264018,7 +265215,7 @@
           "bonus": 0
         }
       ],
-      "rank": 470
+      "rank": 477
     },
     {
       "name": "Piia Schulte",
@@ -264054,7 +265251,7 @@
           "bonus": 0
         }
       ],
-      "rank": 471
+      "rank": 478
     },
     {
       "name": "Esther Waqa",
@@ -264090,7 +265287,7 @@
           "bonus": 0
         }
       ],
-      "rank": 472
+      "rank": 479
     },
     {
       "name": "Christina Ualesi",
@@ -264126,7 +265323,7 @@
           "bonus": 0
         }
       ],
-      "rank": 473
+      "rank": 480
     },
     {
       "name": "Nerisa Utailesolo",
@@ -264171,7 +265368,7 @@
           "bonus": 0
         }
       ],
-      "rank": 474
+      "rank": 481
     },
     {
       "name": "Nime Tupuola",
@@ -264216,7 +265413,7 @@
           "bonus": 0
         }
       ],
-      "rank": 475
+      "rank": 482
     },
     {
       "name": "Rayanna Jackson",
@@ -264252,7 +265449,7 @@
           "bonus": 0
         }
       ],
-      "rank": 476
+      "rank": 483
     },
     {
       "name": "Abigail Rapana",
@@ -264288,7 +265485,7 @@
           "bonus": 0
         }
       ],
-      "rank": 477
+      "rank": 484
     },
     {
       "name": "Monique Hougaard",
@@ -264333,7 +265530,7 @@
           "bonus": 0
         }
       ],
-      "rank": 478
+      "rank": 485
     },
     {
       "name": "Louise Faber",
@@ -264378,7 +265575,7 @@
           "bonus": 0
         }
       ],
-      "rank": 479
+      "rank": 486
     },
     {
       "name": "Peiyin Liou",
@@ -264414,7 +265611,7 @@
           "bonus": 0
         }
       ],
-      "rank": 480
+      "rank": 487
     },
     {
       "name": "Kim Best",
@@ -264450,7 +265647,7 @@
           "bonus": 0
         }
       ],
-      "rank": 481
+      "rank": 488
     },
     {
       "name": "Nicole Gruber",
@@ -264486,7 +265683,7 @@
           "bonus": 0
         }
       ],
-      "rank": 482
+      "rank": 489
     },
     {
       "name": "Kiri Lawrence",
@@ -264522,7 +265719,7 @@
           "bonus": 0
         }
       ],
-      "rank": 483
+      "rank": 490
     },
     {
       "name": "Shiree Walkinshaw",
@@ -264558,7 +265755,7 @@
           "bonus": 0
         }
       ],
-      "rank": 484
+      "rank": 491
     },
     {
       "name": "Shalom Lima",
@@ -264594,7 +265791,7 @@
           "bonus": 0
         }
       ],
-      "rank": 485
+      "rank": 492
     },
     {
       "name": "Nicole Lindsay",
@@ -264630,7 +265827,7 @@
           "bonus": 0
         }
       ],
-      "rank": 486
+      "rank": 493
     },
     {
       "name": "Berglind Rós Bergsdóttir",
@@ -264666,7 +265863,7 @@
           "bonus": 0
         }
       ],
-      "rank": 487
+      "rank": 494
     },
     {
       "name": "Erika Jónsdóttir",
@@ -264702,7 +265899,7 @@
           "bonus": 0
         }
       ],
-      "rank": 488
+      "rank": 495
     },
     {
       "name": "Anna Björk Hjaltadóttir",
@@ -264738,7 +265935,7 @@
           "bonus": 0
         }
       ],
-      "rank": 489
+      "rank": 496
     },
     {
       "name": "Sigrún Jóhannsdóttir",
@@ -264774,7 +265971,7 @@
           "bonus": 0
         }
       ],
-      "rank": 490
+      "rank": 497
     },
     {
       "name": "Hildur Inga Rós Gudmundsdóttir",
@@ -264810,7 +266007,7 @@
           "bonus": 0
         }
       ],
-      "rank": 491
+      "rank": 498
     },
     {
       "name": "Birna Ármey",
@@ -264846,7 +266043,7 @@
           "bonus": 0
         }
       ],
-      "rank": 492
+      "rank": 499
     },
     {
       "name": "Kirsty Robathan-Smith",
@@ -264891,7 +266088,7 @@
           "bonus": 0
         }
       ],
-      "rank": 493
+      "rank": 500
     },
     {
       "name": "Sarah Jones",
@@ -264927,7 +266124,7 @@
           "bonus": 0
         }
       ],
-      "rank": 494
+      "rank": 501
     },
     {
       "name": "Naomi Zimba",
@@ -264972,7 +266169,7 @@
           "bonus": 0
         }
       ],
-      "rank": 495
+      "rank": 502
     },
     {
       "name": "Vimbai Goba",
@@ -265008,7 +266205,7 @@
           "bonus": 0
         }
       ],
-      "rank": 496
+      "rank": 503
     },
     {
       "name": "Regina Jonga",
@@ -265044,7 +266241,7 @@
           "bonus": 0
         }
       ],
-      "rank": 497
+      "rank": 504
     },
     {
       "name": "Loveness Chibuye",
@@ -265080,7 +266277,7 @@
           "bonus": 0
         }
       ],
-      "rank": 498
+      "rank": 505
     },
     {
       "name": "Kavuyi Mubanga",
@@ -265116,7 +266313,43 @@
           "bonus": 0
         }
       ],
-      "rank": 499
+      "rank": 506
+    },
+    {
+      "name": "Afton  Kesler",
+      "firstName": "Afton",
+      "lastName": " Kesler",
+      "country": "USA",
+      "goatScore": 0,
+      "totalShows": 1,
+      "evaluatedCount": 1,
+      "totalWins": 0,
+      "totalPodiums": 1,
+      "winRate": 0,
+      "podiumRate": 100,
+      "wsmWins": 0,
+      "wsmPodiums": 0,
+      "ascWins": 0,
+      "smoeWins": 0,
+      "rogueWins": 0,
+      "esmWins": 0,
+      "majorTitles": 0,
+      "activeYears": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "era": "New Era (2020–Present)",
+      "topShows": [
+        {
+          "contest": "2026 OSG Teen 16-18 World Championship (Women)",
+          "year": 2026,
+          "rank": 2,
+          "difficulty": 0,
+          "points": 0,
+          "basePlacementPts": 0,
+          "bonus": 0
+        }
+      ],
+      "rank": 507
     }
   ]
 }
