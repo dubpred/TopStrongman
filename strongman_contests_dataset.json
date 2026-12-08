@@ -200452,5 +200452,266 @@
         "score": 7.0
       }
     ]
+  },
+  {
+    "contest_id": 3299,
+    "contest_name": "2026 Strongman Cup",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3299/2026-strongman-cup",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mateusz Kieliszkowski",
+        "country": "POL",
+        "score": 28.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Oskar Ziółkowski",
+        "country": "POL",
+        "score": 21.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Robert Cyrwus",
+        "country": "POL",
+        "score": 20.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Łukasz Kracik",
+        "country": "POL",
+        "score": 15.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Marcin Darga",
+        "country": "POL",
+        "score": 11.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Mateusz Ferenc",
+        "country": "POL",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3300,
+    "contest_name": "2026 Masters U105 World's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3300/2026-masters-u105-worlds-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chris Schwandt",
+        "country": "USA",
+        "score": 57.0
+      },
+      {
+        "rank": "2",
+        "person_name": "John Doyle",
+        "country": "USA",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Damon Curtis",
+        "country": "USA",
+        "score": 40.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Andy McCulloch",
+        "country": "GBR",
+        "score": 38.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Mark Cummins",
+        "country": "GBR",
+        "score": 29.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Stuart Basford",
+        "country": "GBR",
+        "score": 26.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Mateusz Ferenc",
+        "country": "POL",
+        "score": 25.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Nathan Novak",
+        "country": "TWN",
+        "score": 24.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Mark Pearson",
+        "country": "GBR",
+        "score": 22.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Sam Collopy",
+        "country": "USA",
+        "score": 20.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3301,
+    "contest_name": "2026 OSG Men's Masters U105 Qualifiers",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3301/2026-osg-mens-masters-u105-qualifiers",
+    "total_competitors": 23,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chris Schwandt",
+        "country": "USA",
+        "score": 91.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Damon Curtis",
+        "country": "USA",
+        "score": 81.0
+      },
+      {
+        "rank": "3",
+        "person_name": "John Doyle",
+        "country": "USA",
+        "score": 80.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Nathan Novak",
+        "country": "TWN",
+        "score": 67.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Andy McCulloch",
+        "country": "GBR",
+        "score": 65.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Mark Cummins",
+        "country": "GBR",
+        "score": 65.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Mateusz Ferenc",
+        "country": "POL",
+        "score": 63.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Sam Collopy",
+        "country": "USA",
+        "score": 58.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Stuart Basford",
+        "country": "GBR",
+        "score": 56.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Mark Pearson",
+        "country": "GBR",
+        "score": 55.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Blake Dedas",
+        "country": "USA",
+        "score": 52.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Skye Olsen",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Luke  Parsons",
+        "country": "AUS",
+        "score": 46.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Josh Pinkerton",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Cesar Lopez",
+        "country": "USA",
+        "score": 36.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Brendan Swengros",
+        "country": "USA",
+        "score": 34.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Jordan Knox",
+        "country": "USA",
+        "score": 33.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Alfonso Cabello",
+        "country": "MEX",
+        "score": 23.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Kenny Olmeda",
+        "country": "USA",
+        "score": 22.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Matt Powell",
+        "country": "USA",
+        "score": 22.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Thomas Rountree",
+        "country": "USA",
+        "score": 20.5
+      },
+      {
+        "rank": "22",
+        "person_name": "Gord Grimolfson",
+        "country": "CAN",
+        "score": 9.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Michael Weiner",
+        "country": "USA",
+        "score": 2.0
+      }
+    ]
   }
 ]
