@@ -200713,5 +200713,194 @@
         "score": 2.0
       }
     ]
+  },
+  {
+    "contest_id": 3302,
+    "contest_name": "2026 Masters 50+ World's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3302/2026-masters-50-worlds-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chad Michelitch",
+        "country": "USA",
+        "score": 53.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sean McFadden",
+        "country": "USA",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "George Pearson",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Richard Birchmore",
+        "country": "GBR",
+        "score": 44.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Mark Felix",
+        "country": "GBR",
+        "score": 42.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jason Stordahl",
+        "country": "USA",
+        "score": 37.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Bob Casalnova",
+        "country": "USA",
+        "score": 30.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ken McClelland",
+        "country": "USA",
+        "score": 30.0
+      },
+      {
+        "rank": "9",
+        "person_name": "John Kelly",
+        "country": "USA",
+        "score": 25.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Shane Jensen",
+        "country": "RSA",
+        "score": 19.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Ted Dreaver",
+        "country": "USA",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3303,
+    "contest_name": "2026 OSG Men's Masters 50+ Qualifiers",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3303/2026-osg-mens-masters-50-qualifiers",
+    "total_competitors": 15,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chad Michelitch",
+        "country": "USA",
+        "score": 50.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Richard Birchmore",
+        "country": "GBR",
+        "score": 47.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sean McFadden",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Ken McClelland",
+        "country": "USA",
+        "score": 45.0
+      },
+      {
+        "rank": "5",
+        "person_name": "George Pearson",
+        "country": "USA",
+        "score": 44.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Mark Felix",
+        "country": "GBR",
+        "score": 42.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jason Stordahl",
+        "country": "USA",
+        "score": 35.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Bob Casalnova",
+        "country": "USA",
+        "score": 31.0
+      },
+      {
+        "rank": "9",
+        "person_name": "John Kelly",
+        "country": "USA",
+        "score": 27.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Ted Dreaver",
+        "country": "USA",
+        "score": 23.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Shane Jensen",
+        "country": "RSA",
+        "score": 23.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Alan O'Connor",
+        "country": "GBR",
+        "score": 19.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Mike Kromer",
+        "country": "USA",
+        "score": 19.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Daniel Yexley",
+        "country": "GBR",
+        "score": 18.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Kirk McLaughlin",
+        "country": "USA",
+        "score": 2.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3305,
+    "contest_name": "2026 OSG Men's U80 Qualifiers",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3305/2026-osg-mens-u80-qualifiers",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "-",
+        "person_name": "Cameron Hutchison",
+        "country": "USA",
+        "score": 32.0
+      }
+    ]
   }
 ]
