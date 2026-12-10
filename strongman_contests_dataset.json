@@ -200902,5 +200902,1394 @@
         "score": 32.0
       }
     ]
+  },
+  {
+    "contest_id": 3306,
+    "contest_name": "2025 OSG Junior U105 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3306/2025-osg-junior-u105-world-championship",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Alfie Sharplin",
+        "country": "GBR",
+        "score": 31.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sabastian Dietrich",
+        "country": "USA",
+        "score": 25.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Landon Brown",
+        "country": "USA",
+        "score": 24.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Nate White",
+        "country": "USA",
+        "score": 22.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Andrew Gauthier",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Justin Venable",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Riccardo  Graziosi",
+        "country": "ITA",
+        "score": 8.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Carter Laing",
+        "country": "GBR",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3307,
+    "contest_name": "2025 OSG Junior World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3307/2025-osg-junior-world-championship-men",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Broden Westover",
+        "country": "USA",
+        "score": 18.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Xavier McDougal",
+        "country": "USA",
+        "score": 16.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sabastian  Karabinis",
+        "country": "USA",
+        "score": 10.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mathis Ricchiuti",
+        "country": "FRA",
+        "score": 10.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jonathon McCleskey",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3308,
+    "contest_name": "2025 OSG Junior World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3308/2025-osg-junior-world-championship-women",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cheyenne Ruiz",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3309,
+    "contest_name": "2025 OSG Teen 13-15 World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3309/2025-osg-teen-13-15-world-championship-men",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "4",
+        "person_name": "Titus Haynes",
+        "country": "USA",
+        "score": 4.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Ruud Holleman",
+        "country": "NED",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3310,
+    "contest_name": "2025 OSG Teen 13-15 World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3310/2025-osg-teen-13-15-world-championship-women",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Annabelle Lynn",
+        "country": "USA",
+        "score": 6.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Azaria Horton",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3311,
+    "contest_name": "2025 OSG Teen 16-18 U105 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3311/2025-osg-teen-16-18-u105-world-championship",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Henry Millard",
+        "country": "USA",
+        "score": 18.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Shawn  Turner",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Owen Dion",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jose Tawil",
+        "country": "USA",
+        "score": 8.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Mathis Debray",
+        "country": "FRA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3312,
+    "contest_name": "2025 OSG Teen 16-18 World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3312/2025-osg-teen-16-18-world-championship-men",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jesse  Ilvonen",
+        "country": "FIN",
+        "score": 37.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Bubba Pritchett",
+        "country": "USA",
+        "score": 31.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Alexander Skirukha",
+        "country": "CAN",
+        "score": 31.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Keano de La Roij",
+        "country": "NED",
+        "score": 29.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jack Livingston",
+        "country": "USA",
+        "score": 24.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Broc Schug",
+        "country": "USA",
+        "score": 20.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Toby von Bargen",
+        "country": "USA",
+        "score": 17.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Gerry Morton",
+        "country": "USA",
+        "score": 17.0
+      },
+      {
+        "rank": "9",
+        "person_name": "James Werry",
+        "country": "CAN",
+        "score": 10.0
+      },
+      {
+        "rank": "10",
+        "person_name": "William Russell",
+        "country": "AUS",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3313,
+    "contest_name": "2025 OSG Teen 16-18 World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3313/2025-osg-teen-16-18-world-championship-women",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Caitlin  McArdle",
+        "country": "GBR",
+        "score": 12.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Afton  Kesler",
+        "country": "USA",
+        "score": 8.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sophia Frias",
+        "country": "USA",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3314,
+    "contest_name": "2024 OSG Junior U105 World Championship",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3314/2024-osg-junior-u105-world-championship",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cai Hepner",
+        "country": "USA",
+        "score": 34.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Kael Poulsen",
+        "country": "USA",
+        "score": 33.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Thomas Bjorvig",
+        "country": "NOR",
+        "score": 24.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Carter Laing",
+        "country": "GBR",
+        "score": 23.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Mason Smith",
+        "country": "USA",
+        "score": 19.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Nate White",
+        "country": "USA",
+        "score": 14.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Michael Madewell",
+        "country": "USA",
+        "score": 11.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Sabastian Dietrich",
+        "country": "USA",
+        "score": 11.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Nicholas Arcila",
+        "country": "USA",
+        "score": 7.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3315,
+    "contest_name": "2024 OSG Junior World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3315/2024-osg-junior-world-championship-men",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cole Bolton",
+        "country": "USA",
+        "score": 36.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Alfie Poyser",
+        "country": "GBR",
+        "score": 33.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Landon Whitt",
+        "country": "USA",
+        "score": 33.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Wiktor Kijak",
+        "country": "POL",
+        "score": 27.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Christian Suggs",
+        "country": "USA",
+        "score": 25.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Kenan Miller",
+        "country": "USA",
+        "score": 18.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Aedan Adams",
+        "country": "USA",
+        "score": 16.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Philip Birchfield",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Chris Lavasseur",
+        "country": "USA",
+        "score": 9.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Cody Adams",
+        "country": "USA",
+        "score": 8.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3316,
+    "contest_name": "2024 OSG Junior World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3316/2024-osg-junior-world-championship-women",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Olivia Hoyem",
+        "country": "CAN",
+        "score": 11.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Renata Raciti",
+        "country": "ITA",
+        "score": 7.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Kathryn Marcet",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3317,
+    "contest_name": "2024 OSG Teen 13-15 World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3317/2024-osg-teen-13-15-world-championship-men",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Henry Millard",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Bosco Penner",
+        "country": "CAN",
+        "score": 7.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Emmett Flinsch",
+        "country": "USA",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3318,
+    "contest_name": "2024 OSG Teen 13-15 World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3318/2024-osg-teen-13-15-world-championship-women",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sophia Frias",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3319,
+    "contest_name": "2024 OSG Teen 16-18 World Championship (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3319/2024-osg-teen-16-18-world-championship-men",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Alexander Skirukha",
+        "country": "CAN",
+        "score": 35.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Bubba Pritchett",
+        "country": "USA",
+        "score": 32.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Shaun Boshoff",
+        "country": "RSA",
+        "score": 29.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Sabastian  Karabinis",
+        "country": "USA",
+        "score": 28.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerry Morton",
+        "country": "USA",
+        "score": 21.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Christian McManus",
+        "country": "USA",
+        "score": 19.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Darren Pottek",
+        "country": "RSA",
+        "score": 18.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Riccardo  Graziosi",
+        "country": "ITA",
+        "score": 12.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Connor Gilbertson",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Shawn  Turner",
+        "country": "USA",
+        "score": 8.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3320,
+    "contest_name": "2024 OSG Teen 16-18 World Championship (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3320/2024-osg-teen-16-18-world-championship-women",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cheyenne Ruiz",
+        "country": "USA",
+        "score": 18.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Samantha Davis",
+        "country": "USA",
+        "score": 18.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jessica Gray",
+        "country": "CAN",
+        "score": 12.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mackenzie Ingram",
+        "country": "USA",
+        "score": 8.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Rae McClain",
+        "country": "USA",
+        "score": 2.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3321,
+    "contest_name": "2024 U105 Olympic City Pro-Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3321/2024-u105-olympic-city-pro-am",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Christopher Otero",
+        "country": "USA",
+        "score": 41.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jack Turner",
+        "country": "USA",
+        "score": 39.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Damon Curtis",
+        "country": "USA",
+        "score": 36.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Blake Hoffman",
+        "country": "USA",
+        "score": 23.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jesse Castens",
+        "country": "USA",
+        "score": 21.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Servando Marroquin",
+        "country": "MEX",
+        "score": 20.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Spencer Hise",
+        "country": "USA",
+        "score": 19.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jacob  McBride",
+        "country": "USA",
+        "score": 15.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3322,
+    "contest_name": "2026 Phalanx Strongman Classic Pro/Am (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3322/2026-phalanx-strongman-classic-pro-am-women",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Krystal Krause",
+        "country": "USA",
+        "score": 22.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Porshia  Birdsley",
+        "country": "USA",
+        "score": 20.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Evelyn Valdez",
+        "country": "USA",
+        "score": 9.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mary Clark-Kuebler",
+        "country": "USA",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3323,
+    "contest_name": "2026 Phalanx Strongman Classic Pro/Am (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3323/2026-phalanx-strongman-classic-pro-am-men",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 50.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Viktor Lingman",
+        "country": "SWE",
+        "score": 48.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Gary Loyd",
+        "country": "USA",
+        "score": 43.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Gregory Richardson",
+        "country": "USA",
+        "score": 42.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Blake  Taylor",
+        "country": "USA",
+        "score": 37.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Xavier Wissman",
+        "country": "USA",
+        "score": 30.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Jesus  Bobadilla",
+        "country": "USA",
+        "score": 30.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Broden Westover",
+        "country": "USA",
+        "score": 21.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Joshua Rudd",
+        "country": "USA",
+        "score": 8.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Mason Harper",
+        "country": "USA",
+        "score": 6.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3324,
+    "contest_name": "2026 Rocky Mountain Pro/Am (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3324/2026-rocky-mountain-pro-am-men",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 12.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Quinten Holley",
+        "country": "USA",
+        "score": 10.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Drew Lutes",
+        "country": "USA",
+        "score": 7.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3325,
+    "contest_name": "2026 Rocky Mountain Pro/Am (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3325/2026-rocky-mountain-pro-am-women",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Kelly Lamb",
+        "country": "USA",
+        "score": 18.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Martha Tevita",
+        "country": "AUS",
+        "score": 14.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Angelica  DeFranco",
+        "country": "USA",
+        "score": 5.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Kaci Jenkins",
+        "country": "USA",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3326,
+    "contest_name": "2026 U73 Rocky Mountain Pro/Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3326/2026-u73-rocky-mountain-pro-am",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Porshia  Birdsley",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Kelsie Sherman",
+        "country": "USA",
+        "score": 6.0
+      },
+      {
+        "rank": "3",
+        "person_name": "MaKayla Probst",
+        "country": "USA",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3327,
+    "contest_name": "2026 U90 Rocky Mountain Pro/Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3327/2026-u90-rocky-mountain-pro-am",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cameron Hutchison",
+        "country": "USA",
+        "score": 16.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tyler Ramsey",
+        "country": "USA",
+        "score": 14.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Kirk Weldon",
+        "country": "USA",
+        "score": 10.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Sammie Cowgill",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3328,
+    "contest_name": "2025 Olympic City Pro-Am (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3328/2025-olympic-city-pro-am-men",
+    "total_competitors": 22,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dan McGuire",
+        "country": "USA",
+        "score": 101.0
+      },
+      {
+        "rank": "2",
+        "person_name": "CJ Allen",
+        "country": "USA",
+        "score": 99.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Trotter Barringer",
+        "country": "USA",
+        "score": 86.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Turner",
+        "country": "USA",
+        "score": 79.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Christopher Olive",
+        "country": "USA",
+        "score": 77.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Tyler Collins",
+        "country": "USA",
+        "score": 74.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Alex Kelley",
+        "country": "USA",
+        "score": 74.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tyler Horsley",
+        "country": "USA",
+        "score": 73.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Jonathan Kilen",
+        "country": "USA",
+        "score": 63.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Josh Hale",
+        "country": "USA",
+        "score": 61.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Quinten Holley",
+        "country": "USA",
+        "score": 61.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Joshua Bonsworth",
+        "country": "USA",
+        "score": 60.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Anthony SanLorenzo",
+        "country": "USA",
+        "score": 59.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Nicholas Gentile",
+        "country": "USA",
+        "score": 56.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Josue Elias",
+        "country": "USA",
+        "score": 48.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Ryan Schulman",
+        "country": "USA",
+        "score": 31.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Hunter Bergeron",
+        "country": "USA",
+        "score": 27.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Brendan Walters",
+        "country": "USA",
+        "score": 23.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Matt Webb",
+        "country": "USA",
+        "score": 19.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Trent Carnahan",
+        "country": "USA",
+        "score": 16.5
+      },
+      {
+        "rank": "21",
+        "person_name": "Saimasina Burgess",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "22",
+        "person_name": "Beau Bathery",
+        "country": "USA",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3329,
+    "contest_name": "2025 U105 Olympic City Pro-Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3329/2025-u105-olympic-city-pro-am",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Gabe Deal",
+        "country": "USA",
+        "score": 60.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Tyler Pruitt",
+        "country": "USA",
+        "score": 53.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Harrelson",
+        "country": "USA",
+        "score": 51.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jesse Castens",
+        "country": "USA",
+        "score": 47.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Matt Powell",
+        "country": "USA",
+        "score": 46.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Blake Hoffman",
+        "country": "USA",
+        "score": 45.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jordan Lamgo",
+        "country": "USA",
+        "score": 30.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Spencer Edging",
+        "country": "USA",
+        "score": 29.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Ethan Atkins",
+        "country": "USA",
+        "score": 22.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Evan Gamboa",
+        "country": "USA",
+        "score": 17.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Ches Denison",
+        "country": "USA",
+        "score": 16.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Nicholas Hovanec",
+        "country": "USA",
+        "score": 13.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Miguel Lebaron",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3330,
+    "contest_name": "2025 Olympic City Pro-Am (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3330/2025-olympic-city-pro-am-women",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jackie Rhodes",
+        "country": "USA",
+        "score": 53.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Allyson Abbs",
+        "country": "USA",
+        "score": 39.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Taylor Doxey",
+        "country": "USA",
+        "score": 38.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Stacy Burr",
+        "country": "USA",
+        "score": 34.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Trisha Mank",
+        "country": "USA",
+        "score": 30.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Lydia Wallace",
+        "country": "USA",
+        "score": 26.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Kim Scott",
+        "country": "USA",
+        "score": 23.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Jesi Niebuhr",
+        "country": "USA",
+        "score": 19.5
+      },
+      {
+        "rank": "9",
+        "person_name": "McKenna Neeb",
+        "country": "USA",
+        "score": 18.5
+      },
+      {
+        "rank": "10",
+        "person_name": "KaTarra Taylor",
+        "country": "USA",
+        "score": 14.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Angelica  DeFranco",
+        "country": "USA",
+        "score": 1.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3331,
+    "contest_name": "2025 U64 Olympic City Pro-Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3331/2025-u64-olympic-city-pro-am",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Kristin Ellis",
+        "country": "USA",
+        "score": 14.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Carly Andrus",
+        "country": "USA",
+        "score": 9.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Cat Bechtold",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3332,
+    "contest_name": "2026 Las Vegas Strongest Pro/Am",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3332/2026-las-vegas-strongest-pro-am",
+    "total_competitors": 29,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Martel Johnson",
+        "country": "USA",
+        "score": 132.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Dillon Gartner",
+        "country": "USA",
+        "score": 123.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Benjamin Ripa",
+        "country": "USA",
+        "score": 118.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Gregory Richardson",
+        "country": "USA",
+        "score": 113.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Joel Alexander",
+        "country": "USA",
+        "score": 110.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Drew Wert",
+        "country": "USA",
+        "score": 106.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Landon Whitt",
+        "country": "USA",
+        "score": 100.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jordan  Peil",
+        "country": "USA",
+        "score": 95.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Morgan Hill",
+        "country": "USA",
+        "score": 93.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Anderson Aguiar",
+        "country": "BRA",
+        "score": 93.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Luke Badaracco",
+        "country": "USA",
+        "score": 90.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Adam Steiger",
+        "country": "USA",
+        "score": 88.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Jordan Frame",
+        "country": "USA",
+        "score": 87.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Cameron Hansen",
+        "country": "USA",
+        "score": 73.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Joseph DiCeglie",
+        "country": "USA",
+        "score": 72.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Justin Underhill",
+        "country": "USA",
+        "score": 69.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Keagan Crosswhite",
+        "country": "USA",
+        "score": 69.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Alexis Reyes",
+        "country": "USA",
+        "score": 68.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Lucas Taylor",
+        "country": "USA",
+        "score": 64.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Rodion Sucman",
+        "country": "MDA",
+        "score": 58.5
+      },
+      {
+        "rank": "21",
+        "person_name": "Emmanuel Frias",
+        "country": "USA",
+        "score": 52.0
+      },
+      {
+        "rank": "22",
+        "person_name": "David Clark",
+        "country": "USA",
+        "score": 48.5
+      },
+      {
+        "rank": "23",
+        "person_name": "Tyrel Finck",
+        "country": "USA",
+        "score": 40.5
+      },
+      {
+        "rank": "24",
+        "person_name": "Christopher Hutson",
+        "country": "USA",
+        "score": 35.0
+      },
+      {
+        "rank": "25",
+        "person_name": "Silas Thornton",
+        "country": "USA",
+        "score": 23.5
+      },
+      {
+        "rank": "26",
+        "person_name": "Alex Biddle",
+        "country": "USA",
+        "score": 21.0
+      },
+      {
+        "rank": "27",
+        "person_name": "Grant Bigley",
+        "country": "USA",
+        "score": 15.0
+      },
+      {
+        "rank": "28",
+        "person_name": "Jordan Mahaffey",
+        "country": "USA",
+        "score": 8.0
+      },
+      {
+        "rank": "29",
+        "person_name": "Brandon Campbell",
+        "country": "USA",
+        "score": 6.0
+      }
+    ]
   }
 ]
