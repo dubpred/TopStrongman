@@ -202291,5 +202291,758 @@
         "score": 6.0
       }
     ]
+  },
+  {
+    "contest_id": 3333,
+    "contest_name": "2003 Western Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3333/2003-western-canadas-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 42.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Alan Block",
+        "country": "CAN",
+        "score": 38.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Brad Provick",
+        "country": "CAN",
+        "score": 37.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Cory Gillespie",
+        "country": "CAN",
+        "score": 36.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Ed Brost",
+        "country": "CAN",
+        "score": 29.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Darrin Moody",
+        "country": "CAN",
+        "score": 23.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ryan Shewchuk",
+        "country": "CAN",
+        "score": 22.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Grant McReynolds",
+        "country": "CAN",
+        "score": 21.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Darren Cleave",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Derek Spence",
+        "country": "CAN",
+        "score": 10.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3334,
+    "contest_name": "2003 QuÃ©bec's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3334/2003-quebecs-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dominic Filiou",
+        "country": "CAN",
+        "score": 50.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 45.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 44.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 41.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Stéphane Boucher",
+        "country": "CAN",
+        "score": 38.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 34.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Yanick Normandin",
+        "country": "CAN",
+        "score": 32.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 27.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jean-Pierre Houle",
+        "country": "CAN",
+        "score": 26.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Dominic Bérubé",
+        "country": "CAN",
+        "score": 21.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Patrick Lemieux",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Roberto St-Pierre",
+        "country": "CAN",
+        "score": 16.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3335,
+    "contest_name": "2003 Ontario's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3335/2003-ontarios-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 53.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Steve Lozer",
+        "country": "CAN",
+        "score": 33.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 30.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 22.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Silverson",
+        "country": "CAN",
+        "score": 19.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Mark Lozer",
+        "country": "CAN",
+        "score": 18.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Richard Lyndon",
+        "country": "CAN",
+        "score": 18.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Rob Verkest",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Conor Kelly",
+        "country": "CAN",
+        "score": 15.0
+      },
+      {
+        "rank": "11",
+        "person_name": "José Plante",
+        "country": "CAN",
+        "score": 13.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3336,
+    "contest_name": "2003 Atlantic Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3336/2003-atlantic-canadas-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Shane Murphy",
+        "country": "CAN",
+        "score": 57.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Brad Carty",
+        "country": "CAN",
+        "score": 50.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jonathan Hickey",
+        "country": "CAN",
+        "score": 44.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Wayne Arnburg",
+        "country": "CAN",
+        "score": 43.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Troy MacCallum",
+        "country": "CAN",
+        "score": 41.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Al Wright",
+        "country": "CAN",
+        "score": 37.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Paul Gallant",
+        "country": "CAN",
+        "score": 28.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Tyler Hayes",
+        "country": "CAN",
+        "score": 23.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jason Mosher",
+        "country": "CAN",
+        "score": 21.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Scott Gallant",
+        "country": "CAN",
+        "score": 17.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Danny Deagle",
+        "country": "CAN",
+        "score": 12.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Sébastien Dugas",
+        "country": "CAN",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3337,
+    "contest_name": "2004 Ontario's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3337/2004-ontarios-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 58.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 53.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 49.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Peter Galer",
+        "country": "CAN",
+        "score": 39.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 37.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Mike Bade",
+        "country": "CAN",
+        "score": 36.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Len Elliott",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Conor Kelly",
+        "country": "CAN",
+        "score": 20.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Joe Montgomery",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Richard Lyndon",
+        "country": "CAN",
+        "score": 15.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Thom Lamb",
+        "country": "CAN",
+        "score": 14.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3338,
+    "contest_name": "2004 Atlantic Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3338/2004-atlantic-canadas-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Brad Carty",
+        "country": "CAN",
+        "score": 54.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Grant Connors",
+        "country": "CAN",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Shane Murphy",
+        "country": "CAN",
+        "score": 47.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Al Wright",
+        "country": "CAN",
+        "score": 43.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Chris MacRitchie",
+        "country": "CAN",
+        "score": 36.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Steve Wiseman",
+        "country": "CAN",
+        "score": 36.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Tim Pineo",
+        "country": "CAN",
+        "score": 31.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Jason Mosher",
+        "country": "CAN",
+        "score": 24.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Marcel Arsenault",
+        "country": "CAN",
+        "score": 19.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Peter Smith",
+        "country": "CAN",
+        "score": 19.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Chris Murray",
+        "country": "CAN",
+        "score": 15.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Ian Foulem",
+        "country": "CAN",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3339,
+    "contest_name": "2004 Western Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3339/2004-western-canadas-strongest-man",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Brad Provick",
+        "country": "CAN",
+        "score": 43.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 42.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Gino Castonguay",
+        "country": "CAN",
+        "score": 38.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Darren Cleave",
+        "country": "CAN",
+        "score": 35.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Darren Mehling",
+        "country": "CAN",
+        "score": 35.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Espey",
+        "country": "CAN",
+        "score": 25.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Travis Bloomer",
+        "country": "CAN",
+        "score": 21.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Scott Cummine",
+        "country": "CAN",
+        "score": 16.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Rob Kmet",
+        "country": "CAN",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3340,
+    "contest_name": "2004 QuÃ©bec's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3340/2004-quebecs-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 56.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Yanick Normandin",
+        "country": "CAN",
+        "score": 50.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 43.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 42.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Dominic Filiou",
+        "country": "CAN",
+        "score": 42.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 31.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Yves Beaudoin",
+        "country": "CAN",
+        "score": 24.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Martin Primeau",
+        "country": "CAN",
+        "score": 23.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Dominic Bérubé",
+        "country": "CAN",
+        "score": 18.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Stéphane Boucher",
+        "country": "CAN",
+        "score": 18.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Marc-André Goyette",
+        "country": "CAN",
+        "score": 14.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Yvon Longpré",
+        "country": "CAN",
+        "score": 12.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3341,
+    "contest_name": "2020 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3341/2020-new-zealands-strongest-man",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 58.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Colm Woulfe",
+        "country": "NZL",
+        "score": 52.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Stanley Cocker",
+        "country": "NZL",
+        "score": 51.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Nate Reed",
+        "country": "NZL",
+        "score": 33.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 30.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Anthony Konelio",
+        "country": "NZL",
+        "score": 23.5
+      },
+      {
+        "rank": "7",
+        "person_name": "David Nanai",
+        "country": "NZL",
+        "score": 19.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 14.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3342,
+    "contest_name": "2020 New Zealand's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3342/2020-new-zealands-strongest-woman",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Gabrielle Wichman",
+        "country": "NZL",
+        "score": 12.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Shayna Wirihana",
+        "country": "NZL",
+        "score": 11.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3343,
+    "contest_name": "2020 U105 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3343/2020-u105-new-zealands-strongest-man",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 59.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Stephen  Burnell",
+        "country": "NZL",
+        "score": 54.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Simpson",
+        "country": "NZL",
+        "score": 47.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Ben  Bowden",
+        "country": "NZL",
+        "score": 41.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Oliver Wilson",
+        "country": "NZL",
+        "score": 40.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Andrew Wain",
+        "country": "NZL",
+        "score": 37.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Callum McConachy",
+        "country": "NZL",
+        "score": 28.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Rich  Farrell",
+        "country": "NZL",
+        "score": 27.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Jack Thain",
+        "country": "NZL",
+        "score": 11.5
+      }
+    ]
   }
 ]

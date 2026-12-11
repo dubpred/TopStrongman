@@ -48979,7 +48979,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Fredrik",
     "Compititor_LName": "Johansson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -48991,7 +48991,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Marcus",
     "Compititor_LName": "Yngvesson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49003,7 +49003,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Cim",
     "Compititor_LName": "Johansson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49015,7 +49015,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Johan",
     "Compititor_LName": "Espenkrona",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49027,7 +49027,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Harley",
     "Compititor_LName": "Andersson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49039,7 +49039,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Fredrik",
     "Compititor_LName": "Svensson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49051,7 +49051,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Joel",
     "Compititor_LName": "Söderberg",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49063,7 +49063,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Jacob",
     "Compititor_LName": "Larsson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49075,7 +49075,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Jesper",
     "Compititor_LName": "Hansson",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -49087,7 +49087,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Joachim",
     "Compititor_LName": "Kvick",
-    "difficulty": 29.0,
+    "difficulty": 28.9,
     "country_code": "SWE",
     "division": "men"
   },
@@ -54201,126 +54201,6 @@
     "Compititor_LName": "Ginatulin",
     "difficulty": 23.3,
     "country_code": "RUS",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 1,
-    "Competitor_fName": "Dennis",
-    "Compititor_LName": "Kohlruss",
-    "difficulty": 23.0,
-    "country_code": "GER",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 2,
-    "Competitor_fName": "Ilya",
-    "Compititor_LName": "Khazov",
-    "difficulty": 23.0,
-    "country_code": "CYP",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 3,
-    "Competitor_fName": "Kevin",
-    "Compititor_LName": "Hazeleger",
-    "difficulty": 23.0,
-    "country_code": "NED",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 4,
-    "Competitor_fName": "Aurélien",
-    "Compititor_LName": "Le Jeune",
-    "difficulty": 23.0,
-    "country_code": "FRA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 5,
-    "Competitor_fName": "Jonathan",
-    "Compititor_LName": "Wulfert",
-    "difficulty": 23.0,
-    "country_code": "GER",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 6,
-    "Competitor_fName": "Jiří",
-    "Compititor_LName": "Dejmal",
-    "difficulty": 23.0,
-    "country_code": "CZE",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 7,
-    "Competitor_fName": "Juan",
-    "Compititor_LName": "Ferrer",
-    "difficulty": 23.0,
-    "country_code": "ESP",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 8,
-    "Competitor_fName": "Johan",
-    "Compititor_LName": "Espenkrona",
-    "difficulty": 23.0,
-    "country_code": "SWE",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 9,
-    "Competitor_fName": "Kai",
-    "Compititor_LName": "Ehrhard",
-    "difficulty": 23.0,
-    "country_code": "GER",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2021 Megatron",
-    "Show_Promotion": "Other",
-    "Date": "2021-12-10",
-    "Year": 2021,
-    "PlacementRank": 10,
-    "Competitor_fName": "Johan",
-    "Compititor_LName": "Langhorst",
-    "difficulty": 23.0,
-    "country_code": "NED",
     "division": "men"
   },
   {
