@@ -203044,5 +203044,155 @@
         "score": 11.5
       }
     ]
+  },
+  {
+    "contest_id": 3344,
+    "contest_name": "2026 U120 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3344/2026-u120-britains-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Luke Weaver",
+        "country": "GBR",
+        "score": 57.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Phil Hawxwell",
+        "country": "GBR",
+        "score": 55.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Jack Richardson",
+        "country": "GBR",
+        "score": 50.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Luke Williams",
+        "country": "GBR",
+        "score": 50.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Corey Smith",
+        "country": "GBR",
+        "score": 34.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Karol Panus",
+        "country": "GBR",
+        "score": 30.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Harry  Robbins",
+        "country": "GBR",
+        "score": 29.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Ronald Young",
+        "country": "GBR",
+        "score": 27.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Rob Rothwell",
+        "country": "GBR",
+        "score": 25.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Luke Steele",
+        "country": "GBR",
+        "score": 20.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Jack Benton",
+        "country": "GBR",
+        "score": 14.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3345,
+    "contest_name": "2025 U120 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3345/2025-u120-britains-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dan McNicholas",
+        "country": "GBR",
+        "score": 61.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Richard Turrell",
+        "country": "GBR",
+        "score": 53.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Liam Hayton",
+        "country": "GBR",
+        "score": 52.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Will Smith",
+        "country": "GBR",
+        "score": 42.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Pollock",
+        "country": "GBR",
+        "score": 37.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Alex  Knight",
+        "country": "GBR",
+        "score": 36.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Josh Lancaster",
+        "country": "GBR",
+        "score": 34.0
+      },
+      {
+        "rank": "8",
+        "person_name": "John Kerry",
+        "country": "GBR",
+        "score": 31.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Dale Bell",
+        "country": "GBR",
+        "score": 24.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Gav Micklethwaite",
+        "country": "GBR",
+        "score": 13.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Phil Hawxwell",
+        "country": "GBR",
+        "score": 6.0
+      }
+    ]
   }
 ]
