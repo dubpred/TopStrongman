@@ -203194,5 +203194,530 @@
         "score": 6.0
       }
     ]
+  },
+  {
+    "contest_id": 3346,
+    "contest_name": "2026 The Outlaw",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3346/2026-the-outlaw",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Oleh Pylypiak",
+        "country": "UKR",
+        "score": "440 kg"
+      },
+      {
+        "rank": "2",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "score": "425 kg *"
+      },
+      {
+        "rank": "3",
+        "person_name": "Patrick Eibel",
+        "country": "GER",
+        "score": "420 kg"
+      },
+      {
+        "rank": "4",
+        "person_name": "Roberto Cvijetic",
+        "country": "CRO",
+        "score": "400 kg"
+      },
+      {
+        "rank": "5",
+        "person_name": "Albin Hasanović",
+        "country": "SRB",
+        "score": "380 kg"
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Naylor",
+        "country": "GBR",
+        "score": "375 kg"
+      },
+      {
+        "rank": "7",
+        "person_name": "Malte Huneke",
+        "country": "GER",
+        "score": "375 kg"
+      },
+      {
+        "rank": "8",
+        "person_name": "Alexander Neumaier",
+        "country": "GER",
+        "score": "360 kg"
+      },
+      {
+        "rank": "9",
+        "person_name": "Tim Hartmann",
+        "country": "GER",
+        "score": "350 kg"
+      }
+    ]
+  },
+  {
+    "contest_id": 3347,
+    "contest_name": "2024 U80 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3347/2024-u80-britains-strongest-man",
+    "total_competitors": 14,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chris Harper",
+        "country": "SCO",
+        "score": 61.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Dean McVie",
+        "country": "SCO",
+        "score": 60.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim  Daglish",
+        "country": "ENG",
+        "score": 51.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Connor Cowens",
+        "country": "ENG",
+        "score": 44.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Kyle Scott",
+        "country": "NIR",
+        "score": 43.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Thomas Hulme",
+        "country": "ENG",
+        "score": 43.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Finlay Mercer",
+        "country": "SCO",
+        "score": 36.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Joe Daglish",
+        "country": "ENG",
+        "score": 34.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Andrew Keys",
+        "country": "ENG",
+        "score": 31.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Andrew Nicolson",
+        "country": "SCO",
+        "score": 30.0
+      },
+      {
+        "rank": "11",
+        "person_name": "James Lynch",
+        "country": "SCO",
+        "score": 28.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Craig James",
+        "country": "WAL",
+        "score": 25.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Jonah O'Brien",
+        "country": "ENG",
+        "score": 23.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Earl Suligowski",
+        "country": "ENG",
+        "score": 12.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3348,
+    "contest_name": "2024 U90 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3348/2024-u90-britains-strongest-man",
+    "total_competitors": 16,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dan Benson",
+        "country": "ENG",
+        "score": 76.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Gavin McNamee",
+        "country": "IRL",
+        "score": 68.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Jake Allen",
+        "country": "ENG",
+        "score": 67.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Will  Clarke",
+        "country": "ENG",
+        "score": 60.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Josh Lancaster",
+        "country": "ENG",
+        "score": 52.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Michael  Sillis",
+        "country": "ENG",
+        "score": 48.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Mark Cummins",
+        "country": "ENG",
+        "score": 45.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Neil Anderson",
+        "country": "SCO",
+        "score": 43.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Matt Dymond",
+        "country": "ENG",
+        "score": 42.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Connor Smith",
+        "country": "ENG",
+        "score": 38.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Jonathan Gray",
+        "country": "SCO",
+        "score": 32.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Craig Lewis",
+        "country": "SCO",
+        "score": 25.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Daryl Earls",
+        "country": "ENG",
+        "score": 23.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Thumpa  Todd",
+        "country": "WAL",
+        "score": 21.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Jake McNarry",
+        "country": "IRL",
+        "score": 19.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Dan Flavin",
+        "country": "IRL",
+        "score": 16.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3349,
+    "contest_name": "2024 U105 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3349/2024-u105-britains-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tom Owens",
+        "country": "ENG",
+        "score": 57.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "score": 55.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Gavin Bruce",
+        "country": "SCO",
+        "score": 40.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Kevin  Coils",
+        "country": "ENG",
+        "score": 39.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Karl Gorman",
+        "country": "ENG",
+        "score": 38.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Ashley Butler",
+        "country": "WAL",
+        "score": 35.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Josh Walton",
+        "country": "ENG",
+        "score": 31.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Stuart Basford",
+        "country": "ENG",
+        "score": 29.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Lewis Bolton",
+        "country": "ENG",
+        "score": 20.5
+      },
+      {
+        "rank": "10",
+        "person_name": "James Brown",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Patrick  Obst",
+        "country": "SCO",
+        "score": 15.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Darren Simpson",
+        "country": "IRL",
+        "score": 4.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3350,
+    "contest_name": "2024 U105 England's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3350/2024-u105-englands-strongest-man",
+    "total_competitors": 29,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tom Owens",
+        "country": "ENG",
+        "score": 140.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Karl Gorman",
+        "country": "ENG",
+        "score": 124.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Walton",
+        "country": "ENG",
+        "score": 120.5
+      },
+      {
+        "rank": "4",
+        "person_name": "James Brown",
+        "country": "ENG",
+        "score": 116.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jon Becker",
+        "country": "ENG",
+        "score": 116.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Kevin  Coils",
+        "country": "ENG",
+        "score": 110.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Lewis Bolton",
+        "country": "ENG",
+        "score": 101.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Stuart Basford",
+        "country": "ENG",
+        "score": 101.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Boyd Francis",
+        "country": "ENG",
+        "score": 98.0
+      },
+      {
+        "rank": "10",
+        "person_name": "James Knight",
+        "country": "ENG",
+        "score": 96.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Marcus Collins",
+        "country": "ENG",
+        "score": 96.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Matthew Cole",
+        "country": "ENG",
+        "score": 94.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Ryan  Linnell",
+        "country": "ENG",
+        "score": 87.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Liam Scott",
+        "country": "ENG",
+        "score": 77.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Jordan Courtier",
+        "country": "ENG",
+        "score": 76.0
+      },
+      {
+        "rank": "16",
+        "person_name": "David Kent",
+        "country": "ENG",
+        "score": 72.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Lewis Bates",
+        "country": "ENG",
+        "score": 65.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Theo Proferes",
+        "country": "ENG",
+        "score": 60.5
+      },
+      {
+        "rank": "19",
+        "person_name": "Taras Santar",
+        "country": "ENG",
+        "score": 57.5
+      },
+      {
+        "rank": "20",
+        "person_name": "Laurence Tiffin",
+        "country": "ENG",
+        "score": 55.5
+      },
+      {
+        "rank": "21",
+        "person_name": "Jonny McGee",
+        "country": "ENG",
+        "score": 55.5
+      },
+      {
+        "rank": "22",
+        "person_name": "Sean Sheridan",
+        "country": "ENG",
+        "score": 42.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Frank Parks",
+        "country": "ENG",
+        "score": 33.5
+      },
+      {
+        "rank": "24",
+        "person_name": "Taylor Coulson",
+        "country": "ENG",
+        "score": 33.5
+      },
+      {
+        "rank": "25",
+        "person_name": "Paul Hudson",
+        "country": "ENG",
+        "score": 28.5
+      },
+      {
+        "rank": "26",
+        "person_name": "Patrick Lee",
+        "country": "ENG",
+        "score": 28.0
+      },
+      {
+        "rank": "27",
+        "person_name": "Thomas Young",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "28",
+        "person_name": "Matt Taylor",
+        "country": "ENG",
+        "score": 13.0
+      },
+      {
+        "rank": "29",
+        "person_name": "Chris Honor",
+        "country": "ENG",
+        "score": 0.0
+      }
+    ]
   }
 ]
