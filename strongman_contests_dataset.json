@@ -205396,166 +205396,166 @@
     "total_competitors": 27,
     "results": [
       {
-        "rank": "-",
-        "person_name": "Steven Allen",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Doug Bell",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Wayne Beverley",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Kevin Campbell",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Darren Collett",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Gav Conlin",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Neil Cook",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Craig Damario",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Sean Damario",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Chris Edwards",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Michael Forster",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Dave Gawthorpe",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Ryan Gray",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Anthony  Hepple",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Pete Heseltine",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Jon Jordan",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Ben Kelly",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Jamie La Vine",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Keoghan Litchfield",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "James Merry",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Ryan Myler",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Gareth Pavey",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Louis Ripley",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Brendan Shepherd",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
-        "person_name": "Magnus  Tordraighen",
-        "country": "ENG",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
+        "rank": "1",
         "person_name": "Richard Turrell",
         "country": "ENG",
-        "score": 0.0
+        "score": 131.0
       },
       {
-        "rank": "-",
+        "rank": "2",
+        "person_name": "Michael Forster",
+        "country": "ENG",
+        "score": 123.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Ryan Gray",
+        "country": "ENG",
+        "score": 123.0
+      },
+      {
+        "rank": "4",
+        "person_name": "James Merry",
+        "country": "ENG",
+        "score": 117.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Louis Ripley",
+        "country": "ENG",
+        "score": 107.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Keoghan Litchfield",
+        "country": "ENG",
+        "score": 99.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Anthony  Hepple",
+        "country": "ENG",
+        "score": 96.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Pete Heseltine",
+        "country": "ENG",
+        "score": 93.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Brendan Shepherd",
+        "country": "ENG",
+        "score": 86.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Sean Damario",
+        "country": "ENG",
+        "score": 74.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Dave Gawthorpe",
+        "country": "ENG",
+        "score": 73.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Gav Conlin",
+        "country": "ENG",
+        "score": 70.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Gareth Pavey",
+        "country": "ENG",
+        "score": 66.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Kevin Campbell",
+        "country": "ENG",
+        "score": 64.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Doug Bell",
+        "country": "ENG",
+        "score": 60.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Craig Damario",
+        "country": "ENG",
+        "score": 59.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Steven Allen",
+        "country": "ENG",
+        "score": 53.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Ben Kelly",
+        "country": "ENG",
+        "score": 47.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Neil Cook",
+        "country": "ENG",
+        "score": 45.5
+      },
+      {
+        "rank": "20",
+        "person_name": "Ryan Myler",
+        "country": "ENG",
+        "score": 44.5
+      },
+      {
+        "rank": "21",
+        "person_name": "Jamie La Vine",
+        "country": "ENG",
+        "score": 43.0
+      },
+      {
+        "rank": "22",
+        "person_name": "Wayne Beverley",
+        "country": "ENG",
+        "score": 42.5
+      },
+      {
+        "rank": "23",
+        "person_name": "Darren Collett",
+        "country": "ENG",
+        "score": 32.5
+      },
+      {
+        "rank": "24",
+        "person_name": "Jon Jordan",
+        "country": "ENG",
+        "score": 31.0
+      },
+      {
+        "rank": "25",
         "person_name": "Leigh Williamson",
         "country": "ENG",
-        "score": 0.0
+        "score": 27.5
+      },
+      {
+        "rank": "26",
+        "person_name": "Chris Edwards",
+        "country": "ENG",
+        "score": 26.0
+      },
+      {
+        "rank": "27",
+        "person_name": "Magnus  Tordraighen",
+        "country": "ENG",
+        "score": 6.0
       }
     ]
   },
@@ -205934,6 +205934,342 @@
         "person_name": "Jeff Vanco",
         "country": "CAN",
         "score": 19.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3382,
+    "contest_name": "2027 Strongest Man on Earth",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3382/2027-strongest-man-on-earth",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "-",
+        "person_name": "Austin Andrade",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Lucas Hatton",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Bryce Johnson",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Martins Licis",
+        "country": "LAT",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Trey Mitchell",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Evan Singleton",
+        "country": "USA",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3383,
+    "contest_name": "2027 Giants Live Strongman Open",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3383/2027-giants-live-strongman-open",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "-",
+        "person_name": "Andrew Flynn",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Ondřej Fojtů",
+        "country": "CZE",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Evans  Nana",
+        "country": "GHA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Luke Richardson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Evan Singleton",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Luke Stoltman",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Tom Stoltman",
+        "country": "GBR",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3385,
+    "contest_name": "2027 Giants Live Strongman Final",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3385/2027-giants-live-strongman-final",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "-",
+        "person_name": "Hafthór Júlíus Björnsson",
+        "country": "ISL",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Raul Flores",
+        "country": "MEX",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Evans  Nana",
+        "country": "GHA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Luke Richardson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Luke Stoltman",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Tom Stoltman",
+        "country": "GBR",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3387,
+    "contest_name": "2024 Masters Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3387/2024-masters-britains-strongest-man",
+    "total_competitors": 31,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Chris Windsor-Price",
+        "country": "GBR",
+        "score": 136.0
+      },
+      {
+        "rank": "2",
+        "person_name": "James Stuart",
+        "country": "GBR",
+        "score": 126.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Andy McCulloch",
+        "country": "SCO",
+        "score": 122.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Ray  Foley",
+        "country": "IRL",
+        "score": 109.5
+      },
+      {
+        "rank": "5",
+        "person_name": "John Pollock",
+        "country": "SCO",
+        "score": 106.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Gray",
+        "country": "ENG",
+        "score": 106.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Alan  Grieves",
+        "country": "ENG",
+        "score": 106.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Louis Ripley",
+        "country": "ENG",
+        "score": 102.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Phil Savin",
+        "country": "GBR",
+        "score": 94.5
+      },
+      {
+        "rank": "10",
+        "person_name": "James Merry",
+        "country": "ENG",
+        "score": 93.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Pete Heseltine",
+        "country": "ENG",
+        "score": 90.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Jason Knights",
+        "country": "ENG",
+        "score": 89.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Martin McGimpsey",
+        "country": "SCO",
+        "score": 82.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Kieron Evans",
+        "country": "WAL",
+        "score": 81.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Alex  Shepherd",
+        "country": "SCO",
+        "score": 78.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Keoghan Litchfield",
+        "country": "ENG",
+        "score": 77.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Nathan Young",
+        "country": "WAL",
+        "score": 76.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Clint Parsons",
+        "country": "ENG",
+        "score": 75.5
+      },
+      {
+        "rank": "19",
+        "person_name": "Andrew Green",
+        "country": "ENG",
+        "score": 75.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Jonathan Hines",
+        "country": "ENG",
+        "score": 72.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Sam Hope",
+        "country": "ENG",
+        "score": 69.5
+      },
+      {
+        "rank": "22",
+        "person_name": "Scott Turnbull",
+        "country": "GBR",
+        "score": 68.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Ryan Wells",
+        "country": "GBR",
+        "score": 66.5
+      },
+      {
+        "rank": "24",
+        "person_name": "Steven O'Hagan",
+        "country": "ENG",
+        "score": 63.5
+      },
+      {
+        "rank": "25",
+        "person_name": "Matt Jackson",
+        "country": "ENG",
+        "score": 60.0
+      },
+      {
+        "rank": "26",
+        "person_name": "Graham Williams",
+        "country": "ENG",
+        "score": 58.5
+      },
+      {
+        "rank": "27",
+        "person_name": "Calum Brodie",
+        "country": "SCO",
+        "score": 53.5
+      },
+      {
+        "rank": "28",
+        "person_name": "Phil Moss",
+        "country": "ENG",
+        "score": 50.0
+      },
+      {
+        "rank": "29",
+        "person_name": "Nathan Screene",
+        "country": "ENG",
+        "score": 33.5
+      },
+      {
+        "rank": "30",
+        "person_name": "Jon Jordan",
+        "country": "ENG",
+        "score": 28.5
+      },
+      {
+        "rank": "31",
+        "person_name": "Ryan Myler",
+        "country": "ENG",
+        "score": 0.0
       }
     ]
   }

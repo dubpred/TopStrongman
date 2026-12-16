@@ -2095,7 +2095,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Mitchell",
     "Compititor_LName": "Hooper",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "CAN",
     "division": "men"
   },
@@ -2107,7 +2107,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Mateusz",
     "Compititor_LName": "Kieliszkowski",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "POL",
     "division": "men"
   },
@@ -2119,7 +2119,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -2131,7 +2131,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Trey",
     "Compititor_LName": "Mitchell",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -2143,7 +2143,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Thomas",
     "Compititor_LName": "Evans",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -2155,7 +2155,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Pavlo",
     "Compititor_LName": "Nakonechnyy",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "UKR",
     "division": "men"
   },
@@ -2167,7 +2167,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Tom",
     "Compititor_LName": "Stoltman",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "GBR",
     "division": "men"
   },
@@ -2179,7 +2179,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Rob",
     "Compititor_LName": "Kearney",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -2191,7 +2191,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Kevin",
     "Compititor_LName": "Faires",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -2203,7 +2203,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Luke",
     "Compititor_LName": "Stoltman",
-    "difficulty": 537.7,
+    "difficulty": 537.4,
     "country_code": "GBR",
     "division": "men"
   },
@@ -3103,7 +3103,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Mitchell",
     "Compititor_LName": "Hooper",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -3115,7 +3115,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Hafthór",
     "Compititor_LName": "Júlíus Björnsson",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "ISL",
     "division": "men"
   },
@@ -3127,7 +3127,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Lucas",
     "Compititor_LName": "Hatton",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3139,7 +3139,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3151,7 +3151,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Maxime",
     "Compititor_LName": "Boudreault",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -3163,7 +3163,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Oskar",
     "Compititor_LName": "Ziółkowski",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "POL",
     "division": "men"
   },
@@ -3175,7 +3175,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Gavin",
     "Compititor_LName": "Bilton",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "GBR",
     "division": "men"
   },
@@ -3187,7 +3187,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Rauno",
     "Compititor_LName": "Heinla",
-    "difficulty": 471.4,
+    "difficulty": 471.0,
     "country_code": "EST",
     "division": "men"
   },
@@ -3199,7 +3199,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Mitchell",
     "Compititor_LName": "Hooper",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "CAN",
     "division": "men"
   },
@@ -3211,7 +3211,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Tom",
     "Compititor_LName": "Stoltman",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "GBR",
     "division": "men"
   },
@@ -3223,7 +3223,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Mateusz",
     "Compititor_LName": "Kieliszkowski",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "POL",
     "division": "men"
   },
@@ -3235,7 +3235,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Evan",
     "Compititor_LName": "Singleton",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "USA",
     "division": "men"
   },
@@ -3247,7 +3247,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "USA",
     "division": "men"
   },
@@ -3259,7 +3259,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Maxime",
     "Compititor_LName": "Boudreault",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "CAN",
     "division": "men"
   },
@@ -3271,7 +3271,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Thomas",
     "Compititor_LName": "Evans",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "USA",
     "division": "men"
   },
@@ -3283,7 +3283,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Luke",
     "Compititor_LName": "Stoltman",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "GBR",
     "division": "men"
   },
@@ -3295,7 +3295,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Oleksii",
     "Compititor_LName": "Novikov",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "UKR",
     "division": "men"
   },
@@ -3307,7 +3307,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Trey",
     "Compititor_LName": "Mitchell",
-    "difficulty": 469.6,
+    "difficulty": 469.2,
     "country_code": "USA",
     "division": "men"
   },
@@ -3463,7 +3463,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Mitchell",
     "Compititor_LName": "Hooper",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -3475,7 +3475,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Mateusz",
     "Compititor_LName": "Kieliszkowski",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "POL",
     "division": "men"
   },
@@ -3487,7 +3487,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Tom",
     "Compititor_LName": "Stoltman",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "GBR",
     "division": "men"
   },
@@ -3499,7 +3499,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Hafthór",
     "Compititor_LName": "Júlíus Björnsson",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "ISL",
     "division": "men"
   },
@@ -3511,7 +3511,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3523,7 +3523,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Oleksii",
     "Compititor_LName": "Novikov",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "UKR",
     "division": "men"
   },
@@ -3535,7 +3535,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Evan",
     "Compititor_LName": "Singleton",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3547,7 +3547,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Martins",
     "Compititor_LName": "Licis",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3559,7 +3559,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Thomas",
     "Compititor_LName": "Evans",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -3571,7 +3571,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Oskar",
     "Compititor_LName": "Ziółkowski",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "POL",
     "division": "men"
   },
@@ -3583,7 +3583,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Maxime",
     "Compititor_LName": "Boudreault",
-    "difficulty": 467.3,
+    "difficulty": 467.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -5215,7 +5215,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5227,7 +5227,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Tyler",
     "Compititor_LName": "Cotton",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5239,7 +5239,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Trey",
     "Compititor_LName": "Mitchell",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5251,7 +5251,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Roy",
     "Compititor_LName": "Orrantia",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5263,7 +5263,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Austin",
     "Compititor_LName": "Andrade",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5275,7 +5275,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Wesley",
     "Compititor_LName": "Claborn",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5287,7 +5287,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Alexander",
     "Compititor_LName": "Kopp",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5299,7 +5299,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Brett",
     "Compititor_LName": "Thompson",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5311,7 +5311,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Jasper",
     "Compititor_LName": "Haney",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5323,7 +5323,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Hatfield",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5335,7 +5335,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Tim",
     "Compititor_LName": "Buck",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5347,7 +5347,7 @@
     "PlacementRank": 12,
     "Competitor_fName": "Marcus",
     "Compititor_LName": "Crowder",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -5359,7 +5359,7 @@
     "PlacementRank": 13,
     "Competitor_fName": "Jacob",
     "Compititor_LName": "Finerty",
-    "difficulty": 288.8,
+    "difficulty": 286.5,
     "country_code": "USA",
     "division": "men"
   },
@@ -6499,7 +6499,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6511,7 +6511,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Austin",
     "Compititor_LName": "Andrade",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6523,7 +6523,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Hatfield",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6535,7 +6535,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Nick",
     "Compititor_LName": "Guardione",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6547,7 +6547,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Lucas",
     "Compititor_LName": "Hatton",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6559,7 +6559,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Troy",
     "Compititor_LName": "Shanks",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6571,7 +6571,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Christopher",
     "Compititor_LName": "Matos",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -6583,7 +6583,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Ronnie",
     "Compititor_LName": "Benikken",
-    "difficulty": 233.2,
+    "difficulty": 232.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -8844,150 +8844,6 @@
     "division": "men"
   },
   {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 1,
-    "Competitor_fName": "Martel",
-    "Compititor_LName": "Johnson",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 2,
-    "Competitor_fName": "Evan",
-    "Compititor_LName": "Singleton",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 3,
-    "Competitor_fName": "Roy",
-    "Compititor_LName": "Orrantia",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 4,
-    "Competitor_fName": "Tim",
-    "Compititor_LName": "Buck",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 5,
-    "Competitor_fName": "Beau",
-    "Compititor_LName": "Bathery",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 6,
-    "Competitor_fName": "Jonathan",
-    "Compititor_LName": "Kilen",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 7,
-    "Competitor_fName": "Joshua",
-    "Compititor_LName": "Ficklin",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 8,
-    "Competitor_fName": "Tyler",
-    "Compititor_LName": "Collins",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 9,
-    "Competitor_fName": "Benjamin",
-    "Compititor_LName": "Ripa",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 10,
-    "Competitor_fName": "Trotter",
-    "Compititor_LName": "Barringer",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 11,
-    "Competitor_fName": "Christian",
-    "Compititor_LName": "Davis",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2026 America's Strongest Man",
-    "Show_Promotion": "Other",
-    "Date": "2026-09-25",
-    "Year": 2026,
-    "PlacementRank": 12,
-    "Competitor_fName": "Jeremy",
-    "Compititor_LName": " Herron",
-    "difficulty": 163.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
     "Show_Name": "2026 SCL Serbia",
     "Show_Promotion": "SCL",
     "Date": "2026-05-23",
@@ -9129,6 +8985,150 @@
     "Compititor_LName": "Hazeleger",
     "difficulty": 163.5,
     "country_code": "NED",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 1,
+    "Competitor_fName": "Martel",
+    "Compititor_LName": "Johnson",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 2,
+    "Competitor_fName": "Evan",
+    "Compititor_LName": "Singleton",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 3,
+    "Competitor_fName": "Roy",
+    "Compititor_LName": "Orrantia",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 4,
+    "Competitor_fName": "Tim",
+    "Compititor_LName": "Buck",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 5,
+    "Competitor_fName": "Beau",
+    "Compititor_LName": "Bathery",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 6,
+    "Competitor_fName": "Jonathan",
+    "Compititor_LName": "Kilen",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 7,
+    "Competitor_fName": "Joshua",
+    "Compititor_LName": "Ficklin",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 8,
+    "Competitor_fName": "Tyler",
+    "Compititor_LName": "Collins",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 9,
+    "Competitor_fName": "Benjamin",
+    "Compititor_LName": "Ripa",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 10,
+    "Competitor_fName": "Trotter",
+    "Compititor_LName": "Barringer",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 11,
+    "Competitor_fName": "Christian",
+    "Compititor_LName": "Davis",
+    "difficulty": 163.5,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2026 America's Strongest Man",
+    "Show_Promotion": "Other",
+    "Date": "2026-09-25",
+    "Year": 2026,
+    "PlacementRank": 12,
+    "Competitor_fName": "Jeremy",
+    "Compititor_LName": " Herron",
+    "difficulty": 163.5,
+    "country_code": "USA",
     "division": "men"
   },
   {
@@ -10339,7 +10339,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Marcus",
     "Compititor_LName": "Crowder",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -10351,7 +10351,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Wesley",
     "Compititor_LName": "Derwinsky",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "CAN",
     "division": "men"
   },
@@ -10363,7 +10363,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Nathan",
     "Compititor_LName": "Goltry",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -10375,7 +10375,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Ondřej",
     "Compititor_LName": "Fojtů",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "CZE",
     "division": "men"
   },
@@ -10387,7 +10387,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "James",
     "Compititor_LName": "Jeffers",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "CAN",
     "division": "men"
   },
@@ -10399,7 +10399,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Spurgeon",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -10411,7 +10411,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Joey",
     "Compititor_LName": "Lavallée",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "CAN",
     "division": "men"
   },
@@ -10423,7 +10423,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Gregory",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -10435,7 +10435,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Tyler",
     "Compititor_LName": "Obringer",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "USA",
     "division": "men"
   },
@@ -10447,7 +10447,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Nicolas",
     "Compititor_LName": "Cambi",
-    "difficulty": 142.9,
+    "difficulty": 142.8,
     "country_code": "ITA",
     "division": "men"
   },
@@ -11179,7 +11179,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Martins",
     "Compititor_LName": "Licis",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "USA",
     "division": "men"
   },
@@ -11191,7 +11191,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Oleksii",
     "Compititor_LName": "Novikov",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "UKR",
     "division": "men"
   },
@@ -11203,7 +11203,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Luke",
     "Compititor_LName": "Stoltman",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "GBR",
     "division": "men"
   },
@@ -11215,7 +11215,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "USA",
     "division": "men"
   },
@@ -11227,7 +11227,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Rob",
     "Compititor_LName": "Kearney",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "USA",
     "division": "men"
   },
@@ -11239,7 +11239,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Maxime",
     "Compititor_LName": "Boudreault",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "CAN",
     "division": "men"
   },
@@ -11251,7 +11251,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Trey",
     "Compititor_LName": "Mitchell",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "USA",
     "division": "men"
   },
@@ -11263,7 +11263,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Tom",
     "Compititor_LName": "Stoltman",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "GBR",
     "division": "men"
   },
@@ -11275,7 +11275,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Evgeny",
     "Compititor_LName": "Markov",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "RUS",
     "division": "men"
   },
@@ -11287,7 +11287,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Jean-François",
     "Compititor_LName": "Caron",
-    "difficulty": 132.3,
+    "difficulty": 132.1,
     "country_code": "CAN",
     "division": "men"
   },
@@ -13663,7 +13663,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Roy",
     "Compititor_LName": "Orrantia",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -13675,7 +13675,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Adam",
     "Compititor_LName": "Roszkowski",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "POL",
     "division": "men"
   },
@@ -13687,7 +13687,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Austin",
     "Compititor_LName": "Hamm",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -13699,7 +13699,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Dawid",
     "Compititor_LName": "Pakulski",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "POL",
     "division": "men"
   },
@@ -13711,7 +13711,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Beau",
     "Compititor_LName": "Bathery",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -13723,7 +13723,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Ajuna",
     "Compititor_LName": "Rwakatare",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -13735,7 +13735,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Zach",
     "Compititor_LName": "Hardin",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -13747,7 +13747,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "B.J.",
     "Compititor_LName": "Stone",
-    "difficulty": 110.7,
+    "difficulty": 110.4,
     "country_code": "AUS",
     "division": "men"
   },
@@ -13759,7 +13759,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Austin",
     "Compititor_LName": "Andrade",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13771,7 +13771,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Wesley",
     "Compititor_LName": "Derwinsky",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -13783,7 +13783,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Joey",
     "Compititor_LName": "Lavallée",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -13795,7 +13795,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Brett",
     "Compititor_LName": "Thompson",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13807,7 +13807,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Tim",
     "Compititor_LName": "Buck",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13819,7 +13819,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Nathan",
     "Compititor_LName": "Goltry",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13831,7 +13831,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Tristain",
     "Compititor_LName": "Hoath",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -13843,7 +13843,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "James",
     "Compititor_LName": "Jeffers",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "CAN",
     "division": "men"
   },
@@ -13855,7 +13855,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Bryce",
     "Compititor_LName": "Johnson",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13867,7 +13867,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Nick",
     "Compititor_LName": "Guardione",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13879,7 +13879,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Gregory",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13891,7 +13891,7 @@
     "PlacementRank": 12,
     "Competitor_fName": "Zach",
     "Compititor_LName": "Price",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13903,7 +13903,7 @@
     "PlacementRank": 13,
     "Competitor_fName": "Alexander",
     "Compititor_LName": "Kopp",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13915,7 +13915,7 @@
     "PlacementRank": 13,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Spurgeon",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13927,7 +13927,7 @@
     "PlacementRank": 15,
     "Competitor_fName": "Andrew",
     "Compititor_LName": "Montoya",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -13939,7 +13939,7 @@
     "PlacementRank": 16,
     "Competitor_fName": "Donald",
     "Compititor_LName": "Treglia",
-    "difficulty": 110.1,
+    "difficulty": 110.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18259,7 +18259,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Lucas",
     "Compititor_LName": "Hatton",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18271,7 +18271,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Marcus",
     "Compititor_LName": "Crowder",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18283,7 +18283,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Rob",
     "Compititor_LName": "Kearney",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18295,7 +18295,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Justin",
     "Compititor_LName": "Legere",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18307,7 +18307,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Brett",
     "Compititor_LName": "Thompson",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18319,7 +18319,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Eric",
     "Compititor_LName": "Dawson",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18331,7 +18331,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Levi",
     "Compititor_LName": "Strong",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18343,7 +18343,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Hatfield",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18355,7 +18355,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Dylan",
     "Compititor_LName": "Thompson",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18367,7 +18367,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Gabriel",
     "Compititor_LName": "Peña",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18379,7 +18379,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Alan",
     "Compititor_LName": "Colley",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -18391,7 +18391,7 @@
     "PlacementRank": 12,
     "Competitor_fName": "Bobby",
     "Compititor_LName": "Thompson",
-    "difficulty": 80.1,
+    "difficulty": 80.0,
     "country_code": "USA",
     "division": "men"
   },
@@ -33847,7 +33847,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Jasper",
     "Compititor_LName": "Haney",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33859,7 +33859,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Tim",
     "Compititor_LName": "Buck",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33871,7 +33871,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Seth",
     "Compititor_LName": "Soukup",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33883,7 +33883,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Joe",
     "Compititor_LName": "Stella",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33895,7 +33895,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Beau",
     "Compititor_LName": "Bathery",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33907,7 +33907,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Franklin",
     "Compititor_LName": "Easton",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33919,7 +33919,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Blake",
     "Compititor_LName": " Taylor",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33931,7 +33931,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Dominic",
     "Compititor_LName": "Tangaro",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33943,7 +33943,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Bob",
     "Compititor_LName": "Moyer",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33955,7 +33955,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Eric",
     "Compititor_LName": "Carlson",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33967,7 +33967,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Andy",
     "Compititor_LName": "Nyberg",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -33979,7 +33979,7 @@
     "PlacementRank": 12,
     "Competitor_fName": "Christopher",
     "Compititor_LName": "French",
-    "difficulty": 45.5,
+    "difficulty": 45.4,
     "country_code": "USA",
     "division": "men"
   },
@@ -46188,126 +46188,6 @@
     "division": "men"
   },
   {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 1,
-    "Competitor_fName": "Thomas",
-    "Compititor_LName": "Evans",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 2,
-    "Competitor_fName": "Jack",
-    "Compititor_LName": "Plankers",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 3,
-    "Competitor_fName": "Alexander",
-    "Compititor_LName": "Kopp",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 4,
-    "Competitor_fName": "Stephen",
-    "Compititor_LName": "Good",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 5,
-    "Competitor_fName": "Eric",
-    "Compititor_LName": "Carlson",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 6,
-    "Competitor_fName": "Alex",
-    "Compititor_LName": "Kelley",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 7,
-    "Competitor_fName": "James",
-    "Compititor_LName": "Jeffers",
-    "difficulty": 30.9,
-    "country_code": "CAN",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 8,
-    "Competitor_fName": "Dawid",
-    "Compititor_LName": "Pakulski",
-    "difficulty": 30.9,
-    "country_code": "POL",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 9,
-    "Competitor_fName": "Thomas",
-    "Compititor_LName": "Sroka",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
-    "Show_Promotion": "Arnold Classic",
-    "Date": "2022-03-04",
-    "Year": 2022,
-    "PlacementRank": 10,
-    "Competitor_fName": "Clayton",
-    "Compititor_LName": "Desilva",
-    "difficulty": 30.9,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
     "Show_Name": "2025 Bánovský Silák",
     "Show_Promotion": "Other",
     "Date": "2025-09-21",
@@ -46509,6 +46389,126 @@
     "Compititor_LName": "Makarov",
     "difficulty": 30.8,
     "country_code": "RUS",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 1,
+    "Competitor_fName": "Thomas",
+    "Compititor_LName": "Evans",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 2,
+    "Competitor_fName": "Jack",
+    "Compititor_LName": "Plankers",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 3,
+    "Competitor_fName": "Alexander",
+    "Compititor_LName": "Kopp",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 4,
+    "Competitor_fName": "Stephen",
+    "Compititor_LName": "Good",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 5,
+    "Competitor_fName": "Eric",
+    "Compititor_LName": "Carlson",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 6,
+    "Competitor_fName": "Alex",
+    "Compititor_LName": "Kelley",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 7,
+    "Competitor_fName": "James",
+    "Compititor_LName": "Jeffers",
+    "difficulty": 30.7,
+    "country_code": "CAN",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 8,
+    "Competitor_fName": "Dawid",
+    "Compititor_LName": "Pakulski",
+    "difficulty": 30.7,
+    "country_code": "POL",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 9,
+    "Competitor_fName": "Thomas",
+    "Compititor_LName": "Sroka",
+    "difficulty": 30.7,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 Arnold Amateur Strongman World Championships",
+    "Show_Promotion": "Arnold Classic",
+    "Date": "2022-03-04",
+    "Year": 2022,
+    "PlacementRank": 10,
+    "Competitor_fName": "Clayton",
+    "Compititor_LName": "Desilva",
+    "difficulty": 30.7,
+    "country_code": "USA",
     "division": "men"
   },
   {
@@ -55627,7 +55627,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Andrew",
     "Compititor_LName": "Clayton",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55639,7 +55639,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Jasper",
     "Compititor_LName": "Haney",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55651,7 +55651,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Zach",
     "Compititor_LName": "Price",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55663,7 +55663,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Cody",
     "Compititor_LName": "Lindsey",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55675,7 +55675,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Joel",
     "Compititor_LName": "Alexander",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55687,7 +55687,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Conner",
     "Compititor_LName": "Gordon",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55699,7 +55699,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Marc",
     "Compititor_LName": "Sanchez",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55711,7 +55711,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Andy",
     "Compititor_LName": "Nyberg",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55723,7 +55723,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Christopher",
     "Compititor_LName": "Olive",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55735,7 +55735,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Sturgeon",
     "Compititor_LName": "Anderson",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55747,7 +55747,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Nicholas",
     "Compititor_LName": "Tokarski",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55759,7 +55759,7 @@
     "PlacementRank": 12,
     "Competitor_fName": "Josh",
     "Compititor_LName": "Gregory",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55771,7 +55771,7 @@
     "PlacementRank": 13,
     "Competitor_fName": "Kenny",
     "Compititor_LName": "Nickels",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -55783,7 +55783,7 @@
     "PlacementRank": 14,
     "Competitor_fName": "Brett",
     "Compititor_LName": "Thompson",
-    "difficulty": 22.0,
+    "difficulty": 21.9,
     "country_code": "USA",
     "division": "men"
   },
@@ -59484,150 +59484,6 @@
     "division": "men"
   },
   {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 1,
-    "Competitor_fName": "Sami",
-    "Compititor_LName": "Ahola",
-    "difficulty": 18.0,
-    "country_code": "FIN",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 2,
-    "Competitor_fName": "Péter",
-    "Compititor_LName": "Juhász",
-    "difficulty": 18.0,
-    "country_code": "HUN",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 3,
-    "Competitor_fName": "Kelvin",
-    "Compititor_LName": "de Ruiter",
-    "difficulty": 18.0,
-    "country_code": "NED",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 4,
-    "Competitor_fName": "Tyler",
-    "Compititor_LName": "Cotton",
-    "difficulty": 18.0,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 5,
-    "Competitor_fName": "Dainis",
-    "Compititor_LName": "Zageris",
-    "difficulty": 18.0,
-    "country_code": "LAT",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 6,
-    "Competitor_fName": "Sean",
-    "Compititor_LName": "O'Hagan",
-    "difficulty": 18.0,
-    "country_code": "IRL",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 7,
-    "Competitor_fName": "Roberto",
-    "Compititor_LName": "Rodríguez",
-    "difficulty": 18.0,
-    "country_code": "ESP",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 8,
-    "Competitor_fName": "Jonathan",
-    "Compititor_LName": "Cotton",
-    "difficulty": 18.0,
-    "country_code": "USA",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 9,
-    "Competitor_fName": "Damir",
-    "Compititor_LName": "Stroil",
-    "difficulty": 18.0,
-    "country_code": "BIH",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 10,
-    "Competitor_fName": "Nemanja",
-    "Compititor_LName": "Tasić",
-    "difficulty": 18.0,
-    "country_code": "SRB",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 11,
-    "Competitor_fName": "Ryan",
-    "Compititor_LName": "England",
-    "difficulty": 18.0,
-    "country_code": "GBR",
-    "division": "men"
-  },
-  {
-    "Show_Name": "2022 SCL Serbia",
-    "Show_Promotion": "SCL",
-    "Date": "2022-07-22",
-    "Year": 2022,
-    "PlacementRank": 12,
-    "Competitor_fName": "Robert",
-    "Compititor_LName": "Marian Topîrceanu",
-    "difficulty": 18.0,
-    "country_code": "ROU",
-    "division": "men"
-  },
-  {
     "Show_Name": "2026 Harlem European Strongman Cup",
     "Show_Promotion": "Other",
     "Date": "2026-08-02",
@@ -60033,6 +59889,150 @@
     "Compititor_LName": "Priatka",
     "difficulty": 17.6,
     "country_code": "SVK",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 1,
+    "Competitor_fName": "Sami",
+    "Compititor_LName": "Ahola",
+    "difficulty": 17.4,
+    "country_code": "FIN",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 2,
+    "Competitor_fName": "Péter",
+    "Compititor_LName": "Juhász",
+    "difficulty": 17.4,
+    "country_code": "HUN",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 3,
+    "Competitor_fName": "Kelvin",
+    "Compititor_LName": "de Ruiter",
+    "difficulty": 17.4,
+    "country_code": "NED",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 4,
+    "Competitor_fName": "Tyler",
+    "Compititor_LName": "Cotton",
+    "difficulty": 17.4,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 5,
+    "Competitor_fName": "Dainis",
+    "Compititor_LName": "Zageris",
+    "difficulty": 17.4,
+    "country_code": "LAT",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 6,
+    "Competitor_fName": "Sean",
+    "Compititor_LName": "O'Hagan",
+    "difficulty": 17.4,
+    "country_code": "IRL",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 7,
+    "Competitor_fName": "Roberto",
+    "Compititor_LName": "Rodríguez",
+    "difficulty": 17.4,
+    "country_code": "ESP",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 8,
+    "Competitor_fName": "Jonathan",
+    "Compititor_LName": "Cotton",
+    "difficulty": 17.4,
+    "country_code": "USA",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 9,
+    "Competitor_fName": "Damir",
+    "Compititor_LName": "Stroil",
+    "difficulty": 17.4,
+    "country_code": "BIH",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 10,
+    "Competitor_fName": "Nemanja",
+    "Compititor_LName": "Tasić",
+    "difficulty": 17.4,
+    "country_code": "SRB",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 11,
+    "Competitor_fName": "Ryan",
+    "Compititor_LName": "England",
+    "difficulty": 17.4,
+    "country_code": "GBR",
+    "division": "men"
+  },
+  {
+    "Show_Name": "2022 SCL Serbia",
+    "Show_Promotion": "SCL",
+    "Date": "2022-07-22",
+    "Year": 2022,
+    "PlacementRank": 12,
+    "Competitor_fName": "Robert",
+    "Compititor_LName": "Marian Topîrceanu",
+    "difficulty": 17.4,
+    "country_code": "ROU",
     "division": "men"
   },
   {
@@ -77107,7 +77107,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Victoria",
     "Compititor_LName": "Long",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "USA",
     "division": "women"
   },
@@ -77119,7 +77119,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Roberts",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77131,7 +77131,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Andrea",
     "Compititor_LName": "Thompson",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77143,7 +77143,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "UKR",
     "division": "women"
   },
@@ -77155,7 +77155,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "USA",
     "division": "women"
   },
@@ -77167,7 +77167,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Donna",
     "Compititor_LName": "Moore",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77179,7 +77179,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77191,7 +77191,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Melissa",
     "Compititor_LName": "Peacock",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77203,7 +77203,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Hannah",
     "Compititor_LName": "Linzay",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "USA",
     "division": "women"
   },
@@ -77215,7 +77215,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Tamara",
     "Compititor_LName": "Walcott",
-    "difficulty": 702.7,
+    "difficulty": 700.8,
     "country_code": "USA",
     "division": "women"
   },
@@ -77227,7 +77227,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "UKR",
     "division": "women"
   },
@@ -77239,7 +77239,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Andrea",
     "Compititor_LName": "Thompson",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77251,7 +77251,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "PUR",
     "division": "women"
   },
@@ -77263,7 +77263,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Lucy",
     "Compititor_LName": "Underdown",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77275,7 +77275,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77287,7 +77287,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Kiersten",
     "Compititor_LName": "Scurlock-Nall",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77299,7 +77299,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77311,7 +77311,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Roberts",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77323,7 +77323,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Anna",
     "Compititor_LName": "Harjapää",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "SWE",
     "division": "women"
   },
@@ -77335,7 +77335,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Stefanie",
     "Compititor_LName": "Herod",
-    "difficulty": 694.4,
+    "difficulty": 693.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77503,7 +77503,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Roberts",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77515,7 +77515,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Lucy",
     "Compititor_LName": "Underdown",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "GBR",
     "division": "women"
   },
@@ -77527,7 +77527,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Nicole",
     "Compititor_LName": "Genrich",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "AUS",
     "division": "women"
   },
@@ -77539,7 +77539,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "PUR",
     "division": "women"
   },
@@ -77551,7 +77551,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "USA",
     "division": "women"
   },
@@ -77563,7 +77563,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Shayna",
     "Compititor_LName": "Wirihana",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "NZL",
     "division": "women"
   },
@@ -77575,7 +77575,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Cherry",
     "Compititor_LName": "Muchindu",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "ZAM",
     "division": "women"
   },
@@ -77587,7 +77587,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Jennifer",
     "Compititor_LName": "Lyle",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "USA",
     "division": "women"
   },
@@ -77599,7 +77599,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Monica",
     "Compititor_LName": "Quarles",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "USA",
     "division": "women"
   },
@@ -77611,7 +77611,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Rhodes",
-    "difficulty": 494.5,
+    "difficulty": 494.0,
     "country_code": "USA",
     "division": "women"
   },
@@ -77623,7 +77623,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "USA",
     "division": "women"
   },
@@ -77635,7 +77635,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77647,7 +77647,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "USA",
     "division": "women"
   },
@@ -77659,7 +77659,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Morgan",
     "Compititor_LName": "Irons",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "USA",
     "division": "women"
   },
@@ -77671,7 +77671,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77683,7 +77683,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Josée",
     "Compititor_LName": "De Lachevrotière",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77695,7 +77695,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Rebekah",
     "Compititor_LName": "Strong",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "USA",
     "division": "women"
   },
@@ -77707,7 +77707,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Sarah-Jeanne",
     "Compititor_LName": "Voyer",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77719,7 +77719,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Stephanie",
     "Compititor_LName": "Bisignano",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77731,7 +77731,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Monica",
     "Compititor_LName": "Quarles",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "USA",
     "division": "women"
   },
@@ -77743,7 +77743,7 @@
     "PlacementRank": 11,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Deschene",
-    "difficulty": 415.7,
+    "difficulty": 415.2,
     "country_code": "CAN",
     "division": "women"
   },
@@ -77755,7 +77755,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Victoria",
     "Compititor_LName": "Long",
-    "difficulty": 391.8,
+    "difficulty": 389.1,
     "country_code": "USA",
     "division": "women"
   },
@@ -77767,7 +77767,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 391.8,
+    "difficulty": 389.1,
     "country_code": "UKR",
     "division": "women"
   },
@@ -77779,7 +77779,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 391.8,
+    "difficulty": 389.1,
     "country_code": "USA",
     "division": "women"
   },
@@ -77791,7 +77791,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 391.8,
+    "difficulty": 389.1,
     "country_code": "USA",
     "division": "women"
   },
@@ -77803,7 +77803,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Sumer",
     "Compititor_LName": "Johnson",
-    "difficulty": 391.8,
+    "difficulty": 389.1,
     "country_code": "USA",
     "division": "women"
   },
@@ -77815,7 +77815,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "PUR",
     "division": "women"
   },
@@ -77827,7 +77827,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Angelica",
     "Compititor_LName": "Jardine",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77839,7 +77839,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77851,7 +77851,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Colleen",
     "Compititor_LName": "Meredith",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77863,7 +77863,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Pauline",
     "Compititor_LName": "De Pinto",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77875,7 +77875,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Wilson",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -77887,7 +77887,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Rachael",
     "Compititor_LName": "Peterson",
-    "difficulty": 383.3,
+    "difficulty": 382.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78307,7 +78307,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Victoria",
     "Compititor_LName": "Long",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78319,7 +78319,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Andrea",
     "Compititor_LName": "Thompson",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "GBR",
     "division": "women"
   },
@@ -78331,7 +78331,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Hannah",
     "Compititor_LName": "Linzay",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78343,7 +78343,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "UKR",
     "division": "women"
   },
@@ -78355,7 +78355,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Melissa",
     "Compititor_LName": "Peacock",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "CAN",
     "division": "women"
   },
@@ -78367,7 +78367,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Donna",
     "Compititor_LName": "Moore",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "GBR",
     "division": "women"
   },
@@ -78379,7 +78379,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Anna",
     "Compititor_LName": "Harjapää",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "SWE",
     "division": "women"
   },
@@ -78391,7 +78391,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Gabriele",
     "Compititor_LName": "Burgholzer",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78403,7 +78403,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Cori",
     "Compititor_LName": "Butler",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78415,7 +78415,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Lorch",
-    "difficulty": 339.4,
+    "difficulty": 337.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -78991,7 +78991,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "UKR",
     "division": "women"
   },
@@ -79003,7 +79003,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Rhodes",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79015,7 +79015,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Sumer",
     "Compititor_LName": "Johnson",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79027,7 +79027,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Nadia",
     "Compititor_LName": "Stowers",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79039,7 +79039,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Taylor",
     "Compititor_LName": "Doxey",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79051,7 +79051,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Houston",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79063,7 +79063,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Aleila",
     "Compititor_LName": "Worley",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79075,7 +79075,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Allyson",
     "Compititor_LName": "Abbs",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79087,7 +79087,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Leilani",
     "Compititor_LName": "Brown",
-    "difficulty": 258.0,
+    "difficulty": 257.4,
     "country_code": "USA",
     "division": "women"
   },
@@ -79951,7 +79951,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Victoria",
     "Compititor_LName": "Long",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "USA",
     "division": "women"
   },
@@ -79963,7 +79963,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Olga",
     "Compititor_LName": "Liashchuk",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "UKR",
     "division": "women"
   },
@@ -79975,7 +79975,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Cori",
     "Compititor_LName": "Butler",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "USA",
     "division": "women"
   },
@@ -79987,7 +79987,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Nancy",
     "Compititor_LName": "Johnson",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "USA",
     "division": "women"
   },
@@ -79999,7 +79999,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Samantha",
     "Compititor_LName": "Belliveau",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80011,7 +80011,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Jackie",
     "Compititor_LName": "Osczevski",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80023,7 +80023,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Bailey",
     "Compititor_LName": "Deschene",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80035,7 +80035,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Rebecca",
     "Compititor_LName": "Houston",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "USA",
     "division": "women"
   },
@@ -80047,7 +80047,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Monica",
     "Compititor_LName": "Quarles",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "USA",
     "division": "women"
   },
@@ -80059,7 +80059,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Taylor",
     "Compititor_LName": "Woods",
-    "difficulty": 179.5,
+    "difficulty": 178.3,
     "country_code": "CAN",
     "division": "women"
   },
@@ -80395,7 +80395,7 @@
     "PlacementRank": 1,
     "Competitor_fName": "Inez",
     "Compititor_LName": "Carrasquillo",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "PUR",
     "division": "women"
   },
@@ -80407,7 +80407,7 @@
     "PlacementRank": 2,
     "Competitor_fName": "Gabi",
     "Compititor_LName": "Dixson",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80419,7 +80419,7 @@
     "PlacementRank": 3,
     "Competitor_fName": "Shaun",
     "Compititor_LName": "Hairston",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80431,7 +80431,7 @@
     "PlacementRank": 4,
     "Competitor_fName": "Britta",
     "Compititor_LName": "Maggard",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80443,7 +80443,7 @@
     "PlacementRank": 5,
     "Competitor_fName": "Abigail",
     "Compititor_LName": "Deal",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80455,7 +80455,7 @@
     "PlacementRank": 6,
     "Competitor_fName": "Monica",
     "Compititor_LName": "Quarles",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80467,7 +80467,7 @@
     "PlacementRank": 7,
     "Competitor_fName": "Jodi",
     "Compititor_LName": "Kennedy",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80479,7 +80479,7 @@
     "PlacementRank": 8,
     "Competitor_fName": "Poha",
     "Compititor_LName": "Henson",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80491,7 +80491,7 @@
     "PlacementRank": 9,
     "Competitor_fName": "Pauline",
     "Compititor_LName": "De Pinto",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
@@ -80503,7 +80503,7 @@
     "PlacementRank": 10,
     "Competitor_fName": "Quessandra",
     "Compititor_LName": "Catlett",
-    "difficulty": 163.2,
+    "difficulty": 162.9,
     "country_code": "USA",
     "division": "women"
   },
