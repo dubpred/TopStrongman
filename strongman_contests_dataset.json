@@ -206272,5 +206272,173 @@
         "score": 0.0
       }
     ]
+  },
+  {
+    "contest_id": 3388,
+    "contest_name": "2007 Coupe du QuÃ©bec - Papineauville",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3388/2007-coupe-du-quebec-papineauville",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 86.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Louis-Philippe Jean",
+        "country": "CAN",
+        "score": 85.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dominic Filiou",
+        "country": "CAN",
+        "score": 79.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Yves Ferrier",
+        "country": "CAN",
+        "score": 76.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 70.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 66.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Jean-François Caron",
+        "country": "CAN",
+        "score": 62.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Martin Primeau",
+        "country": "CAN",
+        "score": 51.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jean-François Brassard",
+        "country": "CAN",
+        "score": 40.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Claude Verrier",
+        "country": "CAN",
+        "score": 30.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Carl Falardeau",
+        "country": "CAN",
+        "score": 20.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Donald Godbout",
+        "country": "CAN",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3389,
+    "contest_name": "2007 Coupe du QuÃ©bec - Macamic",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3389/2007-coupe-du-quebec-macamic",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Louis-Philippe Jean",
+        "country": "CAN",
+        "score": 78.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 77.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 74.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Yves Ferrier",
+        "country": "CAN",
+        "score": 65.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 63.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jean-François Caron",
+        "country": "CAN",
+        "score": 55.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Martin Primeau",
+        "country": "CAN",
+        "score": 54.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 52.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jean-François Brassard",
+        "country": "CAN",
+        "score": 35.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Carl Falardeau",
+        "country": "CAN",
+        "score": 34.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Claude Verrier",
+        "country": "CAN",
+        "score": 23.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Donald Godbout",
+        "country": "CAN",
+        "score": 13.0
+      }
+    ]
   }
 ]
