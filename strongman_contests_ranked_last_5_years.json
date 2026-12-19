@@ -69625,7 +69625,7 @@
     "tier_multiplier": 5.0,
     "recency_multiplier": 5.0,
     "division": "men",
-    "total_competitors": 6,
+    "total_competitors": 8,
     "raw_difficulty": 0,
     "top_5_finishers": [],
     "results": [
@@ -69633,6 +69633,18 @@
         "rank": "-",
         "person_name": "Austin Andrade",
         "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Thomas Evans",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Ben Glasscock",
+        "country": "GBR",
         "score": 0.0
       },
       {

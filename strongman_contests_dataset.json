@@ -206134,12 +206134,24 @@
     "contest_name": "2027 Strongest Man on Earth",
     "details": "",
     "url": "https://strongmanarchives.com/contests/3382/2027-strongest-man-on-earth",
-    "total_competitors": 6,
+    "total_competitors": 8,
     "results": [
       {
         "rank": "-",
         "person_name": "Austin Andrade",
         "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Thomas Evans",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Ben Glasscock",
+        "country": "GBR",
         "score": 0.0
       },
       {
@@ -207972,6 +207984,180 @@
       {
         "rank": "10",
         "person_name": "Kyle Rayner",
+        "country": "CAN",
+        "score": 13.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3406,
+    "contest_name": "2013 Dubreuilville Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3406/2013-dubreuilville-strongman-challenge",
+    "total_competitors": 14,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jason Bergmann",
+        "country": "USA",
+        "score": 105.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jean-François Caron",
+        "country": "CAN",
+        "score": 101.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Dave Ostlund",
+        "country": "USA",
+        "score": 95.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Maxime Boudreault",
+        "country": "CAN",
+        "score": 89.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Luke Skaarup",
+        "country": "CAN",
+        "score": 76.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Karl Gillingham",
+        "country": "USA",
+        "score": 70.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Eric Rautenberg",
+        "country": "CAN",
+        "score": 63.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Gus Minor",
+        "country": "USA",
+        "score": 56.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Adam Derks",
+        "country": "USA",
+        "score": 47.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Adam Witzel",
+        "country": "CAN",
+        "score": 44.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Jimmy Paquet",
+        "country": "CAN",
+        "score": 40.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Maxim Lemire",
+        "country": "CAN",
+        "score": 38.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Steven Halladay",
+        "country": "CAN",
+        "score": 33.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Ben Thompson",
+        "country": "CAN",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3407,
+    "contest_name": "2014 Dubreuilville Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3407/2014-dubreuilville-strongman-challenge",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jean-François Caron",
+        "country": "CAN",
+        "score": 91.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Maxime Boudreault",
+        "country": "CAN",
+        "score": 78.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Jason Bergmann",
+        "country": "USA",
+        "score": 76.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Adam Derks",
+        "country": "USA",
+        "score": 71.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Eric Rautenberg",
+        "country": "CAN",
+        "score": 69.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jimmy Paquet",
+        "country": "CAN",
+        "score": 55.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Karl Hjelholt",
+        "country": "CAN",
+        "score": 52.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Vincent Lapointe",
+        "country": "CAN",
+        "score": 41.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Ben Thompson",
+        "country": "CAN",
+        "score": 27.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Rob Gordon",
+        "country": "CAN",
+        "score": 13.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Dan Richard",
         "country": "CAN",
         "score": 13.0
       }
