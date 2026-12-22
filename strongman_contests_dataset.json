@@ -208513,31 +208513,2980 @@
     "contest_name": "2005 Callander Highland Games - Strongman",
     "details": "",
     "url": "https://strongmanarchives.com/contests/3415/2005-callander-highland-games-strongman",
-    "total_competitors": 4,
+    "total_competitors": 5,
     "results": [
       {
-        "rank": "-",
+        "rank": "1",
         "person_name": "Geoff Dolan",
         "country": "CAN",
         "score": 0.0
       },
       {
-        "rank": "-",
-        "person_name": "Mark Felix",
-        "country": "GBR",
-        "score": 0.0
-      },
-      {
-        "rank": "-",
+        "rank": "2",
         "person_name": "Mikhail Koklyaev",
         "country": "RUS",
         "score": 0.0
       },
       {
-        "rank": "-",
+        "rank": "3",
+        "person_name": "Mark Felix",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
         "person_name": "Igor Pedan",
         "country": "RUS",
         "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Agris Kazeļņiks",
+        "country": "LAT",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3416,
+    "contest_name": "2005 Coupe du QuÃ©bec - Amos",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3416/2005-coupe-du-quebec-amos",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Dominic Filiou",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Alain Casselman",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Yanick Normandin",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Louis-Philippe Jean",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Martin Primeau",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Martin Tremblay",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Yvon Longpré",
+        "country": "CAN",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3417,
+    "contest_name": "2005 Coupe du QuÃ©bec - Adstock",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3417/2005-coupe-du-quebec-adstock",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dominic Filiou",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Alain Casselman",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Louis-Philippe Jean",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Martin Primeau",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Christian Savoie",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Yanick Normandin",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Martin Tremblay",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Yvon Longpré",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Carl Falardeau",
+        "country": "CAN",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3418,
+    "contest_name": "2025 Masters 50+ Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3418/2025-masters-50-britains-strongest-man",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Richard Birchmore",
+        "country": "ENG",
+        "score": 41.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Craig Sigerson",
+        "country": "SCO",
+        "score": 35.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Alan O'Connor",
+        "country": "ENG",
+        "score": 27.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Scott Lansdowne",
+        "country": "ENG",
+        "score": 24.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Else",
+        "country": "ENG",
+        "score": 22.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Andrew Burns",
+        "country": "ENG",
+        "score": 18.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Martin  Barraclough",
+        "country": "ENG",
+        "score": 15.0
+      },
+      {
+        "rank": "8",
+        "person_name": "George Netherway",
+        "country": "ENG",
+        "score": 6.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Gareth Barber",
+        "country": "ENG",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3419,
+    "contest_name": "2025 Masters Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3419/2025-masters-britains-strongest-man",
+    "total_competitors": 14,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Leon Paterson",
+        "country": "SCO",
+        "score": 56.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Cox",
+        "country": "SCO",
+        "score": 55.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Richard Turrell",
+        "country": "ENG",
+        "score": 54.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Michael Forster",
+        "country": "ENG",
+        "score": 48.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Louis Ripley",
+        "country": "ENG",
+        "score": 42.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Keoghan Litchfield",
+        "country": "ENG",
+        "score": 37.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Dale Marshall",
+        "country": "SCO",
+        "score": 36.5
+      },
+      {
+        "rank": "8",
+        "person_name": "James Merry",
+        "country": "ENG",
+        "score": 35.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Matt Jackson",
+        "country": "ENG",
+        "score": 34.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Greg Stuart",
+        "country": "ENG",
+        "score": 34.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Phil Savin",
+        "country": "ENG",
+        "score": 28.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Alex Curletto",
+        "country": "ITA",
+        "score": 26.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Nathan Young",
+        "country": "WAL",
+        "score": 13.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Jon Jordan",
+        "country": "ENG",
+        "score": 7.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3420,
+    "contest_name": "2025 Masters U105 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3420/2025-masters-u105-britains-strongest-man",
+    "total_competitors": 18,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matthew Cole",
+        "country": "ENG",
+        "score": 85.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Andy McCulloch",
+        "country": "SCO",
+        "score": 83.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Adam Groundrill",
+        "country": "ENG",
+        "score": 72.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Marc  Barton",
+        "country": "ENG",
+        "score": 68.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jonathan Mills",
+        "country": "ENG",
+        "score": 56.5
+      },
+      {
+        "rank": "6",
+        "person_name": "James Clayton",
+        "country": "ENG",
+        "score": 55.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Sean Harris",
+        "country": "ENG",
+        "score": 54.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Steven O'Hagan",
+        "country": "ENG",
+        "score": 52.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Steven Christmas",
+        "country": "SCO",
+        "score": 38.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Iain Wood",
+        "country": "SCO",
+        "score": 37.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Dan  Jennings",
+        "country": "ENG",
+        "score": 34.5
+      },
+      {
+        "rank": "12",
+        "person_name": "James Cadman",
+        "country": "ENG",
+        "score": 32.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Stephen Wilkinson",
+        "country": "ENG",
+        "score": 32.0
+      },
+      {
+        "rank": "14",
+        "person_name": "David Todd",
+        "country": "WAL",
+        "score": 31.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Ben Grant",
+        "country": "ENG",
+        "score": 30.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Karl Mcguire",
+        "country": "ENG",
+        "score": 24.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Sam Hope",
+        "country": "ENG",
+        "score": 18.0
+      },
+      {
+        "rank": "18",
+        "person_name": "David Pinkney",
+        "country": "ENG",
+        "score": 12.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3421,
+    "contest_name": "2025 Masters Britain's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3421/2025-masters-britains-strongest-woman",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sam Taylor",
+        "country": "WAL",
+        "score": 20.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Eve Bennett",
+        "country": "ENG",
+        "score": 15.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Natalie Alleyne",
+        "country": "ENG",
+        "score": 6.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Abbey Durrans",
+        "country": "WAL",
+        "score": 2.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3422,
+    "contest_name": "2025 Masters U73 Britain's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3422/2025-masters-u73-britains-strongest-woman",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Lucy Hardwick",
+        "country": "ENG",
+        "score": 14.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Carys Parry",
+        "country": "WAL",
+        "score": 7.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Diane Lawrence",
+        "country": "ENG",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3423,
+    "contest_name": "2026 U80 The Strongest Lightweights!",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3423/2026-u80-the-strongest-lightweights",
+    "total_competitors": 17,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Richard Molnar",
+        "country": "GBR",
+        "score": 74.5
+      },
+      {
+        "rank": "2",
+        "person_name": "James Watts",
+        "country": "GBR",
+        "score": 72.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sam Blacklock",
+        "country": "GBR",
+        "score": 66.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Andrew Keys",
+        "country": "GBR",
+        "score": 65.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Matt Dudley",
+        "country": "GBR",
+        "score": 65.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Matthew Nice",
+        "country": "GBR",
+        "score": 62.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Graham Williams",
+        "country": "GBR",
+        "score": 61.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Martin Hathaway",
+        "country": "GBR",
+        "score": 59.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Zach Speight",
+        "country": "GBR",
+        "score": 52.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Ben Willis",
+        "country": "GBR",
+        "score": 43.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Chris Sullivan-Orchard",
+        "country": "GBR",
+        "score": 41.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Curtis Hodson",
+        "country": "GBR",
+        "score": 33.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Jonathan Watson",
+        "country": "GBR",
+        "score": 32.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Dean Pearson",
+        "country": "GBR",
+        "score": 31.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Danny Curtis",
+        "country": "GBR",
+        "score": 26.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Lee Cutler",
+        "country": "GBR",
+        "score": 18.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Jordan Thornley",
+        "country": "GBR",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3424,
+    "contest_name": "2001 All Strength Challenge - Victoria",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3424/2001-all-strength-challenge-victoria",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Ed Brost",
+        "country": "CAN",
+        "score": 49.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 42.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jeremiah Strand",
+        "country": "CAN",
+        "score": 30.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Joel Thiessen",
+        "country": "CAN",
+        "score": 30.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Troy Ellis",
+        "country": "CAN",
+        "score": 28.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Bob Owens",
+        "country": "CAN",
+        "score": 28.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Cory Gillespie",
+        "country": "CAN",
+        "score": 25.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Brett Milton",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Scott Hickling",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Delore Lakusta",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Mark Wechter",
+        "country": "CAN",
+        "score": 9.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3425,
+    "contest_name": "2026 Masters Britain's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3425/2026-masters-britains-strongest-woman",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Claire Myler",
+        "country": "WAL",
+        "score": 20.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Rajuska Podojahina",
+        "country": "ENG",
+        "score": 13.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Natalie Alleyne",
+        "country": "ENG",
+        "score": 11.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Emma Carr",
+        "country": "ENG",
+        "score": 3.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3426,
+    "contest_name": "2026 Masters U73 Britain's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3426/2026-masters-u73-britains-strongest-woman",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tiffany Peters",
+        "country": "ENG",
+        "score": 33.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tatiana Cousins",
+        "country": "SVK",
+        "score": 25.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Lucy Hardwick",
+        "country": "ENG",
+        "score": 24.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Carys Parry",
+        "country": "WAL",
+        "score": 20.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Angelika Nowak",
+        "country": "ENG",
+        "score": 14.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Suzzi MacMillan",
+        "country": "SCO",
+        "score": 7.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Amanda Digweed",
+        "country": "ENG",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3427,
+    "contest_name": "2026 Masters 50+ Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3427/2026-masters-50-britains-strongest-man",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Richard Birchmore",
+        "country": "ENG",
+        "score": 33.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Daniel Yexley",
+        "country": "ENG",
+        "score": 27.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Alan O'Connor",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Craig Sigerson",
+        "country": "SCO",
+        "score": 17.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Garry  Burt",
+        "country": "SCO",
+        "score": 17.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Ivan Murphy",
+        "country": "GBR",
+        "score": 10.0
+      },
+      {
+        "rank": "7",
+        "person_name": "John Else",
+        "country": "ENG",
+        "score": 9.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3428,
+    "contest_name": "2026 Masters Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3428/2026-masters-britains-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Richard Turrell",
+        "country": "ENG",
+        "score": 46.0
+      },
+      {
+        "rank": "2",
+        "person_name": "James Merry",
+        "country": "ENG",
+        "score": 42.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dougie Black",
+        "country": "SCO",
+        "score": 41.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Michael Forster",
+        "country": "ENG",
+        "score": 41.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Louis Ripley",
+        "country": "ENG",
+        "score": 39.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Owen Wathan",
+        "country": "WAL",
+        "score": 29.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ryan Gray",
+        "country": "ENG",
+        "score": 20.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Ben Nixon",
+        "country": "WAL",
+        "score": 17.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Calum Brodie",
+        "country": "SCO",
+        "score": 8.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Alastair McClelland",
+        "country": "IRL",
+        "score": 7.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Nick Cox",
+        "country": "SCO",
+        "score": 6.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3429,
+    "contest_name": "2026 Masters U105 Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3429/2026-masters-u105-britains-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Andy McCulloch",
+        "country": "SCO",
+        "score": 51.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jonathan Mills",
+        "country": "ENG",
+        "score": 42.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Mark Cummins",
+        "country": "ENG",
+        "score": 40.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Harris",
+        "country": "ENG",
+        "score": 37.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Paul Coates",
+        "country": "ENG",
+        "score": 36.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Simon Walsh",
+        "country": "ENG",
+        "score": 27.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Larry Wood",
+        "country": "SCO",
+        "score": 25.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Nathan Szuchnik",
+        "country": "WAL",
+        "score": 23.0
+      },
+      {
+        "rank": "9",
+        "person_name": "John  Williams",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "10",
+        "person_name": "David Todd",
+        "country": "WAL",
+        "score": 14.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Sean Murphy",
+        "country": "WAL",
+        "score": 7.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3430,
+    "contest_name": "2025 Masters England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3430/2025-masters-englands-strongest-woman",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Michaela Pearson",
+        "country": "ENG",
+        "score": 20.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Gemma Marks",
+        "country": "ENG",
+        "score": 15.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Cally Gould",
+        "country": "ENG",
+        "score": 10.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Rosie Sallis",
+        "country": "ENG",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3431,
+    "contest_name": "2025 Masters U73 England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3431/2025-masters-u73-englands-strongest-woman",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Lucy Hardwick",
+        "country": "ENG",
+        "score": 8.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Elizabeth Seeds",
+        "country": "ENG",
+        "score": 7.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3432,
+    "contest_name": "2025 Masters 50+ England's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3432/2025-masters-50-englands-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Richard Birchmore",
+        "country": "ENG",
+        "score": 59.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Alan O'Connor",
+        "country": "ENG",
+        "score": 52.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrew Burns",
+        "country": "ENG",
+        "score": 43.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Paul Fowler",
+        "country": "ENG",
+        "score": 40.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Martin  Barraclough",
+        "country": "ENG",
+        "score": 36.0
+      },
+      {
+        "rank": "6",
+        "person_name": "John Else",
+        "country": "ENG",
+        "score": 30.0
+      },
+      {
+        "rank": "7",
+        "person_name": "J Shanks",
+        "country": "ENG",
+        "score": 28.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Gareth Barber",
+        "country": "ENG",
+        "score": 25.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Danny Hunter",
+        "country": "ENG",
+        "score": 14.0
+      },
+      {
+        "rank": "10",
+        "person_name": "George Netherway",
+        "country": "ENG",
+        "score": 13.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Bob Glover",
+        "country": "ENG",
+        "score": 10.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Gareth Wallace",
+        "country": "ENG",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3433,
+    "contest_name": "2025 Masters England's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3433/2025-masters-englands-strongest-man",
+    "total_competitors": 23,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "James Merry",
+        "country": "ENG",
+        "score": 99.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Richard Turrell",
+        "country": "ENG",
+        "score": 94.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Gav Conlin",
+        "country": "ENG",
+        "score": 93.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Thomas Cane",
+        "country": "ENG",
+        "score": 91.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Keoghan Litchfield",
+        "country": "ENG",
+        "score": 89.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Duncan Reith",
+        "country": "ENG",
+        "score": 81.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Rob Morgan",
+        "country": "ENG",
+        "score": 77.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Kiel Dewar",
+        "country": "ENG",
+        "score": 76.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Louis Ripley",
+        "country": "ENG",
+        "score": 73.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Phil Savin",
+        "country": "ENG",
+        "score": 58.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Jon Jordan",
+        "country": "ENG",
+        "score": 58.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Brendan Shepherd",
+        "country": "ENG",
+        "score": 57.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Matt Jackson",
+        "country": "ENG",
+        "score": 56.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Phil Moss",
+        "country": "ENG",
+        "score": 56.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Steven Allen",
+        "country": "ENG",
+        "score": 54.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Adam Kitchener",
+        "country": "ENG",
+        "score": 50.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Gareth Pavey",
+        "country": "ENG",
+        "score": 49.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Adam Elcombe",
+        "country": "ENG",
+        "score": 46.5
+      },
+      {
+        "rank": "19",
+        "person_name": "Ryan Myler",
+        "country": "ENG",
+        "score": 38.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Ben Kelly",
+        "country": "ENG",
+        "score": 24.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Lee Bage",
+        "country": "ENG",
+        "score": 21.5
+      },
+      {
+        "rank": "22",
+        "person_name": "Magnus  Tordraighen",
+        "country": "ENG",
+        "score": 14.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Chris Edwards",
+        "country": "ENG",
+        "score": 10.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3434,
+    "contest_name": "2025 Masters U105 England's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3434/2025-masters-u105-englands-strongest-man",
+    "total_competitors": 14,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Marc  Barton",
+        "country": "ENG",
+        "score": 64.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Adam Groundrill",
+        "country": "ENG",
+        "score": 63.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sam Hope",
+        "country": "ENG",
+        "score": 49.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Ben Grant",
+        "country": "ENG",
+        "score": 47.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Harris",
+        "country": "ENG",
+        "score": 45.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Dan  Jennings",
+        "country": "ENG",
+        "score": 44.5
+      },
+      {
+        "rank": "7",
+        "person_name": "David Pinkney",
+        "country": "ENG",
+        "score": 41.5
+      },
+      {
+        "rank": "8",
+        "person_name": "James Cadman",
+        "country": "ENG",
+        "score": 38.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Darren Collett",
+        "country": "ENG",
+        "score": 23.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Richard Hiley",
+        "country": "ENG",
+        "score": 22.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Karl Mcguire",
+        "country": "ENG",
+        "score": 21.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Chris Wright",
+        "country": "ENG",
+        "score": 21.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Michael Venables",
+        "country": "ENG",
+        "score": 20.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Jonathan Barton",
+        "country": "ENG",
+        "score": 16.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3435,
+    "contest_name": "2001 All Strength Challenge - Trenton",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3435/2001-all-strength-challenge-trenton",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 22.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Peter Galer",
+        "country": "CAN",
+        "score": 20.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Conor Kelly",
+        "country": "CAN",
+        "score": 18.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Josh Hewett",
+        "country": "CAN",
+        "score": 15.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Greg Villamere",
+        "country": "CAN",
+        "score": 11.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3436,
+    "contest_name": "2001 All Strength Challenge - Toronto",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3436/2001-all-strength-challenge-toronto",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 28.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Peter Galer",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dave Van Boxtel",
+        "country": "CAN",
+        "score": 21.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Conor Kelly",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 17.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Greg Villamere",
+        "country": "CAN",
+        "score": 17.0
+      },
+      {
+        "rank": "7",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 12.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3437,
+    "contest_name": "2001 Ontario's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3437/2001-ontarios-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 106.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 97.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Chris Ronson",
+        "country": "CAN",
+        "score": 76.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mark Lozer",
+        "country": "CAN",
+        "score": 72.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Rob Verkest",
+        "country": "CAN",
+        "score": 69.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 65.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 64.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Simon Helwig",
+        "country": "CAN",
+        "score": 63.0
+      },
+      {
+        "rank": "9",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 57.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Chad Fowler",
+        "country": "CAN",
+        "score": 47.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Dave Van Boxtel",
+        "country": "CAN",
+        "score": 41.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Jason Lynds",
+        "country": "CAN",
+        "score": 38.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3438,
+    "contest_name": "2001 Big Sky's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3438/2001-big-skys-strongest-man",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Randy Davis",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Beerd Beekman",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jesse Marunde",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Eric Zaveta",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Grant Higa",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Mike Kromer",
+        "country": "USA",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3439,
+    "contest_name": "2002 Western Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3439/2002-western-canadas-strongest-man",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 39.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Maurice Paquette",
+        "country": "CAN",
+        "score": 32.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Cory Gillespie",
+        "country": "CAN",
+        "score": 29.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Brad Provick",
+        "country": "CAN",
+        "score": 20.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Alan Block",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Shewchuk",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Mike Gallant",
+        "country": "CAN",
+        "score": 11.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Mitch Tkachuk",
+        "country": "CAN",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3440,
+    "contest_name": "2001 All Strength Challenge - Petawawa",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3440/2001-all-strength-challenge-petawawa",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 38.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Mark Lozer",
+        "country": "CAN",
+        "score": 31.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Steve Lozer",
+        "country": "CAN",
+        "score": 26.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Greg Villamere",
+        "country": "CAN",
+        "score": 23.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jean-Pierre Houle",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Giles Sharpe",
+        "country": "CAN",
+        "score": 13.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Patrick Dufour",
+        "country": "CAN",
+        "score": 6.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Scott Tyrie",
+        "country": "CAN",
+        "score": 6.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3441,
+    "contest_name": "2002 All Strength Challenge - Calgary",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3441/2002-all-strength-challenge-calgary",
+    "total_competitors": 15,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 98.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 96.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Grant McReynolds",
+        "country": "CAN",
+        "score": 94.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Cory Gillespie",
+        "country": "CAN",
+        "score": 71.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Bob Owens",
+        "country": "CAN",
+        "score": 59.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Alan Block",
+        "country": "CAN",
+        "score": 56.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Scott Hickling",
+        "country": "CAN",
+        "score": 53.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tim Sinclair",
+        "country": "CAN",
+        "score": 47.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Mitch Tkachuk",
+        "country": "CAN",
+        "score": 44.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Kiyo Pearson",
+        "country": "CAN",
+        "score": 34.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Roger Smith",
+        "country": "CAN",
+        "score": 33.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Sean Langford",
+        "country": "CAN",
+        "score": 33.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Tim Griffith",
+        "country": "CAN",
+        "score": 32.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Mike Gallant",
+        "country": "CAN",
+        "score": 31.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Larry Zimmer",
+        "country": "CAN",
+        "score": 21.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3442,
+    "contest_name": "2002 All Strength Challenge - Halifax",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3442/2002-all-strength-challenge-halifax",
+    "total_competitors": 26,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 168.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 160.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Grant McReynolds",
+        "country": "CAN",
+        "score": 160.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jamie Peppard",
+        "country": "CAN",
+        "score": 147.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Shane Murphy",
+        "country": "CAN",
+        "score": 136.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 135.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Glen Dewtie",
+        "country": "CAN",
+        "score": 129.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Scott Hickling",
+        "country": "CAN",
+        "score": 126.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 117.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Brad Carty",
+        "country": "CAN",
+        "score": 115.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Jonathan Hickey",
+        "country": "CAN",
+        "score": 114.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Troy Tutty",
+        "country": "CAN",
+        "score": 95.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Craig Hurford",
+        "country": "CAN",
+        "score": 88.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Wayne Arnburg",
+        "country": "CAN",
+        "score": 86.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Andrew Dudka",
+        "country": "CAN",
+        "score": 80.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Troy MacCallum",
+        "country": "CAN",
+        "score": 71.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Guy DesRoches",
+        "country": "CAN",
+        "score": 68.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Stephen MacQuarrie",
+        "country": "CAN",
+        "score": 64.5
+      },
+      {
+        "rank": "19",
+        "person_name": "Jamie Emberley",
+        "country": "CAN",
+        "score": 63.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Shane O'Leary",
+        "country": "CAN",
+        "score": 62.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Tyler Hayes",
+        "country": "CAN",
+        "score": 60.0
+      },
+      {
+        "rank": "22",
+        "person_name": "Alan Wetmore",
+        "country": "CAN",
+        "score": 46.0
+      },
+      {
+        "rank": "23",
+        "person_name": "Danny Deagle",
+        "country": "CAN",
+        "score": 40.0
+      },
+      {
+        "rank": "24",
+        "person_name": "Charles Meyers",
+        "country": "CAN",
+        "score": 27.0
+      },
+      {
+        "rank": "25",
+        "person_name": "David Mackey",
+        "country": "CAN",
+        "score": 20.0
+      },
+      {
+        "rank": "26",
+        "person_name": "Shaun O'Neil",
+        "country": "CAN",
+        "score": 1.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3443,
+    "contest_name": "2002 All Strength Challenge - Wasaga Beach",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3443/2002-all-strength-challenge-wasaga-beach",
+    "total_competitors": 21,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 143.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 127.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Martin Brisebois",
+        "country": "CAN",
+        "score": 119.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Peter Galer",
+        "country": "CAN",
+        "score": 117.5
+      },
+      {
+        "rank": "5",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 115.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 113.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ryan Silverson",
+        "country": "CAN",
+        "score": 84.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Conor Kelly",
+        "country": "CAN",
+        "score": 81.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Josh Hewett",
+        "country": "CAN",
+        "score": 77.5
+      },
+      {
+        "rank": "10",
+        "person_name": "José Plante",
+        "country": "CAN",
+        "score": 74.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 71.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Paul Coveny",
+        "country": "CAN",
+        "score": 71.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Craig Steward",
+        "country": "CAN",
+        "score": 66.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Richard Lyndon",
+        "country": "CAN",
+        "score": 60.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Simon Helwig",
+        "country": "CAN",
+        "score": 31.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Cliff Sweeting",
+        "country": "CAN",
+        "score": 29.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Ian MacLean",
+        "country": "CAN",
+        "score": 22.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Jamie Aszmies",
+        "country": "CAN",
+        "score": 21.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Jeff King",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "20",
+        "person_name": "Giles Sharpe",
+        "country": "CAN",
+        "score": 15.0
+      },
+      {
+        "rank": "21",
+        "person_name": "Patrick Dufour",
+        "country": "CAN",
+        "score": 11.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3444,
+    "contest_name": "2002 All Strength Challenge - Toronto",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3444/2002-all-strength-challenge-toronto",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 38.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Geoff Dolan",
+        "country": "CAN",
+        "score": 34.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 24.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Steve Bourgeois",
+        "country": "CAN",
+        "score": 19.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Grant McReynolds",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Martin Brisebois",
+        "country": "CAN",
+        "score": 13.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Peter Galer",
+        "country": "CAN",
+        "score": 12.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3445,
+    "contest_name": "2002 All Strength Challenge - Lac-Etchemin",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3445/2002-all-strength-challenge-lac-etchemin",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 77.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessen Paulin",
+        "country": "CAN",
+        "score": 76.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Franky Bonneau",
+        "country": "CAN",
+        "score": 70.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 54.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jean-Pierre Houle",
+        "country": "CAN",
+        "score": 54.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Yanick Normandin",
+        "country": "CAN",
+        "score": 42.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Jesse Snadden",
+        "country": "CAN",
+        "score": 36.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Nicolas Rouleau",
+        "country": "CAN",
+        "score": 35.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Daniel Houle",
+        "country": "CAN",
+        "score": 31.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Ivan Rouleau",
+        "country": "CAN",
+        "score": 30.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Anthony Arless",
+        "country": "CAN",
+        "score": 22.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Steeve Boucher",
+        "country": "CAN",
+        "score": 17.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3446,
+    "contest_name": "2002 Ontario's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3446/2002-ontarios-strongest-man",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mark Lozer",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ryan Green",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Travis Lyndon",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Sean Bates",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "John Dungey",
+        "country": "CAN",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3447,
+    "contest_name": "2023 Masters 50+ Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3447/2023-masters-50-britains-strongest-man",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dale Peters",
+        "country": "WAL",
+        "score": 46.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick  Miles",
+        "country": "ENG",
+        "score": 36.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Ivan Murphy",
+        "country": "GBR",
+        "score": 34.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Anthony Clegg",
+        "country": "ENG",
+        "score": 32.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Andrew Burns",
+        "country": "ENG",
+        "score": 25.0
+      },
+      {
+        "rank": "6",
+        "person_name": "George Netherway",
+        "country": "ENG",
+        "score": 12.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Gareth Barber",
+        "country": "ENG",
+        "score": 10.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Paul Wood",
+        "country": "ENG",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3448,
+    "contest_name": "2024 England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3448/2024-englands-strongest-woman",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Katie Smith",
+        "country": "ENG",
+        "score": 63.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Anna Stelfox",
+        "country": "ENG",
+        "score": 56.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Maxine Winter",
+        "country": "ENG",
+        "score": 49.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Stephanie Dutton",
+        "country": "ENG",
+        "score": 45.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Victoria Nuttall",
+        "country": "ENG",
+        "score": 40.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Kat  Kampa",
+        "country": "ENG",
+        "score": 34.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Holly Ford",
+        "country": "ENG",
+        "score": 33.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Becky Mills",
+        "country": "ENG",
+        "score": 29.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Stacey-Anne Pope",
+        "country": "ENG",
+        "score": 28.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Grace Hilbourne",
+        "country": "ENG",
+        "score": 22.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Eve Bennett",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Darcy Bowker",
+        "country": "ENG",
+        "score": 8.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Hannah Johnstone",
+        "country": "ENG",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3449,
+    "contest_name": "2024 U82 England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3449/2024-u82-englands-strongest-woman",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Leanne Coghlan",
+        "country": "ENG",
+        "score": 41.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Gemma Ferguson",
+        "country": "ENG",
+        "score": 38.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Emma Grunnill",
+        "country": "ENG",
+        "score": 35.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jo Spence",
+        "country": "ENG",
+        "score": 32.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Pandora Holladay",
+        "country": "ENG",
+        "score": 24.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Rebecca Gandy",
+        "country": "ENG",
+        "score": 21.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Abbey Scrivens",
+        "country": "ENG",
+        "score": 20.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Lucy Hardwick",
+        "country": "ENG",
+        "score": 19.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Florence Gerakios",
+        "country": "ENG",
+        "score": 17.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Kelly Sykes",
+        "country": "ENG",
+        "score": 6.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Jordan Davison",
+        "country": "ENG",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3450,
+    "contest_name": "2024 U73 England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3450/2024-u73-englands-strongest-woman",
+    "total_competitors": 15,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Alexandra Alexa",
+        "country": "ENG",
+        "score": 51.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Laura Hollywood",
+        "country": "ENG",
+        "score": 49.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jess Tait",
+        "country": "ENG",
+        "score": 48.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Rosie Abercrombie",
+        "country": "ENG",
+        "score": 44.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Rachael Greathead",
+        "country": "ENG",
+        "score": 44.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Emily Norley",
+        "country": "ENG",
+        "score": 42.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Hannah Lax",
+        "country": "ENG",
+        "score": 41.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Sian Stewart",
+        "country": "ENG",
+        "score": 32.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Nikki Ellerington",
+        "country": "ENG",
+        "score": 31.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Isy Etherington",
+        "country": "ENG",
+        "score": 20.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Eliza Bull",
+        "country": "ENG",
+        "score": 19.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Laura Campbell",
+        "country": "ENG",
+        "score": 16.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Lucy Taylor",
+        "country": "ENG",
+        "score": 16.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Briony Duerden",
+        "country": "ENG",
+        "score": 13.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Millie Flanagan",
+        "country": "ENG",
+        "score": 7.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3451,
+    "contest_name": "2024 U64 England's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3451/2024-u64-englands-strongest-woman",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Shannon Smith",
+        "country": "ENG",
+        "score": 26.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tatiana Cousins",
+        "country": "SVK",
+        "score": 23.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Harriet Prestwood",
+        "country": "ENG",
+        "score": 17.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Tiffany Peters",
+        "country": "ENG",
+        "score": 14.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Hester Occomore",
+        "country": "ENG",
+        "score": 12.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Kim Ogden",
+        "country": "ENG",
+        "score": 10.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Ellie Carroll",
+        "country": "ENG",
+        "score": 7.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3452,
+    "contest_name": "2024 U80 England's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3452/2024-u80-englands-strongest-man",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Joe Kennedy",
+        "country": "ENG",
+        "score": 154.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Richard Molnar",
+        "country": "ENG",
+        "score": 153.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Tim  Daglish",
+        "country": "ENG",
+        "score": 149.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Thomas Hulme",
+        "country": "ENG",
+        "score": 142.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Connor Cowens",
+        "country": "ENG",
+        "score": 138.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Andrew Keys",
+        "country": "ENG",
+        "score": 129.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Chris  Cassidy",
+        "country": "ENG",
+        "score": 128.5
+      },
+      {
+        "rank": "8",
+        "person_name": "George Latham",
+        "country": "ENG",
+        "score": 109.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Jonah O'Brien",
+        "country": "ENG",
+        "score": 109.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3453,
+    "contest_name": "2012 WSF World Cup Ukraine",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3453/2012-wsf-world-cup-ukraine",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Oleksandr Lashyn",
+        "country": "UKR",
+        "score": 39.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Viktor Yurchenko",
+        "country": "UKR",
+        "score": 25.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ari Gunnarsson",
+        "country": "ISL",
+        "score": 22.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Richard van der Linden",
+        "country": "NED",
+        "score": 18.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Oleksandr Pekanov",
+        "country": "UKR",
+        "score": 16.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Rolands Gulbis",
+        "country": "LAT",
+        "score": 10.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Tarmo Mitt",
+        "country": "EST",
+        "score": 6.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Dmitry Nagorny",
+        "country": "RUS",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3454,
+    "contest_name": "2024 Trans-Trasman Strongman Cup",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3454/2024-trans-trasman-strongman-cup",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": "460 kg"
+      }
+    ]
+  },
+  {
+    "contest_id": 3455,
+    "contest_name": "2012 Dubreuilville Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3455/2012-dubreuilville-strongman-challenge",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jean-François Caron",
+        "country": "CAN",
+        "score": 96.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Dave Ostlund",
+        "country": "USA",
+        "score": 83.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Luke Skaarup",
+        "country": "CAN",
+        "score": 80.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Maxime Boudreault",
+        "country": "CAN",
+        "score": 65.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Tommy Miller",
+        "country": "USA",
+        "score": 60.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Lance Lavallee",
+        "country": "CAN",
+        "score": 55.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Eric Rautenberg",
+        "country": "CAN",
+        "score": 50.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jeff Peterson",
+        "country": "USA",
+        "score": 41.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Eric Brady",
+        "country": "CAN",
+        "score": 40.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Gus Minor",
+        "country": "USA",
+        "score": 34.0
+      },
+      {
+        "rank": "11",
+        "person_name": "David Langer",
+        "country": "USA",
+        "score": 24.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Brent Hamm",
+        "country": "CAN",
+        "score": 16.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Éric Bilodeau",
+        "country": "CAN",
+        "score": 13.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3456,
+    "contest_name": "2011 Dubreuilville Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3456/2011-dubreuilville-strongman-challenge",
+    "total_competitors": 15,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dave Ostlund",
+        "country": "USA",
+        "score": 106.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Mike Saunders",
+        "country": "CAN",
+        "score": 103.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Luke Skaarup",
+        "country": "CAN",
+        "score": 90.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Joel Dircks",
+        "country": "USA",
+        "score": 81.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Lance Lavallee",
+        "country": "CAN",
+        "score": 76.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Eric Rautenberg",
+        "country": "CAN",
+        "score": 75.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Dallas Hogan",
+        "country": "CAN",
+        "score": 66.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Kyle Rayner",
+        "country": "CAN",
+        "score": 66.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Drew Bawden",
+        "country": "CAN",
+        "score": 59.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Maxim Lemire",
+        "country": "CAN",
+        "score": 55.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Gus Minor",
+        "country": "USA",
+        "score": 46.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Adam Witzel",
+        "country": "CAN",
+        "score": 40.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Craig Bongelli",
+        "country": "CAN",
+        "score": 35.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Brent Hamm",
+        "country": "CAN",
+        "score": 25.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Len Elliott",
+        "country": "CAN",
+        "score": 21.5
       }
     ]
   }
