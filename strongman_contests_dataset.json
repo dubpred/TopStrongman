@@ -211672,5 +211672,623 @@
         "score": 6.0
       }
     ]
+  },
+  {
+    "contest_id": 3460,
+    "contest_name": "1992 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3460/1992-new-zealands-strongest-man",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3461,
+    "contest_name": "1994 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3461/1994-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Shannon Barwood",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Graeme Magee",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3462,
+    "contest_name": "1995 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3462/1995-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paul Kingi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Pouri Rakete-Stones",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3463,
+    "contest_name": "1996 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3463/1996-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Pouri Rakete-Stones",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Craig Young",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3464,
+    "contest_name": "1993 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3464/1993-new-zealands-strongest-man",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 72.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Allan Hallberg",
+        "country": "NZL",
+        "score": 64.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Sean Hika",
+        "country": "NZL",
+        "score": 58.0
+      },
+      {
+        "rank": "4",
+        "person_name": "George Davis",
+        "country": "NZL",
+        "score": 52.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Stephen Lynch",
+        "country": "NZL",
+        "score": 47.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Frank Boulgaris",
+        "country": "NZL",
+        "score": 39.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Shannon Barwood",
+        "country": "NZL",
+        "score": 38.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Bryan Samuel",
+        "country": "NZL",
+        "score": 33.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3465,
+    "contest_name": "1997 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3465/1997-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matt Rossiter",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Scott Green",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3466,
+    "contest_name": "1999 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3466/1999-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Matt Rossiter",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Matt Ashworth",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Nick McNamee",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3467,
+    "contest_name": "2000 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3467/2000-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick McNamee",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Matt Rossiter",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Pat Hellier",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3468,
+    "contest_name": "2003 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3468/2003-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Darren Farrow",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Levi Vaoga",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrew Souter",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3469,
+    "contest_name": "2004 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3469/2004-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Carl Waitoa",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Nick McNamee",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3470,
+    "contest_name": "2005 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3470/2005-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Darren Farrow",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mick Cottrell",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3471,
+    "contest_name": "2006 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3471/2006-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Robert Orec",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Mark Mete",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jono MacFarlane",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3472,
+    "contest_name": "2007 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3472/2007-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jono MacFarlane",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Richard Kilgour",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3473,
+    "contest_name": "2008 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3473/2008-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jono MacFarlane",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mick Cottrell",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3474,
+    "contest_name": "2009 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3474/2009-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sam Magele",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Nate Williams",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3475,
+    "contest_name": "2010 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3475/2010-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dale Shepherd",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mike  Olsen",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3476,
+    "contest_name": "2011 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3476/2011-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sam Magele",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mark Mete",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3477,
+    "contest_name": "2012 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3477/2012-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colm Woulfe",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sam Magele",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3478,
+    "contest_name": "1991 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3478/1991-new-zealands-strongest-man",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colin Cox",
+        "country": "NZL",
+        "score": 64.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Allan Hallberg",
+        "country": "NZL",
+        "score": 60.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Frank Boulgaris",
+        "country": "NZL",
+        "score": 59.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Grant Curtin",
+        "country": "NZL",
+        "score": 52.0
+      },
+      {
+        "rank": "5",
+        "person_name": "James Duffy",
+        "country": "NZL",
+        "score": 48.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Phil Thom",
+        "country": "NZL",
+        "score": 46.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3479,
+    "contest_name": "2013 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3479/2013-new-zealands-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colm Woulfe",
+        "country": "NZL",
+        "score": 77.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 61.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Hayden Kumerich",
+        "country": "NZL",
+        "score": 59.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mark Mete",
+        "country": "NZL",
+        "score": 54.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Poole",
+        "country": "NZL",
+        "score": 45.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Daniel Lambert",
+        "country": "NZL",
+        "score": 39.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Danny Nemani",
+        "country": "NZL",
+        "score": 36.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Alex Orwin",
+        "country": "NZL",
+        "score": 34.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Rudolph Sadaraka",
+        "country": "NZL",
+        "score": 22.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Jing He",
+        "country": "NZL",
+        "score": 11.0
+      }
+    ]
   }
 ]
