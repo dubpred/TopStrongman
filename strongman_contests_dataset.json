@@ -212290,5 +212290,764 @@
         "score": 11.0
       }
     ]
+  },
+  {
+    "contest_id": 3480,
+    "contest_name": "2015 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3480/2015-new-zealands-strongest-man",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 95.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 82.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Rongo Keene",
+        "country": "AUS",
+        "score": 81.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jono MacFarlane",
+        "country": "NZL",
+        "score": 62.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Poole",
+        "country": "NZL",
+        "score": 61.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 48.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Rudolph Sadaraka",
+        "country": "NZL",
+        "score": 48.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 43.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Colin Sparey",
+        "country": "NZL",
+        "score": 42.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Mason Douglas-Cartwright",
+        "country": "NZL",
+        "score": 37.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Nigel Cordes",
+        "country": "NZL",
+        "score": 37.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Tod Foster",
+        "country": "NZL",
+        "score": 34.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Dean Sinclair",
+        "country": "NZL",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3481,
+    "contest_name": "2014 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3481/2014-new-zealands-strongest-man",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Colm Woulfe",
+        "country": "NZL",
+        "score": 94.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 82.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 80.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Sam Magele",
+        "country": "NZL",
+        "score": 73.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Nick Hansen",
+        "country": "NZL",
+        "score": 68.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Rongo Keene",
+        "country": "AUS",
+        "score": 66.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ethan Foote",
+        "country": "NZL",
+        "score": 56.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Sean Poole",
+        "country": "NZL",
+        "score": 53.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Rudolph Sadaraka",
+        "country": "NZL",
+        "score": 49.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Tod Foster",
+        "country": "NZL",
+        "score": 34.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Alex Orwin",
+        "country": "NZL",
+        "score": 33.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 27.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Chris Latham",
+        "country": "NZL",
+        "score": 7.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3482,
+    "contest_name": "2019 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3482/2019-new-zealands-strongest-man",
+    "total_competitors": 12,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Stanley Cocker",
+        "country": "NZL",
+        "score": 81.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jono MacFarlane",
+        "country": "NZL",
+        "score": 81.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 80.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Connor Mocke",
+        "country": "NZL",
+        "score": 58.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 56.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Tommy Taylor",
+        "country": "NZL",
+        "score": 55.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 49.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jarom Vaimalu",
+        "country": "NZL",
+        "score": 46.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Eruera Wirihana",
+        "country": "NZL",
+        "score": 38.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Andrew Wain",
+        "country": "NZL",
+        "score": 29.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Callum McConachy",
+        "country": "NZL",
+        "score": 26.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Rich  Farrell",
+        "country": "NZL",
+        "score": 23.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3483,
+    "contest_name": "2018 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3483/2018-new-zealands-strongest-man",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Stanley Cocker",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Hola Eleazar",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Kyp Kotzikas",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Bruce Dilla",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Gareth Austin",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Callum McConachy",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tommy Taylor",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Whetu Flesher",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3484,
+    "contest_name": "2017 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3484/2017-new-zealands-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Eddie Williams",
+        "country": "AUS",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Zhan Matene",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Rudolph Sadaraka",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Kyp Kotzikas",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Andrew Wain",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Jacob Sionepeni",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Erin Siliga Toma",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3485,
+    "contest_name": "2016 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3485/2016-new-zealands-strongest-man",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 78.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Reuben de Jong",
+        "country": "NZL",
+        "score": 75.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Rongo Keene",
+        "country": "AUS",
+        "score": 70.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Sam Magele",
+        "country": "NZL",
+        "score": 61.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 56.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Rudolph Sadaraka",
+        "country": "NZL",
+        "score": 46.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 35.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Bruce Dilla",
+        "country": "NZL",
+        "score": 27.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Andrew Wain",
+        "country": "NZL",
+        "score": 25.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Nick Fegan",
+        "country": "NZL",
+        "score": 24.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Jacob Sionepeni",
+        "country": "NZL",
+        "score": 21.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3486,
+    "contest_name": "2022 New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3486/2022-new-zealands-strongest-man",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "David Johansson",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Logan",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Hex Kingi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Connor Mocke",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Rich  Farrell",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3487,
+    "contest_name": "2022 Masters New Zealand's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3487/2022-masters-new-zealands-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Hex Kingi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Rich  Farrell",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3488,
+    "contest_name": "2023 Masters Britain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3488/2023-masters-britains-strongest-man",
+    "total_competitors": 18,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Laurence Shahlaei",
+        "country": "ENG",
+        "score": 97.5
+      },
+      {
+        "rank": "2",
+        "person_name": "James Stewart",
+        "country": "GBR",
+        "score": 96.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Glen Cutler",
+        "country": "ENG",
+        "score": 85.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Mike Arkwright",
+        "country": "ENG",
+        "score": 76.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Matthew Riddall",
+        "country": "ESP",
+        "score": 74.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Øyvind Skjævesland Gustavsen",
+        "country": "NOR",
+        "score": 72.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Jason Knights",
+        "country": "ENG",
+        "score": 61.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Jonathan Hines",
+        "country": "ENG",
+        "score": 54.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Alex  Shepherd",
+        "country": "SCO",
+        "score": 53.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Alan  Grieves",
+        "country": "ENG",
+        "score": 49.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Jon  Bleach",
+        "country": "ENG",
+        "score": 43.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Dan Thomas",
+        "country": "ENG",
+        "score": 42.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Tony Marshall",
+        "country": "GBR",
+        "score": 40.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Matt Jackson",
+        "country": "ENG",
+        "score": 37.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Kieron Evans",
+        "country": "WAL",
+        "score": 34.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Wayne Kennedy",
+        "country": "ENG",
+        "score": 28.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Keoghan Litchfield",
+        "country": "ENG",
+        "score": 23.0
+      },
+      {
+        "rank": "18",
+        "person_name": "David Jonah Wright",
+        "country": "ENG",
+        "score": 22.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3489,
+    "contest_name": "2019 Southern Hemisphere's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3489/2019-southern-hemispheres-strongest-man",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Eddie Williams",
+        "country": "AUS",
+        "score": 30.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Luke Reynolds",
+        "country": "AUS",
+        "score": 25.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 13.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Jay Waicokacola",
+        "country": "AUS",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3490,
+    "contest_name": "2019 Southern Hemisphere's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3490/2019-southern-hemispheres-strongest-woman",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Alana Curnow",
+        "country": "AUS",
+        "score": 41.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Shayna Wirihana",
+        "country": "NZL",
+        "score": 39.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Nicole Genrich",
+        "country": "AUS",
+        "score": 32.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Alli Goodsell",
+        "country": "AUS",
+        "score": 20.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Amy Ferris",
+        "country": "NZL",
+        "score": 20.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Laura Carter",
+        "country": "NZL",
+        "score": 9.0
+      }
+    ]
   }
 ]
