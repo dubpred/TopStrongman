@@ -213049,5 +213049,107 @@
         "score": 9.0
       }
     ]
+  },
+  {
+    "contest_id": 3491,
+    "contest_name": "2017 U82 Strongest Woman in the World",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3491/2017-u82-strongest-woman-in-the-world",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Kimberly Lawrance",
+        "country": "USA",
+        "score": 23.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Kate Mitchell-Parker",
+        "country": "AUS",
+        "score": 18.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Brittany Diamond",
+        "country": "USA",
+        "score": 15.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jana Vašková",
+        "country": "SVK",
+        "score": 12.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Mária  Kubičková",
+        "country": "SVK",
+        "score": 2.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3492,
+    "contest_name": "2017 U64 Strongest Woman in the World",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3492/2017-u64-strongest-woman-in-the-world",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Leslie Hofheins",
+        "country": "USA",
+        "score": 37.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Laura Anderson",
+        "country": "USA",
+        "score": 31.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Keya Woodland",
+        "country": "AUS",
+        "score": 26.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jessica Theaker",
+        "country": "CAN",
+        "score": 25.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Kirsi Järvi",
+        "country": "FIN",
+        "score": 22.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jessica Puricelli",
+        "country": "USA",
+        "score": 20.5
+      },
+      {
+        "rank": "7",
+        "person_name": "JoAnn Hagadorn",
+        "country": "USA",
+        "score": 19.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Rachel Pyron",
+        "country": "USA",
+        "score": 14.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Brendali Theron",
+        "country": "RSA",
+        "score": 13.0
+      }
+    ]
   }
 ]
