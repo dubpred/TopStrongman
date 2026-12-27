@@ -213151,5 +213151,464 @@
         "score": 13.0
       }
     ]
+  },
+  {
+    "contest_id": 3493,
+    "contest_name": "2016 U82 Strongest Woman in the World",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3493/2016-u82-strongest-woman-in-the-world",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Danielle Schwalbe",
+        "country": "USA",
+        "score": 38.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Kimberly Lawrance",
+        "country": "USA",
+        "score": 37.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Liefia Ingalls",
+        "country": "USA",
+        "score": 33.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Kaitlin Burgess",
+        "country": "USA",
+        "score": 30.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Kristin Johnson",
+        "country": "USA",
+        "score": 26.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Rebecca Roberts",
+        "country": "GBR",
+        "score": 18.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Allison Lockhart",
+        "country": "CAN",
+        "score": 13.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Taunia Stevens",
+        "country": "CAN",
+        "score": 9.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Pamela  Irby",
+        "country": "USA",
+        "score": 2.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3494,
+    "contest_name": "2016 U64 Strongest Woman in the World",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3494/2016-u64-strongest-woman-in-the-world",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Leslie Hofheins",
+        "country": "USA",
+        "score": 45.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessica Puricelli",
+        "country": "USA",
+        "score": 43.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Rachel Pyron",
+        "country": "USA",
+        "score": 40.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Cynthia McCright",
+        "country": "USA",
+        "score": 35.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Catherine Medeiros",
+        "country": "USA",
+        "score": 28.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Jamie Christenson",
+        "country": "USA",
+        "score": 17.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Tracy Stankavage",
+        "country": "USA",
+        "score": 13.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Jessica Theaker",
+        "country": "CAN",
+        "score": 11.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Jeanna Gaglioti",
+        "country": "USA",
+        "score": 5.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Marisa Hicks",
+        "country": "USA",
+        "score": 4.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3495,
+    "contest_name": "2026 Power Kraft Games Strongman Challenge (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3495/2026-power-kraft-games-strongman-challenge-women",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paula Firpo",
+        "country": "ARG",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Yanina Scmidt",
+        "country": "ARG",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Natalia Franco",
+        "country": "ARG",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3496,
+    "contest_name": "2026 Masters Power Kraft Games Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3496/2026-masters-power-kraft-games-strongman-challenge",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sergio Rubén Salcedo",
+        "country": "ARG",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Marcelo Carrizo",
+        "country": "ARG",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3497,
+    "contest_name": "2026 U105 Power Kraft Games Strongman Challenge",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3497/2026-u105-power-kraft-games-strongman-challenge",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Juan Limache",
+        "country": "ARG",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Roberto Domínguez",
+        "country": "ARG",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3498,
+    "contest_name": "2025 Scottish Strength Cup (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3498/2025-scottish-strength-cup-women",
+    "total_competitors": 11,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sabrina Retzer",
+        "country": "GER",
+        "score": 59.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Angéline Berva",
+        "country": "FRA",
+        "score": 56.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Annabelle Chapman",
+        "country": "GBR",
+        "score": 49.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Rebecca Worgan",
+        "country": "GBR",
+        "score": 39.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Rachel Greener",
+        "country": "GBR",
+        "score": 37.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Hannah Ross",
+        "country": "GBR",
+        "score": 32.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Emmajane Smith",
+        "country": "GBR",
+        "score": 30.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Rosslyn Cole",
+        "country": "GBR",
+        "score": 30.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Hope Christie",
+        "country": "GBR",
+        "score": 27.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Louise  Alexander",
+        "country": "GBR",
+        "score": 24.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Nicola Bennett",
+        "country": "GBR",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3499,
+    "contest_name": "2024 Irish Strength Cup",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3499/2024-irish-strength-cup",
+    "total_competitors": 10,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 50.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 47.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Shaun Diver",
+        "country": "IRL",
+        "score": 45.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Harkin",
+        "country": "IRL",
+        "score": 39.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "score": 38.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Oleksii Borys",
+        "country": "UKR",
+        "score": 31.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Connor  Kenny",
+        "country": "IRL",
+        "score": 27.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Blaine Donovan",
+        "country": "IRL",
+        "score": 24.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Ben Sackree",
+        "country": "GBR",
+        "score": 13.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Liam Shiels",
+        "country": "IRL",
+        "score": 11.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3500,
+    "contest_name": "2024 Irish Strength Cup (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3500/2024-irish-strength-cup-women",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Rebecca Worgan",
+        "country": "GBR",
+        "score": 41.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Mollie Wagstaff",
+        "country": "GBR",
+        "score": 34.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jade Harkin",
+        "country": "IRL",
+        "score": 32.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Danielle  Groom",
+        "country": "IRL",
+        "score": 21.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Johanna Lambe",
+        "country": "IRL",
+        "score": 14.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Tirzah Foster",
+        "country": "IRL",
+        "score": 13.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Sorcha Foy",
+        "country": "IRL",
+        "score": 10.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3501,
+    "contest_name": "2025 Irish Strength Cup (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3501/2025-irish-strength-cup-women",
+    "total_competitors": 9,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Maxine Winter",
+        "country": "GBR",
+        "score": 45.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Mayke van Wouwen",
+        "country": "NED",
+        "score": 43.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Rebecca Worgan",
+        "country": "GBR",
+        "score": 43.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Aisling Cunningham",
+        "country": "IRL",
+        "score": 37.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Andrea Gaffney",
+        "country": "GBR",
+        "score": 33.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Holly Ford",
+        "country": "GBR",
+        "score": 28.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Johanna Lambe",
+        "country": "IRL",
+        "score": 13.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Tirzah Foster",
+        "country": "IRL",
+        "score": 12.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Sorcha Foy",
+        "country": "IRL",
+        "score": 10.0
+      }
+    ]
   }
 ]

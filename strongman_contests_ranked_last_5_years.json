@@ -24984,6 +24984,106 @@
     "competition_rank": 209
   },
   {
+    "contest_id": 1541,
+    "contest_name": "2024 UK's Strongest Man",
+    "details": "Cardiff, Wales, 2024-06-07 to 2024-06-09",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 8,
+    "raw_difficulty": 3888.9768577923196,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "power": 541.1,
+        "percent": 13.9
+      },
+      {
+        "rank": "2",
+        "person_name": "Louis Jack",
+        "country": "SCO",
+        "power": 144.1,
+        "percent": 3.7
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrew Flynn",
+        "country": "ENG",
+        "power": 2290.0,
+        "percent": 58.9
+      },
+      {
+        "rank": "4",
+        "person_name": "Shaun Diver",
+        "country": "IRL",
+        "power": 60.1,
+        "percent": 1.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Matt Dimond",
+        "country": "WAL",
+        "power": 853.7,
+        "percent": 22.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "score": 38
+      },
+      {
+        "rank": "2",
+        "person_name": "Louis Jack",
+        "country": "SCO",
+        "score": 34
+      },
+      {
+        "rank": "3",
+        "person_name": "Andrew Flynn",
+        "country": "ENG",
+        "score": 28
+      },
+      {
+        "rank": "4",
+        "person_name": "Shaun Diver",
+        "country": "IRL",
+        "score": 24
+      },
+      {
+        "rank": "5",
+        "person_name": "Matt Dimond",
+        "country": "WAL",
+        "score": 17
+      },
+      {
+        "rank": "6",
+        "person_name": "Chris Beetham",
+        "country": "SCO",
+        "score": 15
+      },
+      {
+        "rank": "7",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 9
+      },
+      {
+        "rank": "8",
+        "person_name": "Stephen Jackson",
+        "country": "SCO",
+        "score": 5
+      }
+    ],
+    "difficulty_score": 55.8,
+    "competition_rank": 210
+  },
+  {
     "contest_id": 2641,
     "contest_name": "2026 Eastern Canada's Strongest Man Qualifying",
     "details": "Competitor",
@@ -25171,7 +25271,7 @@
       }
     ],
     "difficulty_score": 55.8,
-    "competition_rank": 210
+    "competition_rank": 211
   },
   {
     "contest_id": 2847,
@@ -25271,106 +25371,6 @@
       }
     ],
     "difficulty_score": 55.8,
-    "competition_rank": 211
-  },
-  {
-    "contest_id": 1541,
-    "contest_name": "2024 UK's Strongest Man",
-    "details": "Cardiff, Wales, 2024-06-07 to 2024-06-09",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 8,
-    "raw_difficulty": 3876.0880812734263,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "power": 541.1,
-        "percent": 14.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Louis Jack",
-        "country": "SCO",
-        "power": 144.1,
-        "percent": 3.7
-      },
-      {
-        "rank": "3",
-        "person_name": "Andrew Flynn",
-        "country": "ENG",
-        "power": 2290.0,
-        "percent": 59.1
-      },
-      {
-        "rank": "4",
-        "person_name": "Shaun Diver",
-        "country": "IRL",
-        "power": 47.2,
-        "percent": 1.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Matt Dimond",
-        "country": "WAL",
-        "power": 853.7,
-        "percent": 22.0
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "score": 38
-      },
-      {
-        "rank": "2",
-        "person_name": "Louis Jack",
-        "country": "SCO",
-        "score": 34
-      },
-      {
-        "rank": "3",
-        "person_name": "Andrew Flynn",
-        "country": "ENG",
-        "score": 28
-      },
-      {
-        "rank": "4",
-        "person_name": "Shaun Diver",
-        "country": "IRL",
-        "score": 24
-      },
-      {
-        "rank": "5",
-        "person_name": "Matt Dimond",
-        "country": "WAL",
-        "score": 17
-      },
-      {
-        "rank": "6",
-        "person_name": "Chris Beetham",
-        "country": "SCO",
-        "score": 15
-      },
-      {
-        "rank": "7",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "score": 9
-      },
-      {
-        "rank": "8",
-        "person_name": "Stephen Jackson",
-        "country": "SCO",
-        "score": 5
-      }
-    ],
-    "difficulty_score": 55.5,
     "competition_rank": 212
   },
   {
@@ -30446,6 +30446,124 @@
     "competition_rank": 256
   },
   {
+    "contest_id": 1822,
+    "contest_name": "2025 Irish Strength Cup",
+    "details": "Claregalway, Ireland, 2025-07-19",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 3342.682233702141,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Alex Feri",
+        "country": "GBR",
+        "power": 221.8,
+        "percent": 6.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Tom Place",
+        "country": "GBR",
+        "power": 301.6,
+        "percent": 9.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "power": 1786.0,
+        "percent": 53.4
+      },
+      {
+        "rank": "4",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "power": 942.2,
+        "percent": 28.2
+      },
+      {
+        "rank": "5",
+        "person_name": "Jamie Kleiman",
+        "country": "SCO",
+        "power": 91.1,
+        "percent": 2.7
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Alex Feri",
+        "country": "GBR",
+        "score": 58
+      },
+      {
+        "rank": "2",
+        "person_name": "Tom Place",
+        "country": "GBR",
+        "score": 57
+      },
+      {
+        "rank": "3",
+        "person_name": "Dawid Pakulski",
+        "country": "POL",
+        "score": 55
+      },
+      {
+        "rank": "4",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 54.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jamie Kleiman",
+        "country": "SCO",
+        "score": 37.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Luke Sperduti",
+        "country": "WAL",
+        "score": 36
+      },
+      {
+        "rank": "7",
+        "person_name": "Liam Shiels",
+        "country": "IRL",
+        "score": 28.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Timothée Lechner",
+        "country": "FRA",
+        "score": 19.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Jamie McNamara",
+        "country": "IRL",
+        "score": 10
+      },
+      {
+        "rank": "10",
+        "person_name": "Dean Doyle",
+        "country": "IRL",
+        "score": 8
+      },
+      {
+        "rank": "11",
+        "person_name": "Dillon Doyle",
+        "country": "IRL",
+        "score": 7
+      }
+    ],
+    "difficulty_score": 44.5,
+    "competition_rank": 257
+  },
+  {
     "contest_id": 2962,
     "contest_name": "2026 New Zealand's Strongest Man",
     "details": "Christchurch, New Zealand, 2026-09-19",
@@ -30543,7 +30661,7 @@
       }
     ],
     "difficulty_score": 44.5,
-    "competition_rank": 257
+    "competition_rank": 258
   },
   {
     "contest_id": 1713,
@@ -30640,124 +30758,6 @@
         "person_name": "Ilya Chetvergov",
         "country": "RUS",
         "score": 2
-      }
-    ],
-    "difficulty_score": 44.4,
-    "competition_rank": 258
-  },
-  {
-    "contest_id": 1822,
-    "contest_name": "2025 Irish Strength Cup",
-    "details": "Claregalway, Ireland, 2025-07-19",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 3339.761730765623,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Alex Feri",
-        "country": "GBR",
-        "power": 221.8,
-        "percent": 6.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Tom Place",
-        "country": "GBR",
-        "power": 301.6,
-        "percent": 9.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Dawid Pakulski",
-        "country": "POL",
-        "power": 1786.0,
-        "percent": 53.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "power": 939.3,
-        "percent": 28.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Jamie Kleiman",
-        "country": "SCO",
-        "power": 91.1,
-        "percent": 2.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Alex Feri",
-        "country": "GBR",
-        "score": 58
-      },
-      {
-        "rank": "2",
-        "person_name": "Tom Place",
-        "country": "GBR",
-        "score": 57
-      },
-      {
-        "rank": "3",
-        "person_name": "Dawid Pakulski",
-        "country": "POL",
-        "score": 55
-      },
-      {
-        "rank": "4",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "score": 54.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jamie Kleiman",
-        "country": "SCO",
-        "score": 37.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Luke Sperduti",
-        "country": "WAL",
-        "score": 36
-      },
-      {
-        "rank": "7",
-        "person_name": "Liam Shiels",
-        "country": "IRL",
-        "score": 28.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Timothée Lechner",
-        "country": "FRA",
-        "score": 19.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Jamie McNamara",
-        "country": "IRL",
-        "score": 10
-      },
-      {
-        "rank": "10",
-        "person_name": "Dean Doyle",
-        "country": "IRL",
-        "score": 8
-      },
-      {
-        "rank": "11",
-        "person_name": "Dillon Doyle",
-        "country": "IRL",
-        "score": 7
       }
     ],
     "difficulty_score": 44.4,
@@ -33910,6 +33910,260 @@
     "competition_rank": 285
   },
   {
+    "contest_id": 2905,
+    "contest_name": "2026 Official Strongman Ireland's Strongest Man",
+    "details": "Belfast, Northern Ireland, 2026-08-29",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 17,
+    "raw_difficulty": 3077.5231939266705,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "power": 942.2,
+        "percent": 30.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "power": 957.2,
+        "percent": 31.1
+      },
+      {
+        "rank": "3",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "power": 384.7,
+        "percent": 12.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "power": 553.7,
+        "percent": 18.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "power": 239.6,
+        "percent": 7.8
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 97.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "score": 89.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 85.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "score": 82.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "score": 76.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Daniel McElroy",
+        "country": "IRL",
+        "score": 71.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Gavin McNamee",
+        "country": "IRL",
+        "score": 58.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Dean Doyle",
+        "country": "IRL",
+        "score": 58.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Dillon Doyle",
+        "country": "IRL",
+        "score": 45.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Liam Shiels",
+        "country": "IRL",
+        "score": 40.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Luke  Cuthbertson",
+        "country": "NIR",
+        "score": 40.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Niall Moynagh",
+        "country": "IRL",
+        "score": 37.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Kyle Scott",
+        "country": "NIR",
+        "score": 36.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Matt  Pollard",
+        "country": "NIR",
+        "score": 27.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Dean Kennedy",
+        "country": "IRL",
+        "score": 24.5
+      },
+      {
+        "rank": "16",
+        "person_name": "William Carton",
+        "country": "IRL",
+        "score": 19.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Darren McGirr",
+        "country": "IRL",
+        "score": 0.0
+      }
+    ],
+    "difficulty_score": 39.3,
+    "competition_rank": 286
+  },
+  {
+    "contest_id": 2918,
+    "contest_name": "2024 Official Strongman Ireland's Strongest Man",
+    "details": "Ballymoney, Northern Ireland, 2024-10-05",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 8,
+    "raw_difficulty": 3077.5231939266705,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "power": 957.2,
+        "percent": 31.1
+      },
+      {
+        "rank": "2",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "power": 942.2,
+        "percent": 30.6
+      },
+      {
+        "rank": "3",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "power": 553.7,
+        "percent": 18.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "power": 384.7,
+        "percent": 12.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "power": 239.6,
+        "percent": 7.8
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "score": 32.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 32.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "score": 31.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 30.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "score": 19.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Dillon Doyle",
+        "country": "IRL",
+        "score": 11.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Niall Moynagh",
+        "country": "IRL",
+        "score": 10.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Shaun Mcilkenney",
+        "country": "IRL",
+        "score": 7.0
+      }
+    ],
+    "difficulty_score": 39.3,
+    "competition_rank": 287
+  },
+  {
     "contest_id": 3486,
     "contest_name": "2022 New Zealand's Strongest Man",
     "details": "",
@@ -34019,7 +34273,7 @@
       }
     ],
     "difficulty_score": 39.3,
-    "competition_rank": 286
+    "competition_rank": 288
   },
   {
     "contest_id": 2622,
@@ -34137,7 +34391,7 @@
       }
     ],
     "difficulty_score": 39.2,
-    "competition_rank": 287
+    "competition_rank": 289
   },
   {
     "contest_id": 1967,
@@ -34255,7 +34509,7 @@
       }
     ],
     "difficulty_score": 39.1,
-    "competition_rank": 288
+    "competition_rank": 290
   },
   {
     "contest_id": 2607,
@@ -34349,7 +34603,7 @@
       }
     ],
     "difficulty_score": 39.1,
-    "competition_rank": 289
+    "competition_rank": 291
   },
   {
     "contest_id": 1585,
@@ -34482,260 +34736,6 @@
         "person_name": "Taylor Wilson",
         "country": "CAN",
         "score": 3
-      }
-    ],
-    "difficulty_score": 39.0,
-    "competition_rank": 290
-  },
-  {
-    "contest_id": 2905,
-    "contest_name": "2026 Official Strongman Ireland's Strongest Man",
-    "details": "Belfast, Northern Ireland, 2026-08-29",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 17,
-    "raw_difficulty": 3061.865870144173,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "power": 939.3,
-        "percent": 30.7
-      },
-      {
-        "rank": "2",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "power": 957.2,
-        "percent": 31.3
-      },
-      {
-        "rank": "3",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "power": 375.0,
-        "percent": 12.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "power": 553.7,
-        "percent": 18.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Gerard Buckley",
-        "country": "IRL",
-        "power": 236.6,
-        "percent": 7.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "score": 97.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "score": 89.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "score": 85.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "score": 82.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Gerard Buckley",
-        "country": "IRL",
-        "score": 76.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Daniel McElroy",
-        "country": "IRL",
-        "score": 71.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Gavin McNamee",
-        "country": "IRL",
-        "score": 58.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Dean Doyle",
-        "country": "IRL",
-        "score": 58.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Dillon Doyle",
-        "country": "IRL",
-        "score": 45.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Liam Shiels",
-        "country": "IRL",
-        "score": 40.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Luke  Cuthbertson",
-        "country": "NIR",
-        "score": 40.0
-      },
-      {
-        "rank": "12",
-        "person_name": "Niall Moynagh",
-        "country": "IRL",
-        "score": 37.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Kyle Scott",
-        "country": "NIR",
-        "score": 36.0
-      },
-      {
-        "rank": "14",
-        "person_name": "Matt  Pollard",
-        "country": "NIR",
-        "score": 27.0
-      },
-      {
-        "rank": "15",
-        "person_name": "Dean Kennedy",
-        "country": "IRL",
-        "score": 24.5
-      },
-      {
-        "rank": "16",
-        "person_name": "William Carton",
-        "country": "IRL",
-        "score": 19.0
-      },
-      {
-        "rank": "17",
-        "person_name": "Darren McGirr",
-        "country": "IRL",
-        "score": 0.0
-      }
-    ],
-    "difficulty_score": 39.0,
-    "competition_rank": 291
-  },
-  {
-    "contest_id": 2918,
-    "contest_name": "2024 Official Strongman Ireland's Strongest Man",
-    "details": "Ballymoney, Northern Ireland, 2024-10-05",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 8,
-    "raw_difficulty": 3061.865870144173,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "power": 957.2,
-        "percent": 31.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "power": 939.3,
-        "percent": 30.7
-      },
-      {
-        "rank": "3",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "power": 553.7,
-        "percent": 18.1
-      },
-      {
-        "rank": "4",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "power": 375.0,
-        "percent": 12.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Gerard Buckley",
-        "country": "IRL",
-        "power": 236.6,
-        "percent": 7.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "score": 32.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "score": 32.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "score": 31.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "score": 30.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Gerard Buckley",
-        "country": "IRL",
-        "score": 19.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Dillon Doyle",
-        "country": "IRL",
-        "score": 11.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Niall Moynagh",
-        "country": "IRL",
-        "score": 10.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Shaun Mcilkenney",
-        "country": "IRL",
-        "score": 7.0
       }
     ],
     "difficulty_score": 39.0,
@@ -38204,14 +38204,14 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 5,
-    "raw_difficulty": 2826.5666214511907,
+    "raw_difficulty": 2829.4871243877083,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Ruairí O'Hagan",
         "country": "IRL",
-        "power": 939.3,
-        "percent": 33.2
+        "power": 942.2,
+        "percent": 33.3
       },
       {
         "rank": "2",
@@ -38225,7 +38225,7 @@
         "person_name": "Sean Gillen",
         "country": "IRL",
         "power": 957.2,
-        "percent": 33.9
+        "percent": 33.8
       },
       {
         "rank": "4",
@@ -39735,6 +39735,118 @@
     "competition_rank": 337
   },
   {
+    "contest_id": 2906,
+    "contest_name": "2023 Official Strongman Ireland's Strongest Man",
+    "details": "Ballymoney, Northern Ireland, 2023-11-04",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.5,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 2719.475139779449,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "power": 957.2,
+        "percent": 35.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Pa O'Dwyer",
+        "country": "IRL",
+        "power": 237.9,
+        "percent": 8.7
+      },
+      {
+        "rank": "3",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "power": 942.2,
+        "percent": 34.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "power": 553.7,
+        "percent": 20.4
+      },
+      {
+        "rank": "5",
+        "person_name": "Jack Harkin",
+        "country": "IRL",
+        "power": 28.4,
+        "percent": 1.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sean Gillen",
+        "country": "IRL",
+        "score": 42.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Pa O'Dwyer",
+        "country": "IRL",
+        "score": 42.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 32.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Matthew McKeegan",
+        "country": "IRL",
+        "score": 29.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Jack Harkin",
+        "country": "IRL",
+        "score": 29.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Dean Doyle",
+        "country": "IRL",
+        "score": 23.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 22.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "score": 21.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Dillon Doyle",
+        "country": "IRL",
+        "score": 18.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Kyle McGowan",
+        "country": "IRL",
+        "score": 12.0
+      }
+    ],
+    "difficulty_score": 32.6,
+    "competition_rank": 338
+  },
+  {
     "contest_id": 1400,
     "contest_name": "2023 Germany's Strongest Man",
     "details": "Gera, Germany, 2023-08-12",
@@ -39856,118 +39968,6 @@
       }
     ],
     "difficulty_score": 32.5,
-    "competition_rank": 338
-  },
-  {
-    "contest_id": 2906,
-    "contest_name": "2023 Official Strongman Ireland's Strongest Man",
-    "details": "Ballymoney, Northern Ireland, 2023-11-04",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.5,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 2706.5168475971846,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "power": 957.2,
-        "percent": 35.4
-      },
-      {
-        "rank": "2",
-        "person_name": "Pa O'Dwyer",
-        "country": "IRL",
-        "power": 237.9,
-        "percent": 8.8
-      },
-      {
-        "rank": "3",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "power": 939.3,
-        "percent": 34.7
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "power": 553.7,
-        "percent": 20.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jack Harkin",
-        "country": "IRL",
-        "power": 18.4,
-        "percent": 0.7
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Sean Gillen",
-        "country": "IRL",
-        "score": 42.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Pa O'Dwyer",
-        "country": "IRL",
-        "score": 42.5
-      },
-      {
-        "rank": "3",
-        "person_name": "Ruairí O'Hagan",
-        "country": "IRL",
-        "score": 32.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Matthew McKeegan",
-        "country": "IRL",
-        "score": 29.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Jack Harkin",
-        "country": "IRL",
-        "score": 29.0
-      },
-      {
-        "rank": "6",
-        "person_name": "Dean Doyle",
-        "country": "IRL",
-        "score": 23.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "score": 22.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Gerard Buckley",
-        "country": "IRL",
-        "score": 21.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Dillon Doyle",
-        "country": "IRL",
-        "score": 18.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Kyle McGowan",
-        "country": "IRL",
-        "score": 12.0
-      }
-    ],
-    "difficulty_score": 32.4,
     "competition_rank": 339
   },
   {
@@ -45367,6 +45367,106 @@
     "competition_rank": 386
   },
   {
+    "contest_id": 1148,
+    "contest_name": "2022 UK's Strongest Man",
+    "details": "Milton Keynes, England, 2022-06-03 to 2022-06-05",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.25,
+    "division": "men",
+    "total_competitors": 8,
+    "raw_difficulty": 2431.209609795899,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "power": 541.1,
+        "percent": 22.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Louis Jack",
+        "country": "SCO",
+        "power": 144.1,
+        "percent": 5.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Gavin Bilton",
+        "country": "WAL",
+        "power": 1338.3,
+        "percent": 55.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "power": 384.7,
+        "percent": 15.8
+      },
+      {
+        "rank": "5",
+        "person_name": "David Ramplee",
+        "country": "WAL",
+        "power": 23.0,
+        "percent": 0.9
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paul Smith",
+        "country": "ENG",
+        "score": 33.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Louis Jack",
+        "country": "SCO",
+        "score": 26
+      },
+      {
+        "rank": "3",
+        "person_name": "Gavin Bilton",
+        "country": "WAL",
+        "score": 25.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 24.5
+      },
+      {
+        "rank": "5",
+        "person_name": "David Ramplee",
+        "country": "WAL",
+        "score": 24
+      },
+      {
+        "rank": "6",
+        "person_name": "Matt Dimond",
+        "country": "WAL",
+        "score": 16.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Scott Milne",
+        "country": "SCO",
+        "score": 15
+      },
+      {
+        "rank": "8",
+        "person_name": "Andrew Flynn",
+        "country": "ENG",
+        "score": 15
+      }
+    ],
+    "difficulty_score": 27.6,
+    "competition_rank": 387
+  },
+  {
     "contest_id": 1570,
     "contest_name": "2024 Eurasian Games",
     "details": "Moscow, Russia, 2024-06-14",
@@ -45464,7 +45564,7 @@
       }
     ],
     "difficulty_score": 27.6,
-    "competition_rank": 387
+    "competition_rank": 388
   },
   {
     "contest_id": 2849,
@@ -45576,7 +45676,7 @@
       }
     ],
     "difficulty_score": 27.6,
-    "competition_rank": 388
+    "competition_rank": 389
   },
   {
     "contest_id": 1917,
@@ -45712,106 +45812,6 @@
       }
     ],
     "difficulty_score": 27.5,
-    "competition_rank": 389
-  },
-  {
-    "contest_id": 1148,
-    "contest_name": "2022 UK's Strongest Man",
-    "details": "Milton Keynes, England, 2022-06-03 to 2022-06-05",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.25,
-    "division": "men",
-    "total_competitors": 8,
-    "raw_difficulty": 2421.469663365508,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "power": 541.1,
-        "percent": 22.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Louis Jack",
-        "country": "SCO",
-        "power": 144.1,
-        "percent": 6.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Gavin Bilton",
-        "country": "WAL",
-        "power": 1338.3,
-        "percent": 55.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "power": 375.0,
-        "percent": 15.5
-      },
-      {
-        "rank": "5",
-        "person_name": "David Ramplee",
-        "country": "WAL",
-        "power": 23.0,
-        "percent": 0.9
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Paul Smith",
-        "country": "ENG",
-        "score": 33.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Louis Jack",
-        "country": "SCO",
-        "score": 26
-      },
-      {
-        "rank": "3",
-        "person_name": "Gavin Bilton",
-        "country": "WAL",
-        "score": 25.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Cilléin Groom",
-        "country": "IRL",
-        "score": 24.5
-      },
-      {
-        "rank": "5",
-        "person_name": "David Ramplee",
-        "country": "WAL",
-        "score": 24
-      },
-      {
-        "rank": "6",
-        "person_name": "Matt Dimond",
-        "country": "WAL",
-        "score": 16.5
-      },
-      {
-        "rank": "7",
-        "person_name": "Scott Milne",
-        "country": "SCO",
-        "score": 15
-      },
-      {
-        "rank": "8",
-        "person_name": "Andrew Flynn",
-        "country": "ENG",
-        "score": 15
-      }
-    ],
-    "difficulty_score": 27.4,
     "competition_rank": 390
   },
   {
@@ -53141,14 +53141,14 @@
     "recency_multiplier": 3.0,
     "division": "men",
     "total_competitors": 26,
-    "raw_difficulty": 1862.8292103651536,
+    "raw_difficulty": 1865.7497133016714,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Ruairí O'Hagan",
         "country": "IRL",
-        "power": 939.3,
-        "percent": 50.4
+        "power": 942.2,
+        "percent": 50.5
       },
       {
         "rank": "2",
@@ -56125,6 +56125,118 @@
     "competition_rank": 482
   },
   {
+    "contest_id": 3499,
+    "contest_name": "2024 Irish Strength Cup",
+    "details": "",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 1655.1086295082146,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "power": 384.7,
+        "percent": 23.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "power": 942.2,
+        "percent": 56.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Shaun Diver",
+        "country": "IRL",
+        "power": 60.1,
+        "percent": 3.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Harkin",
+        "country": "IRL",
+        "power": 28.4,
+        "percent": 1.7
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "power": 239.6,
+        "percent": 14.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cilléin Groom",
+        "country": "IRL",
+        "score": 50.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Ruairí O'Hagan",
+        "country": "IRL",
+        "score": 47.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Shaun Diver",
+        "country": "IRL",
+        "score": 45.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Jack Harkin",
+        "country": "IRL",
+        "score": 39.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Gerard Buckley",
+        "country": "IRL",
+        "score": 38.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Oleksii Borys",
+        "country": "UKR",
+        "score": 31.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Connor  Kenny",
+        "country": "IRL",
+        "score": 27.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Blaine Donovan",
+        "country": "IRL",
+        "score": 24.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Ben Sackree",
+        "country": "GBR",
+        "score": 13.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Liam Shiels",
+        "country": "IRL",
+        "score": 11.5
+      }
+    ],
+    "difficulty_score": 15.5,
+    "competition_rank": 483
+  },
+  {
     "contest_id": 1447,
     "contest_name": "2023 Shivlyakov Cup",
     "details": "Omsk, Russia, 2023-08-05",
@@ -56234,7 +56346,7 @@
       }
     ],
     "difficulty_score": 15.4,
-    "competition_rank": 483
+    "competition_rank": 484
   },
   {
     "contest_id": 3134,
@@ -56329,7 +56441,7 @@
       }
     ],
     "difficulty_score": 15.2,
-    "competition_rank": 484
+    "competition_rank": 485
   },
   {
     "contest_id": 1696,
@@ -56447,7 +56559,7 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 485
+    "competition_rank": 486
   },
   {
     "contest_id": 1955,
@@ -56535,7 +56647,7 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 486
+    "competition_rank": 487
   },
   {
     "contest_id": 2332,
@@ -56653,7 +56765,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 487
+    "competition_rank": 488
   },
   {
     "contest_id": 3042,
@@ -56735,7 +56847,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 488
+    "competition_rank": 489
   },
   {
     "contest_id": 3065,
@@ -56835,7 +56947,7 @@
       }
     ],
     "difficulty_score": 14.9,
-    "competition_rank": 489
+    "competition_rank": 490
   },
   {
     "contest_id": 2007,
@@ -56947,7 +57059,7 @@
       }
     ],
     "difficulty_score": 14.8,
-    "competition_rank": 490
+    "competition_rank": 491
   },
   {
     "contest_id": 1781,
@@ -57077,7 +57189,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 491
+    "competition_rank": 492
   },
   {
     "contest_id": 3135,
@@ -57165,7 +57277,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 492
+    "competition_rank": 493
   },
   {
     "contest_id": 3312,
@@ -57277,7 +57389,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 493
+    "competition_rank": 494
   },
   {
     "contest_id": 3147,
@@ -57365,7 +57477,7 @@
       }
     ],
     "difficulty_score": 14.6,
-    "competition_rank": 494
+    "competition_rank": 495
   },
   {
     "contest_id": 1966,
@@ -57465,7 +57577,7 @@
       }
     ],
     "difficulty_score": 14.5,
-    "competition_rank": 495
+    "competition_rank": 496
   },
   {
     "contest_id": 3083,
@@ -57559,7 +57671,7 @@
       }
     ],
     "difficulty_score": 14.3,
-    "competition_rank": 496
+    "competition_rank": 497
   },
   {
     "contest_id": 1348,
@@ -57671,7 +57783,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 497
+    "competition_rank": 498
   },
   {
     "contest_id": 1941,
@@ -57759,7 +57871,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 498
+    "competition_rank": 499
   },
   {
     "contest_id": 1970,
@@ -57859,7 +57971,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 499
+    "competition_rank": 500
   },
   {
     "contest_id": 2894,
@@ -57959,7 +58071,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 500
+    "competition_rank": 501
   },
   {
     "contest_id": 2548,
@@ -58077,7 +58189,7 @@
       }
     ],
     "difficulty_score": 14.0,
-    "competition_rank": 501
+    "competition_rank": 502
   },
   {
     "contest_id": 1547,
@@ -58159,7 +58271,7 @@
       }
     ],
     "difficulty_score": 13.9,
-    "competition_rank": 502
+    "competition_rank": 503
   },
   {
     "contest_id": 2711,
@@ -58247,7 +58359,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 503
+    "competition_rank": 504
   },
   {
     "contest_id": 2821,
@@ -58353,7 +58465,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 504
+    "competition_rank": 505
   },
   {
     "contest_id": 1548,
@@ -58435,7 +58547,7 @@
       }
     ],
     "difficulty_score": 13.5,
-    "competition_rank": 505
+    "competition_rank": 506
   },
   {
     "contest_id": 2455,
@@ -58565,7 +58677,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 506
+    "competition_rank": 507
   },
   {
     "contest_id": 2799,
@@ -58671,7 +58783,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 507
+    "competition_rank": 508
   },
   {
     "contest_id": 3102,
@@ -58759,7 +58871,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 508
+    "competition_rank": 509
   },
   {
     "contest_id": 3133,
@@ -58847,7 +58959,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 509
+    "competition_rank": 510
   },
   {
     "contest_id": 1609,
@@ -58965,7 +59077,7 @@
       }
     ],
     "difficulty_score": 12.9,
-    "competition_rank": 510
+    "competition_rank": 511
   },
   {
     "contest_id": 2891,
@@ -59131,7 +59243,7 @@
       }
     ],
     "difficulty_score": 12.9,
-    "competition_rank": 511
+    "competition_rank": 512
   },
   {
     "contest_id": 1155,
@@ -59219,7 +59331,7 @@
       }
     ],
     "difficulty_score": 12.3,
-    "competition_rank": 512
+    "competition_rank": 513
   },
   {
     "contest_id": 1723,
@@ -59319,7 +59431,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 513
+    "competition_rank": 514
   },
   {
     "contest_id": 3146,
@@ -59407,7 +59519,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 514
+    "competition_rank": 515
   },
   {
     "contest_id": 3148,
@@ -59495,7 +59607,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 515
+    "competition_rank": 516
   },
   {
     "contest_id": 3246,
@@ -59625,7 +59737,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 516
+    "competition_rank": 517
   },
   {
     "contest_id": 2609,
@@ -59731,7 +59843,7 @@
       }
     ],
     "difficulty_score": 11.9,
-    "competition_rank": 517
+    "competition_rank": 518
   },
   {
     "contest_id": 1413,
@@ -59849,7 +59961,7 @@
       }
     ],
     "difficulty_score": 11.8,
-    "competition_rank": 518
+    "competition_rank": 519
   },
   {
     "contest_id": 2453,
@@ -59961,7 +60073,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 519
+    "competition_rank": 520
   },
   {
     "contest_id": 2595,
@@ -60079,7 +60191,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 520
+    "competition_rank": 521
   },
   {
     "contest_id": 2930,
@@ -60167,7 +60279,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 521
+    "competition_rank": 522
   },
   {
     "contest_id": 1351,
@@ -60279,7 +60391,7 @@
       }
     ],
     "difficulty_score": 11.4,
-    "competition_rank": 522
+    "competition_rank": 523
   },
   {
     "contest_id": 2627,
@@ -60415,7 +60527,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 523
+    "competition_rank": 524
   },
   {
     "contest_id": 3145,
@@ -60503,7 +60615,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 524
+    "competition_rank": 525
   },
   {
     "contest_id": 3040,
@@ -60597,7 +60709,7 @@
       }
     ],
     "difficulty_score": 11.2,
-    "competition_rank": 525
+    "competition_rank": 526
   },
   {
     "contest_id": 1896,
@@ -60703,7 +60815,7 @@
       }
     ],
     "difficulty_score": 11.1,
-    "competition_rank": 526
+    "competition_rank": 527
   },
   {
     "contest_id": 3012,
@@ -60803,7 +60915,7 @@
       }
     ],
     "difficulty_score": 10.5,
-    "competition_rank": 527
+    "competition_rank": 528
   },
   {
     "contest_id": 2935,
@@ -60897,7 +61009,7 @@
       }
     ],
     "difficulty_score": 10.4,
-    "competition_rank": 528
+    "competition_rank": 529
   },
   {
     "contest_id": 1499,
@@ -60979,7 +61091,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 529
+    "competition_rank": 530
   },
   {
     "contest_id": 1698,
@@ -61091,7 +61203,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 530
+    "competition_rank": 531
   },
   {
     "contest_id": 3098,
@@ -61179,7 +61291,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 531
+    "competition_rank": 532
   },
   {
     "contest_id": 1336,
@@ -61267,7 +61379,7 @@
       }
     ],
     "difficulty_score": 10.2,
-    "competition_rank": 532
+    "competition_rank": 533
   },
   {
     "contest_id": 2047,
@@ -61385,7 +61497,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 533
+    "competition_rank": 534
   },
   {
     "contest_id": 2653,
@@ -61479,7 +61591,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 534
+    "competition_rank": 535
   },
   {
     "contest_id": 3087,
@@ -61573,7 +61685,7 @@
       }
     ],
     "difficulty_score": 10.0,
-    "competition_rank": 535
+    "competition_rank": 536
   },
   {
     "contest_id": 3099,
@@ -61667,7 +61779,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 536
+    "competition_rank": 537
   },
   {
     "contest_id": 3041,
@@ -61761,7 +61873,7 @@
       }
     ],
     "difficulty_score": 9.8,
-    "competition_rank": 537
+    "competition_rank": 538
   },
   {
     "contest_id": 3085,
@@ -61849,7 +61961,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 538
+    "competition_rank": 539
   },
   {
     "contest_id": 3100,
@@ -61937,7 +62049,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 539
+    "competition_rank": 540
   },
   {
     "contest_id": 3101,
@@ -62025,7 +62137,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 540
+    "competition_rank": 541
   },
   {
     "contest_id": 1739,
@@ -62131,7 +62243,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 541
+    "competition_rank": 542
   },
   {
     "contest_id": 2945,
@@ -62237,7 +62349,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 542
+    "competition_rank": 543
   },
   {
     "contest_id": 2583,
@@ -62391,7 +62503,7 @@
       }
     ],
     "difficulty_score": 9.3,
-    "competition_rank": 543
+    "competition_rank": 544
   },
   {
     "contest_id": 1672,
@@ -62473,7 +62585,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 544
+    "competition_rank": 545
   },
   {
     "contest_id": 2181,
@@ -62567,7 +62679,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 545
+    "competition_rank": 546
   },
   {
     "contest_id": 1307,
@@ -62697,7 +62809,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 546
+    "competition_rank": 547
   },
   {
     "contest_id": 3017,
@@ -62785,7 +62897,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 547
+    "competition_rank": 548
   },
   {
     "contest_id": 1947,
@@ -62873,7 +62985,7 @@
       }
     ],
     "difficulty_score": 8.7,
-    "competition_rank": 548
+    "competition_rank": 549
   },
   {
     "contest_id": 1504,
@@ -62955,7 +63067,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 549
+    "competition_rank": 550
   },
   {
     "contest_id": 2631,
@@ -62966,21 +63078,21 @@
     "recency_multiplier": 1.0,
     "division": "men",
     "total_competitors": 13,
-    "raw_difficulty": 1118.1956399664728,
+    "raw_difficulty": 1121.192514382061,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Štěpán Bystřinec",
         "country": "CZE",
         "power": 829.4,
-        "percent": 74.2
+        "percent": 74.0
       },
       {
         "rank": "2",
         "person_name": "Gerard Buckley",
         "country": "IRL",
-        "power": 236.6,
-        "percent": 21.2
+        "power": 239.6,
+        "percent": 21.4
       },
       {
         "rank": "3",
@@ -63085,7 +63197,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 550
+    "competition_rank": 551
   },
   {
     "contest_id": 2603,
@@ -63197,7 +63309,7 @@
       }
     ],
     "difficulty_score": 8.4,
-    "competition_rank": 551
+    "competition_rank": 552
   },
   {
     "contest_id": 2629,
@@ -63303,7 +63415,7 @@
       }
     ],
     "difficulty_score": 8.3,
-    "competition_rank": 552
+    "competition_rank": 553
   },
   {
     "contest_id": 3307,
@@ -63385,7 +63497,7 @@
       }
     ],
     "difficulty_score": 8.2,
-    "competition_rank": 553
+    "competition_rank": 554
   },
   {
     "contest_id": 2511,
@@ -63479,7 +63591,7 @@
       }
     ],
     "difficulty_score": 8.1,
-    "competition_rank": 554
+    "competition_rank": 555
   },
   {
     "contest_id": 1897,
@@ -63591,7 +63703,7 @@
       }
     ],
     "difficulty_score": 8.0,
-    "competition_rank": 555
+    "competition_rank": 556
   },
   {
     "contest_id": 1446,
@@ -63691,7 +63803,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 556
+    "competition_rank": 557
   },
   {
     "contest_id": 2419,
@@ -63803,7 +63915,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 557
+    "competition_rank": 558
   },
   {
     "contest_id": 3287,
@@ -63891,7 +64003,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 558
+    "competition_rank": 559
   },
   {
     "contest_id": 1329,
@@ -64039,7 +64151,7 @@
       }
     ],
     "difficulty_score": 7.8,
-    "competition_rank": 559
+    "competition_rank": 560
   },
   {
     "contest_id": 1376,
@@ -64151,7 +64263,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 560
+    "competition_rank": 561
   },
   {
     "contest_id": 1959,
@@ -64281,7 +64393,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 561
+    "competition_rank": 562
   },
   {
     "contest_id": 2432,
@@ -64363,7 +64475,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 562
+    "competition_rank": 563
   },
   {
     "contest_id": 2537,
@@ -64451,7 +64563,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 563
+    "competition_rank": 564
   },
   {
     "contest_id": 1393,
@@ -64611,7 +64723,7 @@
       }
     ],
     "difficulty_score": 7.5,
-    "competition_rank": 564
+    "competition_rank": 565
   },
   {
     "contest_id": 2838,
@@ -64723,7 +64835,7 @@
       }
     ],
     "difficulty_score": 7.4,
-    "competition_rank": 565
+    "competition_rank": 566
   },
   {
     "contest_id": 1300,
@@ -64847,7 +64959,7 @@
       }
     ],
     "difficulty_score": 7.3,
-    "competition_rank": 566
+    "competition_rank": 567
   },
   {
     "contest_id": 1728,
@@ -64959,7 +65071,7 @@
       }
     ],
     "difficulty_score": 7.1,
-    "competition_rank": 567
+    "competition_rank": 568
   },
   {
     "contest_id": 1237,
@@ -65083,7 +65195,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 568
+    "competition_rank": 569
   },
   {
     "contest_id": 2633,
@@ -65183,7 +65295,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 569
+    "competition_rank": 570
   },
   {
     "contest_id": 1338,
@@ -65307,7 +65419,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 570
+    "competition_rank": 571
   },
   {
     "contest_id": 1540,
@@ -65419,7 +65531,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 571
+    "competition_rank": 572
   },
   {
     "contest_id": 2596,
@@ -65537,7 +65649,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 572
+    "competition_rank": 573
   },
   {
     "contest_id": 2628,
@@ -65643,7 +65755,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 573
+    "competition_rank": 574
   },
   {
     "contest_id": 1714,
@@ -65743,7 +65855,7 @@
       }
     ],
     "difficulty_score": 6.7,
-    "competition_rank": 574
+    "competition_rank": 575
   },
   {
     "contest_id": 2198,
@@ -65867,7 +65979,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 575
+    "competition_rank": 576
   },
   {
     "contest_id": 2452,
@@ -65985,7 +66097,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 576
+    "competition_rank": 577
   },
   {
     "contest_id": 2574,
@@ -66091,7 +66203,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 577
+    "competition_rank": 578
   },
   {
     "contest_id": 2600,
@@ -66209,7 +66321,7 @@
       }
     ],
     "difficulty_score": 6.4,
-    "competition_rank": 578
+    "competition_rank": 579
   },
   {
     "contest_id": 2547,
@@ -66327,7 +66439,7 @@
       }
     ],
     "difficulty_score": 6.2,
-    "competition_rank": 579
+    "competition_rank": 580
   },
   {
     "contest_id": 3082,
@@ -66445,7 +66557,7 @@
       }
     ],
     "difficulty_score": 6.1,
-    "competition_rank": 580
+    "competition_rank": 581
   },
   {
     "contest_id": 2597,
@@ -66557,7 +66669,7 @@
       }
     ],
     "difficulty_score": 5.7,
-    "competition_rank": 581
+    "competition_rank": 582
   },
   {
     "contest_id": 2006,
@@ -66651,7 +66763,7 @@
       }
     ],
     "difficulty_score": 4.6,
-    "competition_rank": 582
+    "competition_rank": 583
   },
   {
     "contest_id": 1740,
@@ -66739,7 +66851,7 @@
       }
     ],
     "difficulty_score": 4.5,
-    "competition_rank": 583
+    "competition_rank": 584
   },
   {
     "contest_id": 1604,
@@ -66881,7 +66993,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 584
+    "competition_rank": 585
   },
   {
     "contest_id": 2913,
@@ -66963,7 +67075,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 585
+    "competition_rank": 586
   },
   {
     "contest_id": 3201,
@@ -67099,7 +67211,7 @@
       }
     ],
     "difficulty_score": 4.0,
-    "competition_rank": 586
+    "competition_rank": 587
   },
   {
     "contest_id": 3174,
@@ -67187,7 +67299,7 @@
       }
     ],
     "difficulty_score": 3.9,
-    "competition_rank": 587
+    "competition_rank": 588
   },
   {
     "contest_id": 2418,
@@ -67311,7 +67423,7 @@
       }
     ],
     "difficulty_score": 3.6,
-    "competition_rank": 588
+    "competition_rank": 589
   },
   {
     "contest_id": 2614,
@@ -67429,7 +67541,7 @@
       }
     ],
     "difficulty_score": 3.4,
-    "competition_rank": 589
+    "competition_rank": 590
   },
   {
     "contest_id": 1898,
@@ -67541,7 +67653,7 @@
       }
     ],
     "difficulty_score": 3.3,
-    "competition_rank": 590
+    "competition_rank": 591
   },
   {
     "contest_id": 1882,
@@ -67659,7 +67771,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 591
+    "competition_rank": 592
   },
   {
     "contest_id": 2876,
@@ -67771,7 +67883,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 592
+    "competition_rank": 593
   },
   {
     "contest_id": 1312,
@@ -67931,7 +68043,7 @@
       }
     ],
     "difficulty_score": 3.1,
-    "competition_rank": 593
+    "competition_rank": 594
   },
   {
     "contest_id": 1596,
@@ -68043,7 +68155,7 @@
       }
     ],
     "difficulty_score": 2.9,
-    "competition_rank": 594
+    "competition_rank": 595
   },
   {
     "contest_id": 1881,
@@ -68161,7 +68273,7 @@
       }
     ],
     "difficulty_score": 2.9,
-    "competition_rank": 595
+    "competition_rank": 596
   },
   {
     "contest_id": 2624,
@@ -68172,28 +68284,28 @@
     "recency_multiplier": 0.5,
     "division": "men",
     "total_competitors": 7,
-    "raw_difficulty": 520.006805540071,
+    "raw_difficulty": 523.0036799556592,
     "top_5_finishers": [
       {
         "rank": "1",
         "person_name": "Joe Brown",
         "country": "GBR",
         "power": 91.2,
-        "percent": 17.5
+        "percent": 17.4
       },
       {
         "rank": "2",
         "person_name": "Jarkko Mehtälä",
         "country": "FIN",
         "power": 165.8,
-        "percent": 31.9
+        "percent": 31.7
       },
       {
         "rank": "3",
         "person_name": "Gerard Buckley",
         "country": "IRL",
-        "power": 236.6,
-        "percent": 45.5
+        "power": 239.6,
+        "percent": 45.8
       },
       {
         "rank": "4",
@@ -68254,8 +68366,8 @@
         "score": 9
       }
     ],
-    "difficulty_score": 2.7,
-    "competition_rank": 596
+    "difficulty_score": 2.8,
+    "competition_rank": 597
   },
   {
     "contest_id": 3315,
@@ -68367,7 +68479,7 @@
       }
     ],
     "difficulty_score": 2.6,
-    "competition_rank": 597
+    "competition_rank": 598
   },
   {
     "contest_id": 2626,
@@ -68467,7 +68579,7 @@
       }
     ],
     "difficulty_score": 2.5,
-    "competition_rank": 598
+    "competition_rank": 599
   },
   {
     "contest_id": 1272,
@@ -68591,7 +68703,7 @@
       }
     ],
     "difficulty_score": 2.1,
-    "competition_rank": 599
+    "competition_rank": 600
   },
   {
     "contest_id": 3412,
@@ -68697,7 +68809,7 @@
       }
     ],
     "difficulty_score": 1.9,
-    "competition_rank": 600
+    "competition_rank": 601
   },
   {
     "contest_id": 1673,
@@ -68785,7 +68897,7 @@
       }
     ],
     "difficulty_score": 1.3,
-    "competition_rank": 601
+    "competition_rank": 602
   },
   {
     "contest_id": 1390,
@@ -68921,7 +69033,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 602
+    "competition_rank": 603
   },
   {
     "contest_id": 1408,
@@ -69033,7 +69145,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 603
+    "competition_rank": 604
   },
   {
     "contest_id": 2619,
@@ -69127,7 +69239,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 604
+    "competition_rank": 605
   },
   {
     "contest_id": 2618,
@@ -69227,7 +69339,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 605
+    "competition_rank": 606
   },
   {
     "contest_id": 2620,
@@ -69327,7 +69439,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 606
+    "competition_rank": 607
   },
   {
     "contest_id": 2617,
@@ -69427,7 +69539,7 @@
       }
     ],
     "difficulty_score": 0.6,
-    "competition_rank": 607
+    "competition_rank": 608
   },
   {
     "contest_id": 1369,
@@ -69533,7 +69645,7 @@
       }
     ],
     "difficulty_score": 0.5,
-    "competition_rank": 608
+    "competition_rank": 609
   },
   {
     "contest_id": 3016,
@@ -69633,7 +69745,7 @@
       }
     ],
     "difficulty_score": 0.2,
-    "competition_rank": 609
+    "competition_rank": 610
   },
   {
     "contest_id": 1238,
@@ -69733,7 +69845,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 610
+    "competition_rank": 611
   },
   {
     "contest_id": 1315,
@@ -69833,7 +69945,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 611
+    "competition_rank": 612
   },
   {
     "contest_id": 3382,
@@ -69897,7 +70009,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 612
+    "competition_rank": 613
   },
   {
     "contest_id": 3383,
@@ -69955,7 +70067,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 613
+    "competition_rank": 614
   },
   {
     "contest_id": 3385,
@@ -70007,6 +70119,6 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 614
+    "competition_rank": 615
   }
 ]
