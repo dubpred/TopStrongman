@@ -213610,5 +213610,638 @@
         "score": 10.0
       }
     ]
+  },
+  {
+    "contest_id": 3502,
+    "contest_name": "2009 Atlantic Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3502/2009-atlantic-canadas-strongest-man",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Grant Connors",
+        "country": "CAN",
+        "score": 50.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Chris Harper",
+        "country": "CAN",
+        "score": 35.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Alex Wallace",
+        "country": "CAN",
+        "score": 29.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Terry MacKay",
+        "country": "CAN",
+        "score": 29.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Kaelan Brennan",
+        "country": "CAN",
+        "score": 28.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jay Smith",
+        "country": "CAN",
+        "score": 22.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Troy Ferguson",
+        "country": "CAN",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3503,
+    "contest_name": "1987 Earlshall International Strength Festival",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3503/1987-earlshall-international-strength-festival",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Geoff Capes",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "1",
+        "person_name": "Bill Kazmaier",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mark Higgins",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Hjalti Árnason",
+        "country": "ISL",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Grant Anderson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Dusko Markovic",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Bill Anderson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Chris Black",
+        "country": "GBR",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3504,
+    "contest_name": "2002 Atlantic Canada's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3504/2002-atlantic-canadas-strongest-man",
+    "total_competitors": 13,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Shane Murphy",
+        "country": "CAN",
+        "score": 54.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jonathan Hickey",
+        "country": "CAN",
+        "score": 53.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Troy MacCallum",
+        "country": "CAN",
+        "score": 49.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Andrew Delaney",
+        "country": "CAN",
+        "score": 48.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Tyler Hayes",
+        "country": "CAN",
+        "score": 41.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Guy DesRoches",
+        "country": "CAN",
+        "score": 40.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Joey Arsenault",
+        "country": "CAN",
+        "score": 32.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Shane O'Leary",
+        "country": "CAN",
+        "score": 26.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Danny Deagle",
+        "country": "CAN",
+        "score": 25.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Jason Mosher",
+        "country": "CAN",
+        "score": 22.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Perry Lewis",
+        "country": "CAN",
+        "score": 21.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Sébastien Dugas",
+        "country": "CAN",
+        "score": 20.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Frank Wood",
+        "country": "CAN",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3506,
+    "contest_name": "1984 International Highland Games",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3506/1984-international-highland-games",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "-",
+        "person_name": "Bill Anderson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Grant Anderson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Geoff Capes",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Hamish Davidson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Bill Dunn",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Bill Kazmaier",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Doyle Kenady",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "-",
+        "person_name": "Huub van Eck",
+        "country": "NED",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3507,
+    "contest_name": "2026 Liberia's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3507/2026-liberias-strongest-woman",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Clarina Dolo",
+        "country": "LIB",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jessica Neufville",
+        "country": "LIB",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3508,
+    "contest_name": "2026 U105 Liberia's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3508/2026-u105-liberias-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sam Woart",
+        "country": "LIB",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ansu Sirleaf",
+        "country": "LIB",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Thomas  Seaton",
+        "country": "LIB",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3509,
+    "contest_name": "2026 Liberia's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3509/2026-liberias-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "John Weah",
+        "country": "LIB",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Ali Malek Housseini",
+        "country": "LIB",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Amos Ngafua Kamara",
+        "country": "LIB",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3510,
+    "contest_name": "2026 Masters Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3510/2026-masters-chiles-strongest-woman",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Ruth Bustos",
+        "country": "CHI",
+        "score": 15.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Patricia  Orellana",
+        "country": "CHI",
+        "score": 13.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Carmen Espinoza",
+        "country": "CHI",
+        "score": 6.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Juana Soto",
+        "country": "CHI",
+        "score": 5.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3511,
+    "contest_name": "2026 Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3511/2026-chiles-strongest-woman",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Orlandina Angulo",
+        "country": "CHI",
+        "score": 8.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3512,
+    "contest_name": "2026 U70 Amateur Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3512/2026-u70-amateur-chiles-strongest-woman",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Cintya Rivera",
+        "country": "CHI",
+        "score": 7.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Claudia Muñoz",
+        "country": "CHI",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3513,
+    "contest_name": "2026 U85 Amateur Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3513/2026-u85-amateur-chiles-strongest-woman",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Constanza Aguilera",
+        "country": "CHI",
+        "score": 9.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jocelyn Quezada",
+        "country": "CHI",
+        "score": 8.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Stephania Morales",
+        "country": "CHI",
+        "score": 7.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3514,
+    "contest_name": "2026 U90 Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3514/2026-u90-chiles-strongest-woman",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Paula Jara",
+        "country": "CHI",
+        "score": 12.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Estefaní Acosta",
+        "country": "CHI",
+        "score": 7.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Roxana Lopez",
+        "country": "CHI",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3515,
+    "contest_name": "2026 U80 Chile's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3515/2026-u80-chiles-strongest-woman",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Anais Olea",
+        "country": "CHI",
+        "score": 11.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Cindy Ramírez",
+        "country": "CHI",
+        "score": 8.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Irene Rivas",
+        "country": "CHI",
+        "score": 5.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3516,
+    "contest_name": "2026 U82 India's Strongest Teen",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3516/2026-u82-indias-strongest-teen",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Shivam Pratap",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tejas Manjunath",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3517,
+    "contest_name": "2026 India's Strongest Teen",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3517/2026-indias-strongest-teen",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mohammed Faiz Siddique",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Raghav Sharma",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Aravbir Singh",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3518,
+    "contest_name": "2026 U70 India's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3518/2026-u70-indias-strongest-man",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tejas Manjunath",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3519,
+    "contest_name": "2026 U73 India's Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3519/2026-u73-indias-strongest-woman",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Priya D",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3520,
+    "contest_name": "2026 U80 India's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3520/2026-u80-indias-strongest-man",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Luqman Murad",
+        "country": "BRN",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3521,
+    "contest_name": "2026 U90 India's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3521/2026-u90-indias-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sumit Dhankhar",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Karanpreet Singh Dhaliwal",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ankit Raikwar",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3522,
+    "contest_name": "2026 U105 India's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3522/2026-u105-indias-strongest-man",
+    "total_competitors": 2,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Akashdeep Singh",
+        "country": "IND",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Sahit Boggavarapu",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3523,
+    "contest_name": "2026 India's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3523/2026-indias-strongest-man",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Yateesh Katoch",
+        "country": "IND",
+        "score": 0.0
+      }
+    ]
   }
 ]

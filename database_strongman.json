@@ -86052,6 +86052,42 @@
     "division": "women"
   },
   {
+    "Show_Name": "2026 U85 Amateur Chile's Strongest Woman",
+    "Show_Promotion": "Other",
+    "Date": "2026-06-01",
+    "Year": 2026,
+    "PlacementRank": 1,
+    "Competitor_fName": "Constanza",
+    "Compititor_LName": "Aguilera",
+    "difficulty": 10.7,
+    "country_code": "CHI",
+    "division": "women"
+  },
+  {
+    "Show_Name": "2026 U85 Amateur Chile's Strongest Woman",
+    "Show_Promotion": "Other",
+    "Date": "2026-06-01",
+    "Year": 2026,
+    "PlacementRank": 2,
+    "Competitor_fName": "Jocelyn",
+    "Compititor_LName": "Quezada",
+    "difficulty": 10.7,
+    "country_code": "CHI",
+    "division": "women"
+  },
+  {
+    "Show_Name": "2026 U85 Amateur Chile's Strongest Woman",
+    "Show_Promotion": "Other",
+    "Date": "2026-06-01",
+    "Year": 2026,
+    "PlacementRank": 3,
+    "Competitor_fName": "Stephania",
+    "Compititor_LName": "Morales",
+    "difficulty": 10.7,
+    "country_code": "CHI",
+    "division": "women"
+  },
+  {
     "Show_Name": "2023 Africa's Strongest Woman",
     "Show_Promotion": "Other",
     "Date": "2023-10-28",
