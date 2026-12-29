@@ -18,7 +18,12 @@ const isOmittedShow = (showName) => {
     name.includes("world log lift") || name.includes("log lift championship") || name.includes("log lift championchip") ||
     name.includes("log lift world championship")
   );
-  return isWeightOrMasters || isWsmHeat || isSingleLift;
+  const isOsgWomenQualifier = (
+    (name.includes("osg") || name.includes("official strongman")) &&
+    (name.includes("women") || name.includes("woman")) &&
+    (name.includes("qualifier") || name.includes("qualifying"))
+  );
+  return isWeightOrMasters || isWsmHeat || isSingleLift || isOsgWomenQualifier;
 };
 
 // Explicit 5-Tier classification by show name and promotion

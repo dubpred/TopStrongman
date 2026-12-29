@@ -20,7 +20,12 @@ function classifyDivision(showName) {
     name.includes("world log lift") || name.includes("log lift championship") || name.includes("log lift championchip") ||
     name.includes("log lift world championship")
   );
-  if (isWeightOrMasters || isWsmHeat || isSingleLift) {
+  const isOsgWomenQualifier = (
+    (name.includes("osg") || name.includes("official strongman")) &&
+    (name.includes("women") || name.includes("woman")) &&
+    (name.includes("qualifier") || name.includes("qualifying"))
+  );
+  if (isWeightOrMasters || isWsmHeat || isSingleLift || isOsgWomenQualifier) {
     return "OMITTED";
   }
   const isWomen = name.includes("women") || name.includes("woman") || name.includes("wsw") || name.includes("female");

@@ -29,7 +29,12 @@ def classify_division(show_name):
         "world log lift" in name or "log lift championship" in name or "log lift championchip" in name or
         "log lift world championship" in name
     )
-    if is_weight_or_masters or is_wsm_heat or is_single_lift:
+    is_osg_women_qualifier = (
+        ("osg" in name or "official strongman" in name)
+        and ("women" in name or "woman" in name)
+        and ("qualifier" in name or "qualifying" in name)
+    )
+    if is_weight_or_masters or is_wsm_heat or is_single_lift or is_osg_women_qualifier:
         return "OMITTED"
 
     is_women = ("women" in name or "woman" in name or "wsw" in name or "female" in name)

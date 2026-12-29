@@ -51,6 +51,13 @@ def is_excluded_contest(contest_name):
         "log lift world championship" in name
     ):
         return True
+    # Exclude OSG Women's Qualifiers (same event/weekend as World's Strongest Woman; only WSW should count)
+    if (
+        ("osg" in name or "official strongman" in name)
+        and ("women" in name or "woman" in name)
+        and ("qualifier" in name or "qualifying" in name)
+    ):
+        return True
     return False
 
 def load_existing_data(file_path):
