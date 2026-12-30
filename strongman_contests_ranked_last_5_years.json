@@ -43025,6 +43025,124 @@
     "competition_rank": 366
   },
   {
+    "contest_id": 2517,
+    "contest_name": "2024 New Zealand's Strongest Man",
+    "details": "Auckland, New Zealand, 2024-09-22",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 1.0,
+    "division": "men",
+    "total_competitors": 11,
+    "raw_difficulty": 2557.5222308423936,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "power": 693.5,
+        "percent": 27.1
+      },
+      {
+        "rank": "2",
+        "person_name": "Jordan Osborne",
+        "country": "AUS",
+        "power": 1036.4,
+        "percent": 40.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "power": 434.2,
+        "percent": 17.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "power": 341.0,
+        "percent": 13.3
+      },
+      {
+        "rank": "5",
+        "person_name": "Adam Miller",
+        "country": "NZL",
+        "power": 52.4,
+        "percent": 2.0
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "score": 53
+      },
+      {
+        "rank": "2",
+        "person_name": "Jordan Osborne",
+        "country": "AUS",
+        "score": 51
+      },
+      {
+        "rank": "3",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "score": 39
+      },
+      {
+        "rank": "4",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "score": 32
+      },
+      {
+        "rank": "5",
+        "person_name": "Adam Miller",
+        "country": "NZL",
+        "score": 31
+      },
+      {
+        "rank": "6",
+        "person_name": "Nate Reed",
+        "country": "NZL",
+        "score": 28
+      },
+      {
+        "rank": "7",
+        "person_name": "Tangaroa Jackson",
+        "country": "NZL",
+        "score": 25
+      },
+      {
+        "rank": "8",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "score": 21
+      },
+      {
+        "rank": "9",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 18
+      },
+      {
+        "rank": "10",
+        "person_name": "Richard Ngapera",
+        "country": "NZL",
+        "score": 9
+      },
+      {
+        "rank": "11",
+        "person_name": "Jayson Woods",
+        "country": "NZL",
+        "score": 0
+      }
+    ],
+    "difficulty_score": 29.8,
+    "competition_rank": 367
+  },
+  {
     "contest_id": 1586,
     "contest_name": "2022 Eastern Canada's Strongest Man",
     "details": "Saint-André-Avellin, Canada, 2022-07-30",
@@ -43116,7 +43234,7 @@
       }
     ],
     "difficulty_score": 29.7,
-    "competition_rank": 367
+    "competition_rank": 368
   },
   {
     "contest_id": 2014,
@@ -43276,7 +43394,7 @@
       }
     ],
     "difficulty_score": 29.7,
-    "competition_rank": 368
+    "competition_rank": 369
   },
   {
     "contest_id": 2015,
@@ -43364,7 +43482,7 @@
       }
     ],
     "difficulty_score": 29.7,
-    "competition_rank": 369
+    "competition_rank": 370
   },
   {
     "contest_id": 1697,
@@ -43482,7 +43600,7 @@
       }
     ],
     "difficulty_score": 29.6,
-    "competition_rank": 370
+    "competition_rank": 371
   },
   {
     "contest_id": 1710,
@@ -43588,7 +43706,7 @@
       }
     ],
     "difficulty_score": 29.6,
-    "competition_rank": 371
+    "competition_rank": 372
   },
   {
     "contest_id": 1304,
@@ -43724,7 +43842,7 @@
       }
     ],
     "difficulty_score": 29.4,
-    "competition_rank": 372
+    "competition_rank": 373
   },
   {
     "contest_id": 1545,
@@ -43860,7 +43978,7 @@
       }
     ],
     "difficulty_score": 29.4,
-    "competition_rank": 373
+    "competition_rank": 374
   },
   {
     "contest_id": 1539,
@@ -44002,7 +44120,7 @@
       }
     ],
     "difficulty_score": 29.3,
-    "competition_rank": 374
+    "competition_rank": 375
   },
   {
     "contest_id": 1986,
@@ -44090,7 +44208,7 @@
       }
     ],
     "difficulty_score": 29.2,
-    "competition_rank": 375
+    "competition_rank": 376
   },
   {
     "contest_id": 2601,
@@ -44178,7 +44296,7 @@
       }
     ],
     "difficulty_score": 29.2,
-    "competition_rank": 376
+    "competition_rank": 377
   },
   {
     "contest_id": 3059,
@@ -44302,7 +44420,7 @@
       }
     ],
     "difficulty_score": 29.2,
-    "competition_rank": 377
+    "competition_rank": 378
   },
   {
     "contest_id": 1487,
@@ -44414,7 +44532,7 @@
       }
     ],
     "difficulty_score": 28.9,
-    "competition_rank": 378
+    "competition_rank": 379
   },
   {
     "contest_id": 1699,
@@ -44538,7 +44656,7 @@
       }
     ],
     "difficulty_score": 28.9,
-    "competition_rank": 379
+    "competition_rank": 380
   },
   {
     "contest_id": 1853,
@@ -44662,7 +44780,7 @@
       }
     ],
     "difficulty_score": 28.9,
-    "competition_rank": 380
+    "competition_rank": 381
   },
   {
     "contest_id": 2848,
@@ -44774,7 +44892,7 @@
       }
     ],
     "difficulty_score": 28.7,
-    "competition_rank": 381
+    "competition_rank": 382
   },
   {
     "contest_id": 3328,
@@ -44958,7 +45076,7 @@
       }
     ],
     "difficulty_score": 28.3,
-    "competition_rank": 382
+    "competition_rank": 383
   },
   {
     "contest_id": 1278,
@@ -45052,7 +45170,7 @@
       }
     ],
     "difficulty_score": 27.9,
-    "competition_rank": 383
+    "competition_rank": 384
   },
   {
     "contest_id": 1311,
@@ -45176,7 +45294,7 @@
       }
     ],
     "difficulty_score": 27.9,
-    "competition_rank": 384
+    "competition_rank": 385
   },
   {
     "contest_id": 2510,
@@ -45276,7 +45394,7 @@
       }
     ],
     "difficulty_score": 27.9,
-    "competition_rank": 385
+    "competition_rank": 386
   },
   {
     "contest_id": 3149,
@@ -45364,7 +45482,7 @@
       }
     ],
     "difficulty_score": 27.7,
-    "competition_rank": 386
+    "competition_rank": 387
   },
   {
     "contest_id": 1148,
@@ -45464,7 +45582,7 @@
       }
     ],
     "difficulty_score": 27.6,
-    "competition_rank": 387
+    "competition_rank": 388
   },
   {
     "contest_id": 1570,
@@ -45564,7 +45682,7 @@
       }
     ],
     "difficulty_score": 27.6,
-    "competition_rank": 388
+    "competition_rank": 389
   },
   {
     "contest_id": 2849,
@@ -45676,7 +45794,7 @@
       }
     ],
     "difficulty_score": 27.6,
-    "competition_rank": 389
+    "competition_rank": 390
   },
   {
     "contest_id": 1917,
@@ -45812,7 +45930,7 @@
       }
     ],
     "difficulty_score": 27.5,
-    "competition_rank": 390
+    "competition_rank": 391
   },
   {
     "contest_id": 1862,
@@ -45936,7 +46054,7 @@
       }
     ],
     "difficulty_score": 27.4,
-    "competition_rank": 391
+    "competition_rank": 392
   },
   {
     "contest_id": 2808,
@@ -46036,7 +46154,7 @@
       }
     ],
     "difficulty_score": 27.4,
-    "competition_rank": 392
+    "competition_rank": 393
   },
   {
     "contest_id": 1669,
@@ -46136,7 +46254,7 @@
       }
     ],
     "difficulty_score": 27.1,
-    "competition_rank": 393
+    "competition_rank": 394
   },
   {
     "contest_id": 2901,
@@ -46230,7 +46348,7 @@
       }
     ],
     "difficulty_score": 27.1,
-    "competition_rank": 394
+    "competition_rank": 395
   },
   {
     "contest_id": 1342,
@@ -46342,7 +46460,7 @@
       }
     ],
     "difficulty_score": 27.0,
-    "competition_rank": 395
+    "competition_rank": 396
   },
   {
     "contest_id": 3368,
@@ -46436,7 +46554,7 @@
       }
     ],
     "difficulty_score": 26.3,
-    "competition_rank": 396
+    "competition_rank": 397
   },
   {
     "contest_id": 2828,
@@ -46536,7 +46654,7 @@
       }
     ],
     "difficulty_score": 26.0,
-    "competition_rank": 397
+    "competition_rank": 398
   },
   {
     "contest_id": 2662,
@@ -46636,7 +46754,7 @@
       }
     ],
     "difficulty_score": 25.9,
-    "competition_rank": 398
+    "competition_rank": 399
   },
   {
     "contest_id": 1957,
@@ -46760,7 +46878,7 @@
       }
     ],
     "difficulty_score": 25.6,
-    "competition_rank": 399
+    "competition_rank": 400
   },
   {
     "contest_id": 1918,
@@ -46932,7 +47050,7 @@
       }
     ],
     "difficulty_score": 25.4,
-    "competition_rank": 400
+    "competition_rank": 401
   },
   {
     "contest_id": 1606,
@@ -47044,7 +47162,7 @@
       }
     ],
     "difficulty_score": 25.3,
-    "competition_rank": 401
+    "competition_rank": 402
   },
   {
     "contest_id": 2823,
@@ -47192,7 +47310,7 @@
       }
     ],
     "difficulty_score": 25.3,
-    "competition_rank": 402
+    "competition_rank": 403
   },
   {
     "contest_id": 1299,
@@ -47301,124 +47419,6 @@
         "person_name": "Anders Aslak",
         "country": "DEN",
         "score": 23.5
-      }
-    ],
-    "difficulty_score": 25.1,
-    "competition_rank": 403
-  },
-  {
-    "contest_id": 2517,
-    "contest_name": "2024 New Zealand's Strongest Man",
-    "details": "Auckland, New Zealand, 2024-09-22",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 1.0,
-    "division": "men",
-    "total_competitors": 11,
-    "raw_difficulty": 2283.9705746100108,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "power": 693.5,
-        "percent": 30.4
-      },
-      {
-        "rank": "2",
-        "person_name": "Jordan Osborne",
-        "country": "AUS",
-        "power": 1036.4,
-        "percent": 45.4
-      },
-      {
-        "rank": "3",
-        "person_name": "Jarna Mihaere",
-        "country": "NZL",
-        "power": 160.7,
-        "percent": 7.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "power": 341.0,
-        "percent": 14.9
-      },
-      {
-        "rank": "5",
-        "person_name": "Adam Miller",
-        "country": "NZL",
-        "power": 52.4,
-        "percent": 2.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "score": 53
-      },
-      {
-        "rank": "2",
-        "person_name": "Jordan Osborne",
-        "country": "AUS",
-        "score": 51
-      },
-      {
-        "rank": "3",
-        "person_name": "Jarna Mihaere",
-        "country": "NZL",
-        "score": 39
-      },
-      {
-        "rank": "4",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "score": 32
-      },
-      {
-        "rank": "5",
-        "person_name": "Adam Miller",
-        "country": "NZL",
-        "score": 31
-      },
-      {
-        "rank": "6",
-        "person_name": "Nate Reed",
-        "country": "NZL",
-        "score": 28
-      },
-      {
-        "rank": "7",
-        "person_name": "Tangaroa Jackson",
-        "country": "NZL",
-        "score": 25
-      },
-      {
-        "rank": "8",
-        "person_name": "Lorenzo Fauolo",
-        "country": "NZL",
-        "score": 21
-      },
-      {
-        "rank": "9",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "score": 18
-      },
-      {
-        "rank": "10",
-        "person_name": "Richard Ngapera",
-        "country": "NZL",
-        "score": 9
-      },
-      {
-        "rank": "11",
-        "person_name": "Jayson Woods",
-        "country": "NZL",
-        "score": 0
       }
     ],
     "difficulty_score": 25.1,
@@ -55165,6 +55165,172 @@
     "competition_rank": 473
   },
   {
+    "contest_id": 2891,
+    "contest_name": "2026 Natural World's Strongest Man",
+    "details": "Paisley, Scotland, 2026-08-22",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 19,
+    "raw_difficulty": 1740.643375005433,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "power": 829.4,
+        "percent": 47.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "power": 434.2,
+        "percent": 24.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Berriman",
+        "country": "GBR",
+        "power": 75.8,
+        "percent": 4.4
+      },
+      {
+        "rank": "4",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "power": 341.0,
+        "percent": 19.6
+      },
+      {
+        "rank": "5",
+        "person_name": "Dylan Quinones",
+        "country": "USA",
+        "power": 60.2,
+        "percent": 3.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Štěpán Bystřinec",
+        "country": "CZE",
+        "score": 112.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "score": 109.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Josh Berriman",
+        "country": "GBR",
+        "score": 105.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "score": 101.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Dylan Quinones",
+        "country": "USA",
+        "score": 94.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Andy Harkin",
+        "country": "SCO",
+        "score": 92.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Owen Boothby",
+        "country": "GBR",
+        "score": 85.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Rhys Calland",
+        "country": "GBR",
+        "score": 83.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Dennis Schäfer",
+        "country": "GER",
+        "score": 82.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Alex Hill-King",
+        "country": "GBR",
+        "score": 69.5
+      },
+      {
+        "rank": "11",
+        "person_name": "Emanuele Greco",
+        "country": "ITA",
+        "score": 65.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Justin Zahner",
+        "country": "USA",
+        "score": 64.0
+      },
+      {
+        "rank": "13",
+        "person_name": "Mat Gordon",
+        "country": "GBR",
+        "score": 58.5
+      },
+      {
+        "rank": "14",
+        "person_name": "Luc Laplante",
+        "country": "CAN",
+        "score": 50.5
+      },
+      {
+        "rank": "15",
+        "person_name": "Julian Cospito",
+        "country": "CAN",
+        "score": 35.5
+      },
+      {
+        "rank": "16",
+        "person_name": "Émile Boissonnault",
+        "country": "CAN",
+        "score": 33.5
+      },
+      {
+        "rank": "17",
+        "person_name": "Nathaniel Hunt Kelly",
+        "country": "USA",
+        "score": 32.5
+      },
+      {
+        "rank": "18",
+        "person_name": "Keegan Macaulay",
+        "country": "AUS",
+        "score": 20.5
+      },
+      {
+        "rank": "19",
+        "person_name": "Braedan Rupert",
+        "country": "CAN",
+        "score": 10.0
+      }
+    ],
+    "difficulty_score": 16.7,
+    "competition_rank": 474
+  },
+  {
     "contest_id": 2495,
     "contest_name": "2025 PSL Torque Titans",
     "details": "Žilina, Slovakia, 2025-07-19",
@@ -55274,7 +55440,7 @@
       }
     ],
     "difficulty_score": 16.5,
-    "competition_rank": 474
+    "competition_rank": 475
   },
   {
     "contest_id": 2535,
@@ -55392,7 +55558,7 @@
       }
     ],
     "difficulty_score": 16.4,
-    "competition_rank": 475
+    "competition_rank": 476
   },
   {
     "contest_id": 1736,
@@ -55498,7 +55664,7 @@
       }
     ],
     "difficulty_score": 16.3,
-    "competition_rank": 476
+    "competition_rank": 477
   },
   {
     "contest_id": 1156,
@@ -55610,7 +55776,7 @@
       }
     ],
     "difficulty_score": 16.2,
-    "competition_rank": 477
+    "competition_rank": 478
   },
   {
     "contest_id": 2625,
@@ -55716,7 +55882,7 @@
       }
     ],
     "difficulty_score": 16.1,
-    "competition_rank": 478
+    "competition_rank": 479
   },
   {
     "contest_id": 3120,
@@ -55798,7 +55964,7 @@
       }
     ],
     "difficulty_score": 15.9,
-    "competition_rank": 479
+    "competition_rank": 480
   },
   {
     "contest_id": 3221,
@@ -55904,7 +56070,7 @@
       }
     ],
     "difficulty_score": 15.9,
-    "competition_rank": 480
+    "competition_rank": 481
   },
   {
     "contest_id": 2616,
@@ -56022,7 +56188,7 @@
       }
     ],
     "difficulty_score": 15.8,
-    "competition_rank": 481
+    "competition_rank": 482
   },
   {
     "contest_id": 2476,
@@ -56122,7 +56288,7 @@
       }
     ],
     "difficulty_score": 15.6,
-    "competition_rank": 482
+    "competition_rank": 483
   },
   {
     "contest_id": 3499,
@@ -56234,7 +56400,7 @@
       }
     ],
     "difficulty_score": 15.5,
-    "competition_rank": 483
+    "competition_rank": 484
   },
   {
     "contest_id": 1447,
@@ -56346,7 +56512,7 @@
       }
     ],
     "difficulty_score": 15.4,
-    "competition_rank": 484
+    "competition_rank": 485
   },
   {
     "contest_id": 3134,
@@ -56441,7 +56607,7 @@
       }
     ],
     "difficulty_score": 15.2,
-    "competition_rank": 485
+    "competition_rank": 486
   },
   {
     "contest_id": 1696,
@@ -56559,7 +56725,7 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 486
+    "competition_rank": 487
   },
   {
     "contest_id": 1955,
@@ -56647,7 +56813,137 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 487
+    "competition_rank": 488
+  },
+  {
+    "contest_id": 3246,
+    "contest_name": "2026 Frontyard Classic",
+    "details": "",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 1628.8432281428074,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "power": 693.5,
+        "percent": 42.6
+      },
+      {
+        "rank": "2",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "power": 341.0,
+        "percent": 20.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "power": 249.5,
+        "percent": 15.3
+      },
+      {
+        "rank": "4",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "power": 298.9,
+        "percent": 18.4
+      },
+      {
+        "rank": "5",
+        "person_name": "Colin Matthews",
+        "country": "NZL",
+        "power": 46.0,
+        "percent": 2.8
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "score": 36.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "score": 36.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 29.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "score": 29.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Colin Matthews",
+        "country": "NZL",
+        "score": 23.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Marcus Speck",
+        "country": "NZL",
+        "score": 22.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Conor O'Neill",
+        "country": "NZL",
+        "score": 20.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Reuben Fruean",
+        "country": "NZL",
+        "score": 19.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Oti Tu'a",
+        "country": "NZL",
+        "score": 18.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Kahn Stowers",
+        "country": "NZL",
+        "score": 15.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Nate Reed",
+        "country": "NZL",
+        "score": 13.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Diego Tuala-Tagaloa",
+        "country": "NZL",
+        "score": 6.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Fred Woodthorpe",
+        "country": "NZL",
+        "score": 4.5
+      }
+    ],
+    "difficulty_score": 15.1,
+    "competition_rank": 489
   },
   {
     "contest_id": 2332,
@@ -56765,7 +57061,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 488
+    "competition_rank": 490
   },
   {
     "contest_id": 3042,
@@ -56847,7 +57143,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 489
+    "competition_rank": 491
   },
   {
     "contest_id": 3065,
@@ -56947,7 +57243,7 @@
       }
     ],
     "difficulty_score": 14.9,
-    "competition_rank": 490
+    "competition_rank": 492
   },
   {
     "contest_id": 2007,
@@ -57059,7 +57355,7 @@
       }
     ],
     "difficulty_score": 14.8,
-    "competition_rank": 491
+    "competition_rank": 493
   },
   {
     "contest_id": 1781,
@@ -57189,7 +57485,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 492
+    "competition_rank": 494
   },
   {
     "contest_id": 3135,
@@ -57277,7 +57573,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 493
+    "competition_rank": 495
   },
   {
     "contest_id": 3312,
@@ -57389,7 +57685,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 494
+    "competition_rank": 496
   },
   {
     "contest_id": 3147,
@@ -57477,7 +57773,7 @@
       }
     ],
     "difficulty_score": 14.6,
-    "competition_rank": 495
+    "competition_rank": 497
   },
   {
     "contest_id": 1966,
@@ -57577,7 +57873,7 @@
       }
     ],
     "difficulty_score": 14.5,
-    "competition_rank": 496
+    "competition_rank": 498
   },
   {
     "contest_id": 3083,
@@ -57671,7 +57967,7 @@
       }
     ],
     "difficulty_score": 14.3,
-    "competition_rank": 497
+    "competition_rank": 499
   },
   {
     "contest_id": 1348,
@@ -57783,7 +58079,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 498
+    "competition_rank": 500
   },
   {
     "contest_id": 1941,
@@ -57871,7 +58167,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 499
+    "competition_rank": 501
   },
   {
     "contest_id": 1970,
@@ -57971,7 +58267,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 500
+    "competition_rank": 502
   },
   {
     "contest_id": 2894,
@@ -58071,7 +58367,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 501
+    "competition_rank": 503
   },
   {
     "contest_id": 2548,
@@ -58189,7 +58485,7 @@
       }
     ],
     "difficulty_score": 14.0,
-    "competition_rank": 502
+    "competition_rank": 504
   },
   {
     "contest_id": 1547,
@@ -58271,7 +58567,7 @@
       }
     ],
     "difficulty_score": 13.9,
-    "competition_rank": 503
+    "competition_rank": 505
   },
   {
     "contest_id": 2711,
@@ -58359,7 +58655,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 504
+    "competition_rank": 506
   },
   {
     "contest_id": 2821,
@@ -58465,7 +58761,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 505
+    "competition_rank": 507
   },
   {
     "contest_id": 1548,
@@ -58547,7 +58843,7 @@
       }
     ],
     "difficulty_score": 13.5,
-    "competition_rank": 506
+    "competition_rank": 508
   },
   {
     "contest_id": 2455,
@@ -58677,7 +58973,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 507
+    "competition_rank": 509
   },
   {
     "contest_id": 2799,
@@ -58783,7 +59079,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 508
+    "competition_rank": 510
   },
   {
     "contest_id": 3102,
@@ -58871,7 +59167,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 509
+    "competition_rank": 511
   },
   {
     "contest_id": 3133,
@@ -58959,7 +59255,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 510
+    "competition_rank": 512
   },
   {
     "contest_id": 1609,
@@ -59077,173 +59373,7 @@
       }
     ],
     "difficulty_score": 12.9,
-    "competition_rank": 511
-  },
-  {
-    "contest_id": 2891,
-    "contest_name": "2026 Natural World's Strongest Man",
-    "details": "Paisley, Scotland, 2026-08-22",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 19,
-    "raw_difficulty": 1467.0917187730504,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "power": 829.4,
-        "percent": 56.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Jarna Mihaere",
-        "country": "NZL",
-        "power": 160.7,
-        "percent": 11.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Josh Berriman",
-        "country": "GBR",
-        "power": 75.8,
-        "percent": 5.2
-      },
-      {
-        "rank": "4",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "power": 341.0,
-        "percent": 23.2
-      },
-      {
-        "rank": "5",
-        "person_name": "Dylan Quinones",
-        "country": "USA",
-        "power": 60.2,
-        "percent": 4.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Štěpán Bystřinec",
-        "country": "CZE",
-        "score": 112.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Jarna Mihaere",
-        "country": "NZL",
-        "score": 109.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Josh Berriman",
-        "country": "GBR",
-        "score": 105.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "score": 101.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Dylan Quinones",
-        "country": "USA",
-        "score": 94.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Andy Harkin",
-        "country": "SCO",
-        "score": 92.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Owen Boothby",
-        "country": "GBR",
-        "score": 85.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Rhys Calland",
-        "country": "GBR",
-        "score": 83.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Dennis Schäfer",
-        "country": "GER",
-        "score": 82.0
-      },
-      {
-        "rank": "10",
-        "person_name": "Alex Hill-King",
-        "country": "GBR",
-        "score": 69.5
-      },
-      {
-        "rank": "11",
-        "person_name": "Emanuele Greco",
-        "country": "ITA",
-        "score": 65.0
-      },
-      {
-        "rank": "12",
-        "person_name": "Justin Zahner",
-        "country": "USA",
-        "score": 64.0
-      },
-      {
-        "rank": "13",
-        "person_name": "Mat Gordon",
-        "country": "GBR",
-        "score": 58.5
-      },
-      {
-        "rank": "14",
-        "person_name": "Luc Laplante",
-        "country": "CAN",
-        "score": 50.5
-      },
-      {
-        "rank": "15",
-        "person_name": "Julian Cospito",
-        "country": "CAN",
-        "score": 35.5
-      },
-      {
-        "rank": "16",
-        "person_name": "Émile Boissonnault",
-        "country": "CAN",
-        "score": 33.5
-      },
-      {
-        "rank": "17",
-        "person_name": "Nathaniel Hunt Kelly",
-        "country": "USA",
-        "score": 32.5
-      },
-      {
-        "rank": "18",
-        "person_name": "Keegan Macaulay",
-        "country": "AUS",
-        "score": 20.5
-      },
-      {
-        "rank": "19",
-        "person_name": "Braedan Rupert",
-        "country": "CAN",
-        "score": 10.0
-      }
-    ],
-    "difficulty_score": 12.9,
-    "competition_rank": 512
+    "competition_rank": 513
   },
   {
     "contest_id": 1155,
@@ -59331,7 +59461,7 @@
       }
     ],
     "difficulty_score": 12.3,
-    "competition_rank": 513
+    "competition_rank": 514
   },
   {
     "contest_id": 1723,
@@ -59431,7 +59561,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 514
+    "competition_rank": 515
   },
   {
     "contest_id": 3146,
@@ -59519,7 +59649,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 515
+    "competition_rank": 516
   },
   {
     "contest_id": 3148,
@@ -59604,136 +59734,6 @@
         "person_name": "Szczepan Krzesiński",
         "country": "POL",
         "score": 7.0
-      }
-    ],
-    "difficulty_score": 12.2,
-    "competition_rank": 516
-  },
-  {
-    "contest_id": 3246,
-    "contest_name": "2026 Frontyard Classic",
-    "details": "",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 1407.4569694212507,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "power": 693.5,
-        "percent": 49.3
-      },
-      {
-        "rank": "2",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "power": 341.0,
-        "percent": 24.2
-      },
-      {
-        "rank": "3",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "power": 249.5,
-        "percent": 17.7
-      },
-      {
-        "rank": "4",
-        "person_name": "Lorenzo Fauolo",
-        "country": "NZL",
-        "power": 77.5,
-        "percent": 5.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Colin Matthews",
-        "country": "NZL",
-        "power": 46.0,
-        "percent": 3.3
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "score": 36.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "score": 36.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "score": 29.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Lorenzo Fauolo",
-        "country": "NZL",
-        "score": 29.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Colin Matthews",
-        "country": "NZL",
-        "score": 23.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Marcus Speck",
-        "country": "NZL",
-        "score": 22.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Conor O'Neill",
-        "country": "NZL",
-        "score": 20.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Reuben Fruean",
-        "country": "NZL",
-        "score": 19.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Oti Tu'a",
-        "country": "NZL",
-        "score": 18.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Kahn Stowers",
-        "country": "NZL",
-        "score": 15.0
-      },
-      {
-        "rank": "11",
-        "person_name": "Nate Reed",
-        "country": "NZL",
-        "score": 13.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Diego Tuala-Tagaloa",
-        "country": "NZL",
-        "score": 6.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Fred Woodthorpe",
-        "country": "NZL",
-        "score": 4.5
       }
     ],
     "difficulty_score": 12.2,

@@ -213394,5 +213394,164 @@
         "score": 0.0
       }
     ]
+  },
+  {
+    "contest_id": 3526,
+    "contest_name": "2025 Pacific Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3526/2025-pacific-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Laauoleolaimalua Fereti",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3527,
+    "contest_name": "2025 U120 Pacific Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3527/2025-u120-pacific-strongest-man",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Anton Tofa",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3528,
+    "contest_name": "2025 U105 Pacific Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3528/2025-u105-pacific-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Conor O'Neill",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Mike Hardgrave",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Belarus Ale",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3529,
+    "contest_name": "2025 U90 Pacific Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3529/2025-u90-pacific-strongest-man",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Albert Ladewig",
+        "country": "AUS",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tamiana Olano",
+        "country": "SAM",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Bobby Carney",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3530,
+    "contest_name": "2025 Pacific Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3530/2025-pacific-strongest-woman",
+    "total_competitors": 4,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Evangeline Taylor-Pati",
+        "country": "SAM",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Elsie Pesamino",
+        "country": "SAM",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mitchelle Lemisio",
+        "country": "SAM",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Nuulealofa Mauiliu",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3531,
+    "contest_name": "2025 U91 Pacific Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3531/2025-u91-pacific-strongest-woman",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Judy Skelton-Keil",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3532,
+    "contest_name": "2025 U82 Pacific Strongest Woman",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3532/2025-u82-pacific-strongest-woman",
+    "total_competitors": 1,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Eseta Moananu",
+        "country": "SAM",
+        "score": 0.0
+      }
+    ]
   }
 ]
