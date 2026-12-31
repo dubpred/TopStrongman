@@ -31318,6 +31318,224 @@
     "competition_rank": 264
   },
   {
+    "contest_id": 2563,
+    "contest_name": "2025 New Zealand's Strongest Man",
+    "details": "Auckland, New Zealand, 2025-09-27",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 3.0,
+    "division": "men",
+    "total_competitors": 9,
+    "raw_difficulty": 3269.2385407844217,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "power": 1773.3,
+        "percent": 54.2
+      },
+      {
+        "rank": "2",
+        "person_name": "Darian O'Sullivan",
+        "country": "NZL",
+        "power": 356.8,
+        "percent": 10.9
+      },
+      {
+        "rank": "3",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "power": 341.0,
+        "percent": 10.4
+      },
+      {
+        "rank": "4",
+        "person_name": "James Bishop",
+        "country": "NZL",
+        "power": 356.6,
+        "percent": 10.9
+      },
+      {
+        "rank": "5",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "power": 441.5,
+        "percent": 13.5
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 36
+      },
+      {
+        "rank": "2",
+        "person_name": "Darian O'Sullivan",
+        "country": "NZL",
+        "score": 31
+      },
+      {
+        "rank": "3",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "score": 29.5
+      },
+      {
+        "rank": "4",
+        "person_name": "James Bishop",
+        "country": "NZL",
+        "score": 26.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 25.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Tangaroa Jackson",
+        "country": "NZL",
+        "score": 25
+      },
+      {
+        "rank": "7",
+        "person_name": "Vaughan Hannah",
+        "country": "NZL",
+        "score": 18.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Nate Reed",
+        "country": "NZL",
+        "score": 17.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Craig Cooper",
+        "country": "NZL",
+        "score": 10.5
+      }
+    ],
+    "difficulty_score": 43.0,
+    "competition_rank": 265
+  },
+  {
+    "contest_id": 3486,
+    "contest_name": "2022 New Zealand's Strongest Man",
+    "details": "",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 0.25,
+    "division": "men",
+    "total_competitors": 10,
+    "raw_difficulty": 3268.6190434005,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "power": 1773.3,
+        "percent": 54.3
+      },
+      {
+        "rank": "2",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "power": 693.5,
+        "percent": 21.2
+      },
+      {
+        "rank": "3",
+        "person_name": "David Johansson",
+        "country": "NZL",
+        "power": 22.5,
+        "percent": 0.7
+      },
+      {
+        "rank": "4",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "power": 441.5,
+        "percent": 13.5
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Logan",
+        "country": "NZL",
+        "power": 337.9,
+        "percent": 10.3
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mathew Ragg",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "David Johansson",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Sean Logan",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Jarna Mihaere",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Afaese Paea",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Hex Kingi",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Connor Mocke",
+        "country": "NZL",
+        "score": 0.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Rich  Farrell",
+        "country": "NZL",
+        "score": 0.0
+      }
+    ],
+    "difficulty_score": 43.0,
+    "competition_rank": 266
+  },
+  {
     "contest_id": 2784,
     "contest_name": "2026 PSL Truck Pull Championships",
     "details": "Siófok, Hungary, 2026-07-24",
@@ -31421,7 +31639,7 @@
       }
     ],
     "difficulty_score": 42.9,
-    "competition_rank": 265
+    "competition_rank": 267
   },
   {
     "contest_id": 2825,
@@ -31557,7 +31775,7 @@
       }
     ],
     "difficulty_score": 42.3,
-    "competition_rank": 266
+    "competition_rank": 268
   },
   {
     "contest_id": 1717,
@@ -31741,7 +31959,7 @@
       }
     ],
     "difficulty_score": 42.1,
-    "competition_rank": 267
+    "competition_rank": 269
   },
   {
     "contest_id": 2011,
@@ -31829,7 +32047,7 @@
       }
     ],
     "difficulty_score": 42.0,
-    "competition_rank": 268
+    "competition_rank": 270
   },
   {
     "contest_id": 2546,
@@ -31941,7 +32159,7 @@
       }
     ],
     "difficulty_score": 41.7,
-    "competition_rank": 269
+    "competition_rank": 271
   },
   {
     "contest_id": 1391,
@@ -32059,7 +32277,7 @@
       }
     ],
     "difficulty_score": 41.6,
-    "competition_rank": 270
+    "competition_rank": 272
   },
   {
     "contest_id": 1531,
@@ -32225,7 +32443,7 @@
       }
     ],
     "difficulty_score": 41.4,
-    "competition_rank": 271
+    "competition_rank": 273
   },
   {
     "contest_id": 2549,
@@ -32337,7 +32555,7 @@
       }
     ],
     "difficulty_score": 41.1,
-    "competition_rank": 272
+    "competition_rank": 274
   },
   {
     "contest_id": 1301,
@@ -32473,7 +32691,7 @@
       }
     ],
     "difficulty_score": 41.0,
-    "competition_rank": 273
+    "competition_rank": 275
   },
   {
     "contest_id": 1444,
@@ -32561,7 +32779,7 @@
       }
     ],
     "difficulty_score": 40.8,
-    "competition_rank": 274
+    "competition_rank": 276
   },
   {
     "contest_id": 1622,
@@ -32661,7 +32879,7 @@
       }
     ],
     "difficulty_score": 40.8,
-    "competition_rank": 275
+    "competition_rank": 277
   },
   {
     "contest_id": 1722,
@@ -32785,7 +33003,7 @@
       }
     ],
     "difficulty_score": 40.8,
-    "competition_rank": 276
+    "competition_rank": 278
   },
   {
     "contest_id": 2573,
@@ -32873,7 +33091,7 @@
       }
     ],
     "difficulty_score": 40.8,
-    "competition_rank": 277
+    "competition_rank": 279
   },
   {
     "contest_id": 2824,
@@ -32979,7 +33197,7 @@
       }
     ],
     "difficulty_score": 40.8,
-    "competition_rank": 278
+    "competition_rank": 280
   },
   {
     "contest_id": 2588,
@@ -33073,7 +33291,7 @@
       }
     ],
     "difficulty_score": 40.4,
-    "competition_rank": 279
+    "competition_rank": 281
   },
   {
     "contest_id": 1574,
@@ -33245,7 +33463,7 @@
       }
     ],
     "difficulty_score": 40.2,
-    "competition_rank": 280
+    "competition_rank": 282
   },
   {
     "contest_id": 1831,
@@ -33339,7 +33557,7 @@
       }
     ],
     "difficulty_score": 40.2,
-    "competition_rank": 281
+    "competition_rank": 283
   },
   {
     "contest_id": 2492,
@@ -33451,7 +33669,7 @@
       }
     ],
     "difficulty_score": 40.2,
-    "competition_rank": 282
+    "competition_rank": 284
   },
   {
     "contest_id": 3332,
@@ -33677,7 +33895,7 @@
       }
     ],
     "difficulty_score": 40.0,
-    "competition_rank": 283
+    "competition_rank": 285
   },
   {
     "contest_id": 1567,
@@ -33801,113 +34019,7 @@
       }
     ],
     "difficulty_score": 39.8,
-    "competition_rank": 284
-  },
-  {
-    "contest_id": 2563,
-    "contest_name": "2025 New Zealand's Strongest Man",
-    "details": "Auckland, New Zealand, 2025-09-27",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 3.0,
-    "division": "men",
-    "total_competitors": 9,
-    "raw_difficulty": 3077.2262805254263,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Mathew Ragg",
-        "country": "NZL",
-        "power": 1773.3,
-        "percent": 57.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Darian O'Sullivan",
-        "country": "NZL",
-        "power": 356.8,
-        "percent": 11.6
-      },
-      {
-        "rank": "3",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "power": 341.0,
-        "percent": 11.1
-      },
-      {
-        "rank": "4",
-        "person_name": "James Bishop",
-        "country": "NZL",
-        "power": 356.6,
-        "percent": 11.6
-      },
-      {
-        "rank": "5",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "power": 249.5,
-        "percent": 8.1
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Mathew Ragg",
-        "country": "NZL",
-        "score": 36
-      },
-      {
-        "rank": "2",
-        "person_name": "Darian O'Sullivan",
-        "country": "NZL",
-        "score": 31
-      },
-      {
-        "rank": "3",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "score": 29.5
-      },
-      {
-        "rank": "4",
-        "person_name": "James Bishop",
-        "country": "NZL",
-        "score": 26.5
-      },
-      {
-        "rank": "5",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "score": 25.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Tangaroa Jackson",
-        "country": "NZL",
-        "score": 25
-      },
-      {
-        "rank": "7",
-        "person_name": "Vaughan Hannah",
-        "country": "NZL",
-        "score": 18.5
-      },
-      {
-        "rank": "8",
-        "person_name": "Nate Reed",
-        "country": "NZL",
-        "score": 17.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Craig Cooper",
-        "country": "NZL",
-        "score": 10.5
-      }
-    ],
-    "difficulty_score": 39.3,
-    "competition_rank": 285
+    "competition_rank": 286
   },
   {
     "contest_id": 2905,
@@ -34061,7 +34173,7 @@
       }
     ],
     "difficulty_score": 39.3,
-    "competition_rank": 286
+    "competition_rank": 287
   },
   {
     "contest_id": 2918,
@@ -34158,118 +34270,6 @@
         "person_name": "Shaun Mcilkenney",
         "country": "IRL",
         "score": 7.0
-      }
-    ],
-    "difficulty_score": 39.3,
-    "competition_rank": 287
-  },
-  {
-    "contest_id": 3486,
-    "contest_name": "2022 New Zealand's Strongest Man",
-    "details": "",
-    "tier": "TIER_4",
-    "tier_multiplier": 1.0,
-    "recency_multiplier": 0.25,
-    "division": "men",
-    "total_competitors": 10,
-    "raw_difficulty": 3076.6067831415044,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Mathew Ragg",
-        "country": "NZL",
-        "power": 1773.3,
-        "percent": 57.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "power": 693.5,
-        "percent": 22.5
-      },
-      {
-        "rank": "3",
-        "person_name": "David Johansson",
-        "country": "NZL",
-        "power": 22.5,
-        "percent": 0.7
-      },
-      {
-        "rank": "4",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "power": 249.5,
-        "percent": 8.1
-      },
-      {
-        "rank": "5",
-        "person_name": "Sean Logan",
-        "country": "NZL",
-        "power": 337.9,
-        "percent": 11.0
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Mathew Ragg",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "2",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "3",
-        "person_name": "David Johansson",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "4",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Sean Logan",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "6",
-        "person_name": "Jarna Mihaere",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Afaese Paea",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Hex Kingi",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "9",
-        "person_name": "Connor Mocke",
-        "country": "NZL",
-        "score": 0.0
-      },
-      {
-        "rank": "10",
-        "person_name": "Rich  Farrell",
-        "country": "NZL",
-        "score": 0.0
       }
     ],
     "difficulty_score": 39.3,
@@ -48427,6 +48427,136 @@
     "competition_rank": 413
   },
   {
+    "contest_id": 3539,
+    "contest_name": "2026 Pacific Strongest Man",
+    "details": "",
+    "tier": "TIER_4",
+    "tier_multiplier": 1.0,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 2224.331142040667,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Laauoleolaimalua Fereti",
+        "country": "SAM",
+        "power": 654.7,
+        "percent": 29.4
+      },
+      {
+        "rank": "2",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "power": 641.0,
+        "percent": 28.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Tolu Seiuli",
+        "country": "SAM",
+        "power": 303.3,
+        "percent": 13.6
+      },
+      {
+        "rank": "4",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "power": 441.5,
+        "percent": 19.8
+      },
+      {
+        "rank": "5",
+        "person_name": "Zenith Viali",
+        "country": "SAM",
+        "power": 183.9,
+        "percent": 8.3
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Laauoleolaimalua Fereti",
+        "country": "SAM",
+        "score": 74.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "score": 72.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Tolu Seiuli",
+        "country": "SAM",
+        "score": 60.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 58.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Zenith Viali",
+        "country": "SAM",
+        "score": 49.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Darius Tofa",
+        "country": "SAM",
+        "score": 49.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Papa Seuala",
+        "country": "SAM",
+        "score": 37.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Saia Bartley",
+        "country": "SAM",
+        "score": 30.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Daniel Fatuleai",
+        "country": "NZL",
+        "score": 30.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Kennedy Nofoagatotoa",
+        "country": "ASM",
+        "score": 23.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Dylan Heem",
+        "country": "SAM",
+        "score": 22.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Michelangelo Tuipoloa",
+        "country": "SAM",
+        "score": 15.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Heker Matai",
+        "country": "SAM",
+        "score": 14.5
+      }
+    ],
+    "difficulty_score": 24.1,
+    "competition_rank": 414
+  },
+  {
     "contest_id": 2815,
     "contest_name": "2026 Expo Agricole Rimouski",
     "details": "Rimouski, Canada, 2026-08-02",
@@ -48542,7 +48672,7 @@
       }
     ],
     "difficulty_score": 23.9,
-    "competition_rank": 414
+    "competition_rank": 415
   },
   {
     "contest_id": 1335,
@@ -48666,7 +48796,7 @@
       }
     ],
     "difficulty_score": 23.8,
-    "competition_rank": 415
+    "competition_rank": 416
   },
   {
     "contest_id": 1782,
@@ -48796,7 +48926,7 @@
       }
     ],
     "difficulty_score": 23.6,
-    "competition_rank": 416
+    "competition_rank": 417
   },
   {
     "contest_id": 2010,
@@ -48896,7 +49026,7 @@
       }
     ],
     "difficulty_score": 23.6,
-    "competition_rank": 417
+    "competition_rank": 418
   },
   {
     "contest_id": 1942,
@@ -48984,7 +49114,7 @@
       }
     ],
     "difficulty_score": 23.5,
-    "competition_rank": 418
+    "competition_rank": 419
   },
   {
     "contest_id": 1720,
@@ -49084,7 +49214,7 @@
       }
     ],
     "difficulty_score": 23.4,
-    "competition_rank": 419
+    "competition_rank": 420
   },
   {
     "contest_id": 2098,
@@ -49178,7 +49308,7 @@
       }
     ],
     "difficulty_score": 23.4,
-    "competition_rank": 420
+    "competition_rank": 421
   },
   {
     "contest_id": 1921,
@@ -49284,7 +49414,137 @@
       }
     ],
     "difficulty_score": 23.3,
-    "competition_rank": 421
+    "competition_rank": 422
+  },
+  {
+    "contest_id": 3246,
+    "contest_name": "2026 Frontyard Classic",
+    "details": "",
+    "tier": "TIER_5",
+    "tier_multiplier": 0.25,
+    "recency_multiplier": 5.0,
+    "division": "men",
+    "total_competitors": 13,
+    "raw_difficulty": 2162.9558684994277,
+    "top_5_finishers": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "power": 693.5,
+        "percent": 32.1
+      },
+      {
+        "rank": "2",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "power": 341.0,
+        "percent": 15.8
+      },
+      {
+        "rank": "3",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "power": 441.5,
+        "percent": 20.4
+      },
+      {
+        "rank": "4",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "power": 641.0,
+        "percent": 29.6
+      },
+      {
+        "rank": "5",
+        "person_name": "Colin Matthews",
+        "country": "NZL",
+        "power": 46.0,
+        "percent": 2.1
+      }
+    ],
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tiano Fa'apoi",
+        "country": "NZL",
+        "score": 36.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Faleono Tasi",
+        "country": "NZL",
+        "score": 36.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Raymond Siliko",
+        "country": "NZL",
+        "score": 29.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Lorenzo Fauolo",
+        "country": "NZL",
+        "score": 29.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Colin Matthews",
+        "country": "NZL",
+        "score": 23.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Marcus Speck",
+        "country": "NZL",
+        "score": 22.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Conor O'Neill",
+        "country": "NZL",
+        "score": 20.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Reuben Fruean",
+        "country": "NZL",
+        "score": 19.5
+      },
+      {
+        "rank": "9",
+        "person_name": "Oti Tu'a",
+        "country": "NZL",
+        "score": 18.5
+      },
+      {
+        "rank": "10",
+        "person_name": "Kahn Stowers",
+        "country": "NZL",
+        "score": 15.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Nate Reed",
+        "country": "NZL",
+        "score": 13.5
+      },
+      {
+        "rank": "12",
+        "person_name": "Diego Tuala-Tagaloa",
+        "country": "NZL",
+        "score": 6.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Fred Woodthorpe",
+        "country": "NZL",
+        "score": 4.5
+      }
+    ],
+    "difficulty_score": 23.1,
+    "competition_rank": 423
   },
   {
     "contest_id": 1952,
@@ -49372,7 +49632,7 @@
       }
     ],
     "difficulty_score": 23.0,
-    "competition_rank": 422
+    "competition_rank": 424
   },
   {
     "contest_id": 2449,
@@ -49484,7 +49744,7 @@
       }
     ],
     "difficulty_score": 22.8,
-    "competition_rank": 423
+    "competition_rank": 425
   },
   {
     "contest_id": 2487,
@@ -49608,7 +49868,7 @@
       }
     ],
     "difficulty_score": 22.8,
-    "competition_rank": 424
+    "competition_rank": 426
   },
   {
     "contest_id": 2948,
@@ -49816,7 +50076,7 @@
       }
     ],
     "difficulty_score": 22.4,
-    "competition_rank": 425
+    "competition_rank": 427
   },
   {
     "contest_id": 1397,
@@ -49940,7 +50200,7 @@
       }
     ],
     "difficulty_score": 22.3,
-    "competition_rank": 426
+    "competition_rank": 428
   },
   {
     "contest_id": 1568,
@@ -50046,7 +50306,7 @@
       }
     ],
     "difficulty_score": 22.1,
-    "competition_rank": 427
+    "competition_rank": 429
   },
   {
     "contest_id": 2584,
@@ -50158,7 +50418,7 @@
       }
     ],
     "difficulty_score": 22.1,
-    "competition_rank": 428
+    "competition_rank": 430
   },
   {
     "contest_id": 1780,
@@ -50294,7 +50554,7 @@
       }
     ],
     "difficulty_score": 21.9,
-    "competition_rank": 429
+    "competition_rank": 431
   },
   {
     "contest_id": 3092,
@@ -50382,7 +50642,7 @@
       }
     ],
     "difficulty_score": 21.8,
-    "competition_rank": 430
+    "competition_rank": 432
   },
   {
     "contest_id": 2551,
@@ -50494,7 +50754,7 @@
       }
     ],
     "difficulty_score": 21.5,
-    "competition_rank": 431
+    "competition_rank": 433
   },
   {
     "contest_id": 3254,
@@ -50618,7 +50878,7 @@
       }
     ],
     "difficulty_score": 21.4,
-    "competition_rank": 432
+    "competition_rank": 434
   },
   {
     "contest_id": 3094,
@@ -50706,7 +50966,7 @@
       }
     ],
     "difficulty_score": 21.3,
-    "competition_rank": 433
+    "competition_rank": 435
   },
   {
     "contest_id": 3295,
@@ -50824,7 +51084,7 @@
       }
     ],
     "difficulty_score": 21.3,
-    "competition_rank": 434
+    "competition_rank": 436
   },
   {
     "contest_id": 3319,
@@ -50936,7 +51196,7 @@
       }
     ],
     "difficulty_score": 21.0,
-    "competition_rank": 435
+    "competition_rank": 437
   },
   {
     "contest_id": 1741,
@@ -51030,7 +51290,7 @@
       }
     ],
     "difficulty_score": 20.9,
-    "competition_rank": 436
+    "competition_rank": 438
   },
   {
     "contest_id": 1544,
@@ -51190,7 +51450,7 @@
       }
     ],
     "difficulty_score": 20.6,
-    "competition_rank": 437
+    "competition_rank": 439
   },
   {
     "contest_id": 2598,
@@ -51284,7 +51544,7 @@
       }
     ],
     "difficulty_score": 20.5,
-    "competition_rank": 438
+    "competition_rank": 440
   },
   {
     "contest_id": 1969,
@@ -51408,7 +51668,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 439
+    "competition_rank": 441
   },
   {
     "contest_id": 2001,
@@ -51532,7 +51792,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 440
+    "competition_rank": 442
   },
   {
     "contest_id": 2755,
@@ -51614,7 +51874,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 441
+    "competition_rank": 443
   },
   {
     "contest_id": 3182,
@@ -51708,7 +51968,7 @@
       }
     ],
     "difficulty_score": 20.2,
-    "competition_rank": 442
+    "competition_rank": 444
   },
   {
     "contest_id": 1919,
@@ -51880,7 +52140,7 @@
       }
     ],
     "difficulty_score": 20.1,
-    "competition_rank": 443
+    "competition_rank": 445
   },
   {
     "contest_id": 3345,
@@ -51998,7 +52258,7 @@
       }
     ],
     "difficulty_score": 20.1,
-    "competition_rank": 444
+    "competition_rank": 446
   },
   {
     "contest_id": 1346,
@@ -52122,7 +52382,7 @@
       }
     ],
     "difficulty_score": 20.0,
-    "competition_rank": 445
+    "competition_rank": 447
   },
   {
     "contest_id": 2657,
@@ -52222,7 +52482,7 @@
       }
     ],
     "difficulty_score": 20.0,
-    "competition_rank": 446
+    "competition_rank": 448
   },
   {
     "contest_id": 2744,
@@ -52340,7 +52600,7 @@
       }
     ],
     "difficulty_score": 20.0,
-    "competition_rank": 447
+    "competition_rank": 449
   },
   {
     "contest_id": 1309,
@@ -52446,7 +52706,7 @@
       }
     ],
     "difficulty_score": 19.8,
-    "competition_rank": 448
+    "competition_rank": 450
   },
   {
     "contest_id": 1569,
@@ -52564,7 +52824,7 @@
       }
     ],
     "difficulty_score": 19.7,
-    "competition_rank": 449
+    "competition_rank": 451
   },
   {
     "contest_id": 1425,
@@ -52652,7 +52912,7 @@
       }
     ],
     "difficulty_score": 19.6,
-    "competition_rank": 450
+    "competition_rank": 452
   },
   {
     "contest_id": 1944,
@@ -52740,7 +53000,7 @@
       }
     ],
     "difficulty_score": 19.4,
-    "competition_rank": 451
+    "competition_rank": 453
   },
   {
     "contest_id": 1337,
@@ -52852,7 +53112,7 @@
       }
     ],
     "difficulty_score": 19.3,
-    "competition_rank": 452
+    "competition_rank": 454
   },
   {
     "contest_id": 1958,
@@ -53006,7 +53266,7 @@
       }
     ],
     "difficulty_score": 19.2,
-    "competition_rank": 453
+    "competition_rank": 455
   },
   {
     "contest_id": 1439,
@@ -53130,7 +53390,7 @@
       }
     ],
     "difficulty_score": 18.5,
-    "competition_rank": 454
+    "competition_rank": 456
   },
   {
     "contest_id": 2634,
@@ -53338,7 +53598,7 @@
       }
     ],
     "difficulty_score": 18.5,
-    "competition_rank": 455
+    "competition_rank": 457
   },
   {
     "contest_id": 2804,
@@ -53456,7 +53716,7 @@
       }
     ],
     "difficulty_score": 18.3,
-    "competition_rank": 456
+    "competition_rank": 458
   },
   {
     "contest_id": 1847,
@@ -53568,7 +53828,7 @@
       }
     ],
     "difficulty_score": 18.2,
-    "competition_rank": 457
+    "competition_rank": 459
   },
   {
     "contest_id": 1671,
@@ -53650,7 +53910,7 @@
       }
     ],
     "difficulty_score": 18.1,
-    "competition_rank": 458
+    "competition_rank": 460
   },
   {
     "contest_id": 2811,
@@ -53738,7 +53998,7 @@
       }
     ],
     "difficulty_score": 18.0,
-    "competition_rank": 459
+    "competition_rank": 461
   },
   {
     "contest_id": 2874,
@@ -53826,7 +54086,7 @@
       }
     ],
     "difficulty_score": 17.8,
-    "competition_rank": 460
+    "competition_rank": 462
   },
   {
     "contest_id": 2975,
@@ -53908,7 +54168,7 @@
       }
     ],
     "difficulty_score": 17.7,
-    "competition_rank": 461
+    "competition_rank": 463
   },
   {
     "contest_id": 1607,
@@ -54026,7 +54286,7 @@
       }
     ],
     "difficulty_score": 17.6,
-    "competition_rank": 462
+    "competition_rank": 464
   },
   {
     "contest_id": 1880,
@@ -54114,7 +54374,7 @@
       }
     ],
     "difficulty_score": 17.6,
-    "competition_rank": 463
+    "competition_rank": 465
   },
   {
     "contest_id": 1305,
@@ -54238,7 +54498,7 @@
       }
     ],
     "difficulty_score": 17.4,
-    "competition_rank": 464
+    "competition_rank": 466
   },
   {
     "contest_id": 2581,
@@ -54356,7 +54616,7 @@
       }
     ],
     "difficulty_score": 17.4,
-    "competition_rank": 465
+    "competition_rank": 467
   },
   {
     "contest_id": 1590,
@@ -54444,7 +54704,7 @@
       }
     ],
     "difficulty_score": 17.3,
-    "competition_rank": 466
+    "competition_rank": 468
   },
   {
     "contest_id": 1861,
@@ -54538,7 +54798,7 @@
       }
     ],
     "difficulty_score": 17.2,
-    "competition_rank": 467
+    "competition_rank": 469
   },
   {
     "contest_id": 1974,
@@ -54620,7 +54880,7 @@
       }
     ],
     "difficulty_score": 17.2,
-    "competition_rank": 468
+    "competition_rank": 470
   },
   {
     "contest_id": 2613,
@@ -54750,7 +55010,7 @@
       }
     ],
     "difficulty_score": 17.2,
-    "competition_rank": 469
+    "competition_rank": 471
   },
   {
     "contest_id": 2934,
@@ -54838,7 +55098,7 @@
       }
     ],
     "difficulty_score": 17.2,
-    "competition_rank": 470
+    "competition_rank": 472
   },
   {
     "contest_id": 1396,
@@ -54956,7 +55216,7 @@
       }
     ],
     "difficulty_score": 17.0,
-    "competition_rank": 471
+    "competition_rank": 473
   },
   {
     "contest_id": 2048,
@@ -55050,7 +55310,7 @@
       }
     ],
     "difficulty_score": 16.9,
-    "competition_rank": 472
+    "competition_rank": 474
   },
   {
     "contest_id": 1415,
@@ -55162,7 +55422,7 @@
       }
     ],
     "difficulty_score": 16.7,
-    "competition_rank": 473
+    "competition_rank": 475
   },
   {
     "contest_id": 2891,
@@ -55328,7 +55588,7 @@
       }
     ],
     "difficulty_score": 16.7,
-    "competition_rank": 474
+    "competition_rank": 476
   },
   {
     "contest_id": 2495,
@@ -55440,7 +55700,7 @@
       }
     ],
     "difficulty_score": 16.5,
-    "competition_rank": 475
+    "competition_rank": 477
   },
   {
     "contest_id": 2535,
@@ -55558,7 +55818,7 @@
       }
     ],
     "difficulty_score": 16.4,
-    "competition_rank": 476
+    "competition_rank": 478
   },
   {
     "contest_id": 1736,
@@ -55664,7 +55924,7 @@
       }
     ],
     "difficulty_score": 16.3,
-    "competition_rank": 477
+    "competition_rank": 479
   },
   {
     "contest_id": 1156,
@@ -55776,7 +56036,7 @@
       }
     ],
     "difficulty_score": 16.2,
-    "competition_rank": 478
+    "competition_rank": 480
   },
   {
     "contest_id": 2625,
@@ -55882,7 +56142,7 @@
       }
     ],
     "difficulty_score": 16.1,
-    "competition_rank": 479
+    "competition_rank": 481
   },
   {
     "contest_id": 3120,
@@ -55964,7 +56224,7 @@
       }
     ],
     "difficulty_score": 15.9,
-    "competition_rank": 480
+    "competition_rank": 482
   },
   {
     "contest_id": 3221,
@@ -56070,7 +56330,7 @@
       }
     ],
     "difficulty_score": 15.9,
-    "competition_rank": 481
+    "competition_rank": 483
   },
   {
     "contest_id": 2616,
@@ -56188,7 +56448,7 @@
       }
     ],
     "difficulty_score": 15.8,
-    "competition_rank": 482
+    "competition_rank": 484
   },
   {
     "contest_id": 2476,
@@ -56288,7 +56548,7 @@
       }
     ],
     "difficulty_score": 15.6,
-    "competition_rank": 483
+    "competition_rank": 485
   },
   {
     "contest_id": 3499,
@@ -56400,7 +56660,7 @@
       }
     ],
     "difficulty_score": 15.5,
-    "competition_rank": 484
+    "competition_rank": 486
   },
   {
     "contest_id": 1447,
@@ -56512,7 +56772,7 @@
       }
     ],
     "difficulty_score": 15.4,
-    "competition_rank": 485
+    "competition_rank": 487
   },
   {
     "contest_id": 3134,
@@ -56607,7 +56867,7 @@
       }
     ],
     "difficulty_score": 15.2,
-    "competition_rank": 486
+    "competition_rank": 488
   },
   {
     "contest_id": 1696,
@@ -56725,7 +56985,7 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 487
+    "competition_rank": 489
   },
   {
     "contest_id": 1955,
@@ -56813,137 +57073,7 @@
       }
     ],
     "difficulty_score": 15.1,
-    "competition_rank": 488
-  },
-  {
-    "contest_id": 3246,
-    "contest_name": "2026 Frontyard Classic",
-    "details": "",
-    "tier": "TIER_5",
-    "tier_multiplier": 0.25,
-    "recency_multiplier": 5.0,
-    "division": "men",
-    "total_competitors": 13,
-    "raw_difficulty": 1628.8432281428074,
-    "top_5_finishers": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "power": 693.5,
-        "percent": 42.6
-      },
-      {
-        "rank": "2",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "power": 341.0,
-        "percent": 20.9
-      },
-      {
-        "rank": "3",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "power": 249.5,
-        "percent": 15.3
-      },
-      {
-        "rank": "4",
-        "person_name": "Lorenzo Fauolo",
-        "country": "NZL",
-        "power": 298.9,
-        "percent": 18.4
-      },
-      {
-        "rank": "5",
-        "person_name": "Colin Matthews",
-        "country": "NZL",
-        "power": 46.0,
-        "percent": 2.8
-      }
-    ],
-    "results": [
-      {
-        "rank": "1",
-        "person_name": "Tiano Fa'apoi",
-        "country": "NZL",
-        "score": 36.5
-      },
-      {
-        "rank": "2",
-        "person_name": "Faleono Tasi",
-        "country": "NZL",
-        "score": 36.0
-      },
-      {
-        "rank": "3",
-        "person_name": "Raymond Siliko",
-        "country": "NZL",
-        "score": 29.5
-      },
-      {
-        "rank": "4",
-        "person_name": "Lorenzo Fauolo",
-        "country": "NZL",
-        "score": 29.0
-      },
-      {
-        "rank": "5",
-        "person_name": "Colin Matthews",
-        "country": "NZL",
-        "score": 23.5
-      },
-      {
-        "rank": "6",
-        "person_name": "Marcus Speck",
-        "country": "NZL",
-        "score": 22.0
-      },
-      {
-        "rank": "7",
-        "person_name": "Conor O'Neill",
-        "country": "NZL",
-        "score": 20.0
-      },
-      {
-        "rank": "8",
-        "person_name": "Reuben Fruean",
-        "country": "NZL",
-        "score": 19.5
-      },
-      {
-        "rank": "9",
-        "person_name": "Oti Tu'a",
-        "country": "NZL",
-        "score": 18.5
-      },
-      {
-        "rank": "10",
-        "person_name": "Kahn Stowers",
-        "country": "NZL",
-        "score": 15.0
-      },
-      {
-        "rank": "11",
-        "person_name": "Nate Reed",
-        "country": "NZL",
-        "score": 13.5
-      },
-      {
-        "rank": "12",
-        "person_name": "Diego Tuala-Tagaloa",
-        "country": "NZL",
-        "score": 6.5
-      },
-      {
-        "rank": "13",
-        "person_name": "Fred Woodthorpe",
-        "country": "NZL",
-        "score": 4.5
-      }
-    ],
-    "difficulty_score": 15.1,
-    "competition_rank": 489
+    "competition_rank": 490
   },
   {
     "contest_id": 2332,
@@ -57061,7 +57191,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 490
+    "competition_rank": 491
   },
   {
     "contest_id": 3042,
@@ -57143,7 +57273,7 @@
       }
     ],
     "difficulty_score": 15.0,
-    "competition_rank": 491
+    "competition_rank": 492
   },
   {
     "contest_id": 3065,
@@ -57243,7 +57373,7 @@
       }
     ],
     "difficulty_score": 14.9,
-    "competition_rank": 492
+    "competition_rank": 493
   },
   {
     "contest_id": 2007,
@@ -57355,7 +57485,7 @@
       }
     ],
     "difficulty_score": 14.8,
-    "competition_rank": 493
+    "competition_rank": 494
   },
   {
     "contest_id": 1781,
@@ -57485,7 +57615,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 494
+    "competition_rank": 495
   },
   {
     "contest_id": 3135,
@@ -57573,7 +57703,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 495
+    "competition_rank": 496
   },
   {
     "contest_id": 3312,
@@ -57685,7 +57815,7 @@
       }
     ],
     "difficulty_score": 14.7,
-    "competition_rank": 496
+    "competition_rank": 497
   },
   {
     "contest_id": 3147,
@@ -57773,7 +57903,7 @@
       }
     ],
     "difficulty_score": 14.6,
-    "competition_rank": 497
+    "competition_rank": 498
   },
   {
     "contest_id": 1966,
@@ -57873,7 +58003,7 @@
       }
     ],
     "difficulty_score": 14.5,
-    "competition_rank": 498
+    "competition_rank": 499
   },
   {
     "contest_id": 3083,
@@ -57967,7 +58097,7 @@
       }
     ],
     "difficulty_score": 14.3,
-    "competition_rank": 499
+    "competition_rank": 500
   },
   {
     "contest_id": 1348,
@@ -58079,7 +58209,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 500
+    "competition_rank": 501
   },
   {
     "contest_id": 1941,
@@ -58167,7 +58297,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 501
+    "competition_rank": 502
   },
   {
     "contest_id": 1970,
@@ -58267,7 +58397,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 502
+    "competition_rank": 503
   },
   {
     "contest_id": 2894,
@@ -58367,7 +58497,7 @@
       }
     ],
     "difficulty_score": 14.2,
-    "competition_rank": 503
+    "competition_rank": 504
   },
   {
     "contest_id": 2548,
@@ -58485,7 +58615,7 @@
       }
     ],
     "difficulty_score": 14.0,
-    "competition_rank": 504
+    "competition_rank": 505
   },
   {
     "contest_id": 1547,
@@ -58567,7 +58697,7 @@
       }
     ],
     "difficulty_score": 13.9,
-    "competition_rank": 505
+    "competition_rank": 506
   },
   {
     "contest_id": 2711,
@@ -58655,7 +58785,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 506
+    "competition_rank": 507
   },
   {
     "contest_id": 2821,
@@ -58761,7 +58891,7 @@
       }
     ],
     "difficulty_score": 13.6,
-    "competition_rank": 507
+    "competition_rank": 508
   },
   {
     "contest_id": 1548,
@@ -58843,7 +58973,7 @@
       }
     ],
     "difficulty_score": 13.5,
-    "competition_rank": 508
+    "competition_rank": 509
   },
   {
     "contest_id": 2455,
@@ -58973,7 +59103,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 509
+    "competition_rank": 510
   },
   {
     "contest_id": 2799,
@@ -59079,7 +59209,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 510
+    "competition_rank": 511
   },
   {
     "contest_id": 3102,
@@ -59167,7 +59297,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 511
+    "competition_rank": 512
   },
   {
     "contest_id": 3133,
@@ -59255,7 +59385,7 @@
       }
     ],
     "difficulty_score": 13.1,
-    "competition_rank": 512
+    "competition_rank": 513
   },
   {
     "contest_id": 1609,
@@ -59373,7 +59503,7 @@
       }
     ],
     "difficulty_score": 12.9,
-    "competition_rank": 513
+    "competition_rank": 514
   },
   {
     "contest_id": 1155,
@@ -59461,7 +59591,7 @@
       }
     ],
     "difficulty_score": 12.3,
-    "competition_rank": 514
+    "competition_rank": 515
   },
   {
     "contest_id": 1723,
@@ -59561,7 +59691,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 515
+    "competition_rank": 516
   },
   {
     "contest_id": 3146,
@@ -59649,7 +59779,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 516
+    "competition_rank": 517
   },
   {
     "contest_id": 3148,
@@ -59737,7 +59867,7 @@
       }
     ],
     "difficulty_score": 12.2,
-    "competition_rank": 517
+    "competition_rank": 518
   },
   {
     "contest_id": 2609,
@@ -59843,7 +59973,7 @@
       }
     ],
     "difficulty_score": 11.9,
-    "competition_rank": 518
+    "competition_rank": 519
   },
   {
     "contest_id": 1413,
@@ -59961,7 +60091,7 @@
       }
     ],
     "difficulty_score": 11.8,
-    "competition_rank": 519
+    "competition_rank": 520
   },
   {
     "contest_id": 2453,
@@ -60073,7 +60203,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 520
+    "competition_rank": 521
   },
   {
     "contest_id": 2595,
@@ -60191,7 +60321,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 521
+    "competition_rank": 522
   },
   {
     "contest_id": 2930,
@@ -60279,7 +60409,7 @@
       }
     ],
     "difficulty_score": 11.7,
-    "competition_rank": 522
+    "competition_rank": 523
   },
   {
     "contest_id": 1351,
@@ -60391,7 +60521,7 @@
       }
     ],
     "difficulty_score": 11.4,
-    "competition_rank": 523
+    "competition_rank": 524
   },
   {
     "contest_id": 2627,
@@ -60527,7 +60657,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 524
+    "competition_rank": 525
   },
   {
     "contest_id": 3145,
@@ -60615,7 +60745,7 @@
       }
     ],
     "difficulty_score": 11.3,
-    "competition_rank": 525
+    "competition_rank": 526
   },
   {
     "contest_id": 3040,
@@ -60709,7 +60839,7 @@
       }
     ],
     "difficulty_score": 11.2,
-    "competition_rank": 526
+    "competition_rank": 527
   },
   {
     "contest_id": 1896,
@@ -60815,7 +60945,7 @@
       }
     ],
     "difficulty_score": 11.1,
-    "competition_rank": 527
+    "competition_rank": 528
   },
   {
     "contest_id": 3012,
@@ -60915,7 +61045,7 @@
       }
     ],
     "difficulty_score": 10.5,
-    "competition_rank": 528
+    "competition_rank": 529
   },
   {
     "contest_id": 2935,
@@ -61009,7 +61139,7 @@
       }
     ],
     "difficulty_score": 10.4,
-    "competition_rank": 529
+    "competition_rank": 530
   },
   {
     "contest_id": 1499,
@@ -61091,7 +61221,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 530
+    "competition_rank": 531
   },
   {
     "contest_id": 1698,
@@ -61203,7 +61333,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 531
+    "competition_rank": 532
   },
   {
     "contest_id": 3098,
@@ -61291,7 +61421,7 @@
       }
     ],
     "difficulty_score": 10.3,
-    "competition_rank": 532
+    "competition_rank": 533
   },
   {
     "contest_id": 1336,
@@ -61379,7 +61509,7 @@
       }
     ],
     "difficulty_score": 10.2,
-    "competition_rank": 533
+    "competition_rank": 534
   },
   {
     "contest_id": 2047,
@@ -61497,7 +61627,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 534
+    "competition_rank": 535
   },
   {
     "contest_id": 2653,
@@ -61591,7 +61721,7 @@
       }
     ],
     "difficulty_score": 10.1,
-    "competition_rank": 535
+    "competition_rank": 536
   },
   {
     "contest_id": 3087,
@@ -61685,7 +61815,7 @@
       }
     ],
     "difficulty_score": 10.0,
-    "competition_rank": 536
+    "competition_rank": 537
   },
   {
     "contest_id": 3099,
@@ -61779,7 +61909,7 @@
       }
     ],
     "difficulty_score": 9.9,
-    "competition_rank": 537
+    "competition_rank": 538
   },
   {
     "contest_id": 3041,
@@ -61873,7 +62003,7 @@
       }
     ],
     "difficulty_score": 9.8,
-    "competition_rank": 538
+    "competition_rank": 539
   },
   {
     "contest_id": 3085,
@@ -61961,7 +62091,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 539
+    "competition_rank": 540
   },
   {
     "contest_id": 3100,
@@ -62049,7 +62179,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 540
+    "competition_rank": 541
   },
   {
     "contest_id": 3101,
@@ -62137,7 +62267,7 @@
       }
     ],
     "difficulty_score": 9.7,
-    "competition_rank": 541
+    "competition_rank": 542
   },
   {
     "contest_id": 1739,
@@ -62243,7 +62373,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 542
+    "competition_rank": 543
   },
   {
     "contest_id": 2945,
@@ -62349,7 +62479,7 @@
       }
     ],
     "difficulty_score": 9.6,
-    "competition_rank": 543
+    "competition_rank": 544
   },
   {
     "contest_id": 2583,
@@ -62503,7 +62633,7 @@
       }
     ],
     "difficulty_score": 9.3,
-    "competition_rank": 544
+    "competition_rank": 545
   },
   {
     "contest_id": 1672,
@@ -62585,7 +62715,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 545
+    "competition_rank": 546
   },
   {
     "contest_id": 2181,
@@ -62679,7 +62809,7 @@
       }
     ],
     "difficulty_score": 9.1,
-    "competition_rank": 546
+    "competition_rank": 547
   },
   {
     "contest_id": 1307,
@@ -62809,7 +62939,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 547
+    "competition_rank": 548
   },
   {
     "contest_id": 3017,
@@ -62897,7 +63027,7 @@
       }
     ],
     "difficulty_score": 9.0,
-    "competition_rank": 548
+    "competition_rank": 549
   },
   {
     "contest_id": 1947,
@@ -62985,7 +63115,7 @@
       }
     ],
     "difficulty_score": 8.7,
-    "competition_rank": 549
+    "competition_rank": 550
   },
   {
     "contest_id": 1504,
@@ -63067,7 +63197,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 550
+    "competition_rank": 551
   },
   {
     "contest_id": 2631,
@@ -63197,7 +63327,7 @@
       }
     ],
     "difficulty_score": 8.6,
-    "competition_rank": 551
+    "competition_rank": 552
   },
   {
     "contest_id": 2603,
@@ -63309,7 +63439,7 @@
       }
     ],
     "difficulty_score": 8.4,
-    "competition_rank": 552
+    "competition_rank": 553
   },
   {
     "contest_id": 2629,
@@ -63415,7 +63545,7 @@
       }
     ],
     "difficulty_score": 8.3,
-    "competition_rank": 553
+    "competition_rank": 554
   },
   {
     "contest_id": 3307,
@@ -63497,7 +63627,7 @@
       }
     ],
     "difficulty_score": 8.2,
-    "competition_rank": 554
+    "competition_rank": 555
   },
   {
     "contest_id": 2511,
@@ -63591,7 +63721,7 @@
       }
     ],
     "difficulty_score": 8.1,
-    "competition_rank": 555
+    "competition_rank": 556
   },
   {
     "contest_id": 1897,
@@ -63703,7 +63833,7 @@
       }
     ],
     "difficulty_score": 8.0,
-    "competition_rank": 556
+    "competition_rank": 557
   },
   {
     "contest_id": 1446,
@@ -63803,7 +63933,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 557
+    "competition_rank": 558
   },
   {
     "contest_id": 2419,
@@ -63915,7 +64045,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 558
+    "competition_rank": 559
   },
   {
     "contest_id": 3287,
@@ -64003,7 +64133,7 @@
       }
     ],
     "difficulty_score": 7.9,
-    "competition_rank": 559
+    "competition_rank": 560
   },
   {
     "contest_id": 1329,
@@ -64151,7 +64281,7 @@
       }
     ],
     "difficulty_score": 7.8,
-    "competition_rank": 560
+    "competition_rank": 561
   },
   {
     "contest_id": 1376,
@@ -64263,7 +64393,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 561
+    "competition_rank": 562
   },
   {
     "contest_id": 1959,
@@ -64393,7 +64523,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 562
+    "competition_rank": 563
   },
   {
     "contest_id": 2432,
@@ -64475,7 +64605,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 563
+    "competition_rank": 564
   },
   {
     "contest_id": 2537,
@@ -64563,7 +64693,7 @@
       }
     ],
     "difficulty_score": 7.7,
-    "competition_rank": 564
+    "competition_rank": 565
   },
   {
     "contest_id": 1393,
@@ -64723,7 +64853,7 @@
       }
     ],
     "difficulty_score": 7.5,
-    "competition_rank": 565
+    "competition_rank": 566
   },
   {
     "contest_id": 2838,
@@ -64835,7 +64965,7 @@
       }
     ],
     "difficulty_score": 7.4,
-    "competition_rank": 566
+    "competition_rank": 567
   },
   {
     "contest_id": 1300,
@@ -64959,7 +65089,7 @@
       }
     ],
     "difficulty_score": 7.3,
-    "competition_rank": 567
+    "competition_rank": 568
   },
   {
     "contest_id": 1728,
@@ -65071,7 +65201,7 @@
       }
     ],
     "difficulty_score": 7.1,
-    "competition_rank": 568
+    "competition_rank": 569
   },
   {
     "contest_id": 1237,
@@ -65195,7 +65325,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 569
+    "competition_rank": 570
   },
   {
     "contest_id": 2633,
@@ -65295,7 +65425,7 @@
       }
     ],
     "difficulty_score": 6.9,
-    "competition_rank": 570
+    "competition_rank": 571
   },
   {
     "contest_id": 1338,
@@ -65419,7 +65549,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 571
+    "competition_rank": 572
   },
   {
     "contest_id": 1540,
@@ -65531,7 +65661,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 572
+    "competition_rank": 573
   },
   {
     "contest_id": 2596,
@@ -65649,7 +65779,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 573
+    "competition_rank": 574
   },
   {
     "contest_id": 2628,
@@ -65755,7 +65885,7 @@
       }
     ],
     "difficulty_score": 6.8,
-    "competition_rank": 574
+    "competition_rank": 575
   },
   {
     "contest_id": 1714,
@@ -65855,7 +65985,7 @@
       }
     ],
     "difficulty_score": 6.7,
-    "competition_rank": 575
+    "competition_rank": 576
   },
   {
     "contest_id": 2198,
@@ -65979,7 +66109,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 576
+    "competition_rank": 577
   },
   {
     "contest_id": 2452,
@@ -66097,7 +66227,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 577
+    "competition_rank": 578
   },
   {
     "contest_id": 2574,
@@ -66203,7 +66333,7 @@
       }
     ],
     "difficulty_score": 6.6,
-    "competition_rank": 578
+    "competition_rank": 579
   },
   {
     "contest_id": 2600,
@@ -66321,7 +66451,7 @@
       }
     ],
     "difficulty_score": 6.4,
-    "competition_rank": 579
+    "competition_rank": 580
   },
   {
     "contest_id": 2547,
@@ -66439,7 +66569,7 @@
       }
     ],
     "difficulty_score": 6.2,
-    "competition_rank": 580
+    "competition_rank": 581
   },
   {
     "contest_id": 3082,
@@ -66557,7 +66687,7 @@
       }
     ],
     "difficulty_score": 6.1,
-    "competition_rank": 581
+    "competition_rank": 582
   },
   {
     "contest_id": 2597,
@@ -66669,7 +66799,7 @@
       }
     ],
     "difficulty_score": 5.7,
-    "competition_rank": 582
+    "competition_rank": 583
   },
   {
     "contest_id": 2006,
@@ -66763,7 +66893,7 @@
       }
     ],
     "difficulty_score": 4.6,
-    "competition_rank": 583
+    "competition_rank": 584
   },
   {
     "contest_id": 1740,
@@ -66851,7 +66981,7 @@
       }
     ],
     "difficulty_score": 4.5,
-    "competition_rank": 584
+    "competition_rank": 585
   },
   {
     "contest_id": 1604,
@@ -66993,7 +67123,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 585
+    "competition_rank": 586
   },
   {
     "contest_id": 2913,
@@ -67075,7 +67205,7 @@
       }
     ],
     "difficulty_score": 4.3,
-    "competition_rank": 586
+    "competition_rank": 587
   },
   {
     "contest_id": 3201,
@@ -67211,7 +67341,7 @@
       }
     ],
     "difficulty_score": 4.0,
-    "competition_rank": 587
+    "competition_rank": 588
   },
   {
     "contest_id": 3174,
@@ -67299,7 +67429,7 @@
       }
     ],
     "difficulty_score": 3.9,
-    "competition_rank": 588
+    "competition_rank": 589
   },
   {
     "contest_id": 2418,
@@ -67423,7 +67553,7 @@
       }
     ],
     "difficulty_score": 3.6,
-    "competition_rank": 589
+    "competition_rank": 590
   },
   {
     "contest_id": 2614,
@@ -67541,7 +67671,7 @@
       }
     ],
     "difficulty_score": 3.4,
-    "competition_rank": 590
+    "competition_rank": 591
   },
   {
     "contest_id": 1898,
@@ -67653,7 +67783,7 @@
       }
     ],
     "difficulty_score": 3.3,
-    "competition_rank": 591
+    "competition_rank": 592
   },
   {
     "contest_id": 1882,
@@ -67771,7 +67901,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 592
+    "competition_rank": 593
   },
   {
     "contest_id": 2876,
@@ -67883,7 +68013,7 @@
       }
     ],
     "difficulty_score": 3.2,
-    "competition_rank": 593
+    "competition_rank": 594
   },
   {
     "contest_id": 1312,
@@ -68043,7 +68173,7 @@
       }
     ],
     "difficulty_score": 3.1,
-    "competition_rank": 594
+    "competition_rank": 595
   },
   {
     "contest_id": 1596,
@@ -68155,7 +68285,7 @@
       }
     ],
     "difficulty_score": 2.9,
-    "competition_rank": 595
+    "competition_rank": 596
   },
   {
     "contest_id": 1881,
@@ -68273,7 +68403,7 @@
       }
     ],
     "difficulty_score": 2.9,
-    "competition_rank": 596
+    "competition_rank": 597
   },
   {
     "contest_id": 2624,
@@ -68367,7 +68497,7 @@
       }
     ],
     "difficulty_score": 2.8,
-    "competition_rank": 597
+    "competition_rank": 598
   },
   {
     "contest_id": 3315,
@@ -68479,7 +68609,7 @@
       }
     ],
     "difficulty_score": 2.6,
-    "competition_rank": 598
+    "competition_rank": 599
   },
   {
     "contest_id": 2626,
@@ -68579,7 +68709,7 @@
       }
     ],
     "difficulty_score": 2.5,
-    "competition_rank": 599
+    "competition_rank": 600
   },
   {
     "contest_id": 1272,
@@ -68703,7 +68833,7 @@
       }
     ],
     "difficulty_score": 2.1,
-    "competition_rank": 600
+    "competition_rank": 601
   },
   {
     "contest_id": 3412,
@@ -68809,7 +68939,7 @@
       }
     ],
     "difficulty_score": 1.9,
-    "competition_rank": 601
+    "competition_rank": 602
   },
   {
     "contest_id": 1673,
@@ -68897,7 +69027,7 @@
       }
     ],
     "difficulty_score": 1.3,
-    "competition_rank": 602
+    "competition_rank": 603
   },
   {
     "contest_id": 1390,
@@ -69033,7 +69163,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 603
+    "competition_rank": 604
   },
   {
     "contest_id": 1408,
@@ -69145,7 +69275,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 604
+    "competition_rank": 605
   },
   {
     "contest_id": 2619,
@@ -69239,7 +69369,7 @@
       }
     ],
     "difficulty_score": 1.0,
-    "competition_rank": 605
+    "competition_rank": 606
   },
   {
     "contest_id": 2618,
@@ -69339,7 +69469,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 606
+    "competition_rank": 607
   },
   {
     "contest_id": 2620,
@@ -69439,7 +69569,7 @@
       }
     ],
     "difficulty_score": 0.7,
-    "competition_rank": 607
+    "competition_rank": 608
   },
   {
     "contest_id": 2617,
@@ -69539,7 +69669,7 @@
       }
     ],
     "difficulty_score": 0.6,
-    "competition_rank": 608
+    "competition_rank": 609
   },
   {
     "contest_id": 1369,
@@ -69645,7 +69775,7 @@
       }
     ],
     "difficulty_score": 0.5,
-    "competition_rank": 609
+    "competition_rank": 610
   },
   {
     "contest_id": 3016,
@@ -69745,7 +69875,7 @@
       }
     ],
     "difficulty_score": 0.2,
-    "competition_rank": 610
+    "competition_rank": 611
   },
   {
     "contest_id": 1238,
@@ -69845,7 +69975,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 611
+    "competition_rank": 612
   },
   {
     "contest_id": 1315,
@@ -69945,7 +70075,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 612
+    "competition_rank": 613
   },
   {
     "contest_id": 3382,
@@ -70009,7 +70139,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 613
+    "competition_rank": 614
   },
   {
     "contest_id": 3383,
@@ -70067,7 +70197,7 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 614
+    "competition_rank": 615
   },
   {
     "contest_id": 3385,
@@ -70119,6 +70249,6 @@
       }
     ],
     "difficulty_score": 0.0,
-    "competition_rank": 615
+    "competition_rank": 616
   }
 ]
