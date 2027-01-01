@@ -213895,5 +213895,455 @@
         "score": 10.5
       }
     ]
+  },
+  {
+    "contest_id": 3543,
+    "contest_name": "2022 MagnÃºs Classic Australia",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3543/2022-magnus-classic-australia",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Rongo Keene",
+        "country": "AUS",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Jordan Osborne",
+        "country": "AUS",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Tyler Helm",
+        "country": "AUS",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3544,
+    "contest_name": "2023 MagnÃºs Classic Australia",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3544/2023-magnus-classic-australia",
+    "total_competitors": 5,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sean Gillen",
+        "country": "AUS",
+        "score": 7.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Fadi El Masri",
+        "country": "AUS",
+        "score": 12.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Mitch Mayhew",
+        "country": "AUS",
+        "score": 17.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Lachlan Simms",
+        "country": "AUS",
+        "score": 19.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Mitchell  Odgaard",
+        "country": "AUS",
+        "score": 20.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3545,
+    "contest_name": "2026 World Nomad Games",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3545/2026-world-nomad-games",
+    "total_competitors": 19,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Sajjad Soltani",
+        "country": "IRI",
+        "score": 116.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Denis Vagapov",
+        "country": "RUS",
+        "score": 112.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Vadim Makartsov",
+        "country": "KAZ",
+        "score": 112.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Evgeny Markov",
+        "country": "RUS",
+        "score": 109.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Faramarz Rahmani",
+        "country": "IRI",
+        "score": 105.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Avtandil Karmazanashvili",
+        "country": "GEO",
+        "score": 102.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Iskhokzhon Shamuratov",
+        "country": "KYR",
+        "score": 91.0
+      },
+      {
+        "rank": "8",
+        "person_name": "Valiko Pipia",
+        "country": "GEO",
+        "score": 79.0
+      },
+      {
+        "rank": "9",
+        "person_name": "Azamat Makulbekov",
+        "country": "KAZ",
+        "score": 72.0
+      },
+      {
+        "rank": "10",
+        "person_name": "Sultanbek Mambetaliev",
+        "country": "KYR",
+        "score": 72.0
+      },
+      {
+        "rank": "11",
+        "person_name": "Lalit Yadav",
+        "country": "IND",
+        "score": 66.0
+      },
+      {
+        "rank": "12",
+        "person_name": "Laber Grigoryan",
+        "country": "ARM",
+        "score": 65.5
+      },
+      {
+        "rank": "13",
+        "person_name": "Dilmurod Qurbonov",
+        "country": "UZB",
+        "score": 60.0
+      },
+      {
+        "rank": "14",
+        "person_name": "Rudik Avdalyan",
+        "country": "ARM",
+        "score": 37.0
+      },
+      {
+        "rank": "15",
+        "person_name": "Anthony Lee",
+        "country": "SGP",
+        "score": 22.0
+      },
+      {
+        "rank": "16",
+        "person_name": "Hasan Rakibul",
+        "country": "BGD",
+        "score": 19.0
+      },
+      {
+        "rank": "17",
+        "person_name": "Ahmad Taufiq Muhammad",
+        "country": "SGP",
+        "score": 7.0
+      },
+      {
+        "rank": "18",
+        "person_name": "Sedevizo Keretsu",
+        "country": "IND",
+        "score": 4.0
+      },
+      {
+        "rank": "19",
+        "person_name": "Diyorbek Shoymardonov",
+        "country": "UZB",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3546,
+    "contest_name": "2025 U90 Extinct Games",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3546/2025-u90-extinct-games",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Mark Cummins",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Connor Smith",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sun Hong Hui",
+        "country": "CHN",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3547,
+    "contest_name": "2025 Extinct Games (Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3547/2025-extinct-games-men",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Tyler Helm",
+        "country": "AUS",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Zach Lopez",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Ricky Daly",
+        "country": "USA",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3548,
+    "contest_name": "2025 Extinct Games (Women)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3548/2025-extinct-games-women",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Jennifer Dargis",
+        "country": "USA",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Andrea Thompson",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Sara Eldridge",
+        "country": "AUS",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3549,
+    "contest_name": "2025 Extinct Games (Amateur Men)",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3549/2025-extinct-games-amateur-men",
+    "total_competitors": 3,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Dave Blake",
+        "country": "CAN",
+        "score": 0.0
+      },
+      {
+        "rank": "2",
+        "person_name": "George Smith",
+        "country": "GBR",
+        "score": 0.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Jesse Lowe",
+        "country": "AUS",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3550,
+    "contest_name": "2026 Bahrain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3550/2026-bahrains-strongest-man",
+    "total_competitors": 6,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Emad Al Qaffas",
+        "country": "BRN",
+        "score": 26.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Mortadha Khalil",
+        "country": "BRN",
+        "score": 21.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Yaqoob  Al Attawi",
+        "country": "BRN",
+        "score": 19.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Salman Salem",
+        "country": "BRN",
+        "score": 19.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Ahmed Almoosa",
+        "country": "BRN",
+        "score": 11.5
+      },
+      {
+        "rank": "6",
+        "person_name": "Saleh Mohammed",
+        "country": "BRN",
+        "score": 4.5
+      }
+    ]
+  },
+  {
+    "contest_id": 3551,
+    "contest_name": "2026 U83 Bahrain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3551/2026-u83-bahrains-strongest-man",
+    "total_competitors": 7,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Khalid  Abdo",
+        "country": "BRN",
+        "score": 39.0
+      },
+      {
+        "rank": "2",
+        "person_name": "Omar Al Kooheji",
+        "country": "BRN",
+        "score": 38.0
+      },
+      {
+        "rank": "3",
+        "person_name": "Youssef Yaqoub",
+        "country": "BRN",
+        "score": 37.0
+      },
+      {
+        "rank": "4",
+        "person_name": "Luqman Murad",
+        "country": "BRN",
+        "score": 29.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Khalid Saleh",
+        "country": "BRN",
+        "score": 28.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Sayed Shubaar",
+        "country": "BRN",
+        "score": 21.0
+      },
+      {
+        "rank": "7",
+        "person_name": "Ahmed Al Sayed",
+        "country": "BRN",
+        "score": 18.0
+      }
+    ]
+  },
+  {
+    "contest_id": 3552,
+    "contest_name": "2026 U105 Bahrain's Strongest Man",
+    "details": "",
+    "url": "https://strongmanarchives.com/contests/3552/2026-u105-bahrains-strongest-man",
+    "total_competitors": 8,
+    "results": [
+      {
+        "rank": "1",
+        "person_name": "Issa Rashdan",
+        "country": "BRN",
+        "score": 38.5
+      },
+      {
+        "rank": "2",
+        "person_name": "Abdulrahman Hashim",
+        "country": "BRN",
+        "score": 29.5
+      },
+      {
+        "rank": "3",
+        "person_name": "Duij Ali Mohammed",
+        "country": "BRN",
+        "score": 27.5
+      },
+      {
+        "rank": "4",
+        "person_name": "Abdullah Al Mousa",
+        "country": "BRN",
+        "score": 27.0
+      },
+      {
+        "rank": "5",
+        "person_name": "Ahmed Taha",
+        "country": "BRN",
+        "score": 17.0
+      },
+      {
+        "rank": "6",
+        "person_name": "Issa Al Khalifa",
+        "country": "BRN",
+        "score": 16.5
+      },
+      {
+        "rank": "7",
+        "person_name": "Ibrahim Ibrahim",
+        "country": "BRN",
+        "score": 10.5
+      },
+      {
+        "rank": "8",
+        "person_name": "Ahmed Dawoodi",
+        "country": "BRN",
+        "score": 9.5
+      }
+    ]
   }
 ]
